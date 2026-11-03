@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#5f5e5e",
+                        "outline": "#797c73",
+                        "inverse-primary": "#ffffff",
+                        "on-background": "#31332c",
+                        "on-secondary-fixed-variant": "#5b5b5c",
+                        "on-surface-variant": "#5e6058",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#e3e2e2",
+                        "error-container": "#fe8b70",
+                        "primary": "#5f5e5e",
+                        "surface-bright": "#fbf9f4",
+                        "surface-container-low": "#f5f4ed",
+                        "on-secondary-container": "#515252",
+                        "on-secondary-fixed": "#3f3f40",
+                        "surface-container-high": "#e8e9e0",
+                        "on-primary-fixed-variant": "#5c5b5b",
+                        "on-primary": "#faf7f6",
+                        "surface-container-highest": "#e2e3d9",
+                        "on-error-container": "#742410",
+                        "primary-dim": "#535252",
+                        "background": "#fbf9f4",
+                        "on-error": "#fff7f6",
+                        "surface-variant": "#e2e3d9",
+                        "on-tertiary": "#fff7f4",
+                        "on-primary-fixed": "#3f3f3f",
+                        "on-tertiary-fixed": "#514235",
+                        "surface-container": "#efeee6",
+                        "tertiary-dim": "#605043",
+                        "secondary-dim": "#525353",
+                        "primary-fixed-dim": "#d6d4d3",
+                        "error": "#9e422c",
+                        "tertiary-container": "#ffe7d5",
+                        "tertiary": "#6d5c4e",
+                        "inverse-surface": "#0e0e0c",
+                        "secondary-fixed": "#e3e2e2",
+                        "surface": "#fbf9f4",
+                        "error-dim": "#5c1202",
+                        "on-tertiary-container": "#645446",
+                        "outline-variant": "#b1b3a9",
+                        "primary-fixed": "#e4e2e1",
+                        "primary-container": "#e4e2e1",
+                        "secondary": "#5f5f5f",
+                        "surface-dim": "#d9dbcf",
+                        "on-tertiary-fixed-variant": "#6f5e50",
+                        "inverse-on-surface": "#9e9d99",
+                        "on-secondary": "#faf8f8",
+                        "on-primary-container": "#525151",
+                        "tertiary-fixed-dim": "#f0d9c7",
+                        "secondary-fixed-dim": "#d5d4d4",
+                        "tertiary-fixed": "#ffe7d5",
+                        "on-surface": "#31332c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fbf9f4;
+            color: #31332c;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-tertiary-container selection:text-on-tertiary-container">
+<!-- TopNavBar -->
+<nav class="bg-[#fbf9f4] dark:bg-stone-950 flex justify-between items-center w-full px-12 py-8 max-w-full docked full-width top-0 z-50 sticky">
+<div class="text-xl font-headline font-light tracking-[0.2em] text-[#31332c] dark:text-stone-100">
+            Studio Eclecea
+        </div>
+<div class="hidden md:flex items-center gap-10">
+<a class="font-['Manrope'] font-light tracking-widest uppercase text-xs text-[#5e6058] dark:text-stone-400 hover:text-[#31332c] transition-colors duration-500" href="#">Home</a>
+<a class="font-['Manrope'] font-light tracking-widest uppercase text-xs text-[#5e6058] dark:text-stone-400 hover:text-[#31332c] transition-colors duration-500" href="#">About</a>
+<a class="font-['Manrope'] font-light tracking-widest uppercase text-xs text-[#5e6058] dark:text-stone-400 hover:text-[#31332c] transition-colors duration-500" href="#">Projects</a>
+<a class="font-['Manrope'] font-light tracking-widest uppercase text-xs text-[#6d5c4e] dark:text-orange-200/80 border-b border-[#6d5c4e] pb-1" href="#">Contact</a>
+</div>
+<button class="md:hidden">
+<span class="material-symbols-outlined text-on-surface">menu</span>
+</button>
+</nav>
+<main class="max-w-[1440px] mx-auto px-6 md:px-12 pt-24 pb-32">
+<!-- Hero Section -->
+<header class="mb-32">
+<div class="max-w-4xl">
+<h1 class="text-5xl md:text-7xl font-headline font-light tracking-tight text-on-surface leading-[1.1] mb-8">
+                    Start your project conversation.
+                </h1>
+<p class="text-lg md:text-xl font-body text-on-surface-variant max-w-2xl leading-relaxed">
+                    Whether you are envisioning a private residence or a commercial space, we are here to discuss how we can bring grounded and refined design to your vision.
+                </p>
+</div>
+</header>
+<!-- Main Content Block -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-16 md:gap-24">
+<!-- Left Column: Business Details -->
+<div class="lg:col-span-5 space-y-20">
+<!-- Founder/Firm Note -->
+<div>
+<h3 class="font-headline text-xs tracking-[0.2em] uppercase text-tertiary mb-6">Our Philosophy</h3>
+<p class="text-lg font-body text-on-surface leading-relaxed italic">
+                        "We believe in spaces that breathe. Our approach is grounded in the local landscape yet refined by a global aesthetic, ensuring every structure tells a permanent story."
+                    </p>
+</div>
+<!-- Contact Details -->
+<div class="space-y-12">
+<div class="flex flex-col gap-2">
+<span class="font-headline text-xs tracking-[0.2em] uppercase text-on-surface-variant">Ludhiana Studio</span>
+<address class="not-italic text-lg font-body text-on-surface">
+                            Punjab, India
+                        </address>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-headline text-xs tracking-[0.2em] uppercase text-on-surface-variant">Inquiries</span>
+<a class="text-lg font-body text-on-surface hover:text-tertiary transition-colors" href="mailto:info@studioeclecea.com">info@studioeclecea.com</a>
+<a class="text-lg font-body text-on-surface" href="tel:+919800000000">+91 98XXX XXXXX</a>
+</div>
+</div>
+<!-- Map Placeholder -->
+<div class="aspect-video w-full bg-surface-container-low overflow-hidden group relative">
+<img class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" data-alt="abstract architectural map texture with minimalist grid lines and muted earth tones representing urban planning" data-location="Ludhiana" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXZCsmxd0526FYPfaLGOJc-sh9VYXfN9FfNUfjBeg6Y1qULqklHkw6QDnOHgd2CBakoeWg8LUQEvY8CPF8qSpmYHF_LN4T-W-LSZoHJtFZ40E6_lRvURRZdAyTc9ItiMBM6lTvSujFB7PxbrSPvyB5gt4cHxHccXOCBwKgTmUiLTvJDOfTbNH57qzpzHDFdRip_q1-k4Aa732S0Mdz89ALyRkYsAd4gcBnqTBPmLCjeTJTetz2yc9gCNDrByFMVVS3nCGvdxr2_3_6"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="px-6 py-3 bg-surface text-on-surface text-xs font-headline tracking-widest uppercase">View Location</div>
+</div>
+</div>
+<!-- Social Links -->
+<div class="flex items-center gap-8 pt-8 border-t border-outline-variant/20">
+<a class="text-xs font-headline tracking-widest uppercase text-on-surface-variant hover:text-tertiary transition-colors" href="#">Instagram</a>
+<a class="text-xs font-headline tracking-widest uppercase text-on-surface-variant hover:text-tertiary transition-colors" href="#">Facebook</a>
+<a class="text-xs font-headline tracking-widest uppercase text-on-surface-variant hover:text-tertiary transition-colors" href="#">LinkedIn</a>
+</div>
+</div>
+<!-- Right Column: Inquiry Form -->
+<div class="lg:col-span-7 bg-surface-container-low p-8 md:p-16">
+<form class="space-y-10">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 focus:ring-0 focus:border-tertiary transition-colors placeholder:text-on-surface-variant/50 font-body text-on-surface" id="name" placeholder="Name" type="text"/>
+</div>
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 focus:ring-0 focus:border-tertiary transition-colors placeholder:text-on-surface-variant/50 font-body text-on-surface" id="email" placeholder="Email" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 focus:ring-0 focus:border-tertiary transition-colors placeholder:text-on-surface-variant/50 font-body text-on-surface" id="phone" placeholder="Phone" type="tel"/>
+</div>
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 focus:ring-0 focus:border-tertiary transition-colors placeholder:text-on-surface-variant/50 font-body text-on-surface" id="location" placeholder="Project Location" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+<div class="relative">
+<select class="w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 focus:ring-0 focus:border-tertiary transition-colors text-on-surface-variant/70 font-body" id="project-type">
+<option disabled="" selected="" value="">Project type</option>
+<option value="residential">Residential</option>
+<option value="commercial">Commercial</option>
+<option value="hospitality">Hospitality</option>
+</select>
+</div>
+<div class="relative">
+<select class="w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 focus:ring-0 focus:border-tertiary transition-colors text-on-surface-variant/70 font-body" id="service-needed">
+<option disabled="" selected="" value="">Service needed</option>
+<option value="consultancy">Consultancy</option>
+<option value="turnkey">Turnkey</option>
+</select>
+</div>
+</div>
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 focus:ring-0 focus:border-tertiary transition-colors placeholder:text-on-surface-variant/50 font-body text-on-surface" id="timeline" placeholder="Budget / Timeline (optional)" type="text"/>
+</div>
+<div class="relative">
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant/30 py-3 focus:ring-0 focus:border-tertiary transition-colors placeholder:text-on-surface-variant/50 font-body text-on-surface resize-none" id="message" placeholder="Message" rows="4"></textarea>
+</div>
+<div class="pt-6">
+<button class="bg-primary text-on-primary px-12 py-4 text-xs font-headline tracking-[0.2em] uppercase rounded-lg hover:bg-on-background transition-all duration-300" type="submit">
+                            Send Inquiry
+                        </button>
+<p class="mt-6 text-xs font-body text-on-surface-variant italic">
+                            We typically respond within 24-48 hours.
+                        </p>
+</div>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f5f4ed] dark:bg-stone-900 w-full px-12 py-16 flex flex-col md:flex-row justify-between items-center gap-8 full-width bottom-0">
+<div class="font-['Inter'] text-xs tracking-tight text-[#5e6058] dark:text-stone-400">
+            © 2024 Studio Eclecea. All rights reserved.
+        </div>
+<div class="flex gap-10">
+<a class="font-['Inter'] text-xs tracking-tight text-[#5e6058] dark:text-stone-400 hover:underline decoration-[#6d5c4e] underline-offset-4" href="#">Privacy</a>
+<a class="font-['Inter'] text-xs tracking-tight text-[#5e6058] dark:text-stone-400 hover:underline decoration-[#6d5c4e] underline-offset-4" href="#">Instagram</a>
+<a class="font-['Inter'] text-xs tracking-tight text-[#5e6058] dark:text-stone-400 hover:underline decoration-[#6d5c4e] underline-offset-4" href="#">LinkedIn</a>
+</div>
+</footer>
+</body></html>

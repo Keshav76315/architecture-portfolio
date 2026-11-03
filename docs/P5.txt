@@ -1,0 +1,211 @@
+Tech Stack:
+
+Frontend: React for public site + admin UI
+
+Backend: Node + Express
+
+Database: PostgreSQL
+
+ORM: Prisma
+
+Auth: session-based admin auth or JWT with httpOnly cookies
+
+Roles: start with admin, keep support for editor later
+
+Dashboard scope: projects + inquiries + lightweight insights only
+
+Schemas:
+
+Project
+-----------------
+id
+
+title
+
+slug
+
+category
+
+location
+
+serviceType
+
+businessModel
+
+shortDescription
+
+fullDescription
+
+coverImage
+
+featured
+
+status (draft / published)
+
+seoTitle
+
+seoDescription
+
+publishedAt
+
+sortOrder
+
+createdAt
+
+updatedAt
+
+ProjectMedia
+-----------------
+id
+
+projectId
+
+type (image / video)
+
+url or path
+
+altText
+
+sortOrder
+
+caption
+
+createdAt
+
+Inquiry
+-----------------
+id
+
+name
+
+email
+
+phone
+
+projectType
+
+location
+
+serviceNeeded
+
+message
+
+budget
+
+timeline
+
+status (new / contacted / closed)
+
+createdAt
+
+updatedAt
+
+Admin user
+-----------------
+id
+
+name
+
+email
+
+passwordHash
+
+role
+
+createdAt
+
+updatedAt
+
+Folder Structure
+-----------------
+client/
+
+	public-site/
+
+	admin/
+
+server/
+
+	routes/
+
+	controllers/
+
+	services/
+
+	middleware/
+
+	lib/
+
+	prisma/
+
+shared/
+
+	uploads/ or media integration layer
+
+	content/ only if some static config remains
+
+
+Routes:
+
+/ - Home page
+/about - About Page
+/projects - Projects Page
+/projects/:slug - Specific Project
+/contact - Contact Page
+
+API Endpoints:
+
+Projects
+-------------------
+GET /api/projects
+
+GET /api/projects/:id
+
+POST /api/inquiries
+
+POST /api/auth/login
+
+POST /api/auth/logout
+
+GET /api/auth/me
+
+Admin
+--------------------
+GET /api/admin/projects
+
+POST /api/admin/projects
+
+PATCH /api/admin/projects/:id
+
+DELETE /api/admin/projects/:id
+
+GET /api/admin/inquiries
+
+PATCH /api/admin/inquiries/:id
+
+GET /api/admin/dashboard/summary
+
+GET /api/admin/projects/:id
+
+PATCH /api/admin/media/:mediaId
+
+Media
+----------------------
+GET /api/admin/projects/:id/media
+
+POST /api/admin/projects/:id/media
+
+DELETE /api/admin/media/:mediaId
+
+
+Enums:
+
+ProjectStatus → DRAFT, PUBLISHED
+
+MediaType → IMAGE, VIDEO
+
+InquiryStatus → NEW, CONTACTED, CLOSED
+
+UserRole → ADMIN, EDITOR
+
+BusinessModel → TURNKEY, CONSULTANCY

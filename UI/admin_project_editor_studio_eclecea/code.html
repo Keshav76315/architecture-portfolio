@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#efeee6",
+                    "tertiary-dim": "#605043",
+                    "secondary-dim": "#525353",
+                    "on-tertiary-fixed": "#514235",
+                    "on-tertiary": "#fff7f4",
+                    "on-primary-fixed": "#3f3f3f",
+                    "on-error": "#fff7f6",
+                    "surface-variant": "#e2e3d9",
+                    "on-error-container": "#742410",
+                    "primary-dim": "#535252",
+                    "background": "#fbf9f4",
+                    "surface-container-highest": "#e2e3d9",
+                    "on-primary-fixed-variant": "#5c5b5b",
+                    "on-primary": "#faf7f6",
+                    "on-secondary-fixed": "#3f3f40",
+                    "surface-container-high": "#e8e9e0",
+                    "surface-bright": "#fbf9f4",
+                    "surface-container-low": "#f5f4ed",
+                    "on-secondary-container": "#515252",
+                    "primary": "#5f5e5e",
+                    "error-container": "#fe8b70",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#e3e2e2",
+                    "on-surface-variant": "#5e6058",
+                    "on-secondary-fixed-variant": "#5b5b5c",
+                    "on-background": "#31332c",
+                    "inverse-primary": "#ffffff",
+                    "outline": "#797c73",
+                    "surface-tint": "#5f5e5e",
+                    "on-surface": "#31332c",
+                    "tertiary-fixed": "#ffe7d5",
+                    "tertiary-fixed-dim": "#f0d9c7",
+                    "secondary-fixed-dim": "#d5d4d4",
+                    "on-secondary": "#faf8f8",
+                    "on-primary-container": "#525151",
+                    "inverse-on-surface": "#9e9d99",
+                    "surface-dim": "#d9dbcf",
+                    "on-tertiary-fixed-variant": "#6f5e50",
+                    "secondary": "#5f5f5f",
+                    "primary-container": "#e4e2e1",
+                    "primary-fixed": "#e4e2e1",
+                    "outline-variant": "#b1b3a9",
+                    "on-tertiary-container": "#645446",
+                    "error-dim": "#5c1202",
+                    "surface": "#fbf9f4",
+                    "secondary-fixed": "#e3e2e2",
+                    "tertiary-container": "#ffe7d5",
+                    "tertiary": "#6d5c4e",
+                    "inverse-surface": "#0e0e0c",
+                    "primary-fixed-dim": "#d6d4d3",
+                    "error": "#9e422c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .headline { font-family: 'Manrope', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen">
+<!-- SideNavBar Shell -->
+<aside class="flex flex-col h-full py-8 bg-[#fbf9f4] dark:bg-stone-950 h-screen w-64 fixed left-0 top-0 border-r-0 font-['Manrope'] font-light tracking-wide z-50">
+<div class="px-8 mb-12">
+<h1 class="text-lg font-light tracking-[0.2em] text-[#31332c] dark:text-stone-100 uppercase">Studio Eclecea</h1>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant mt-1">Admin Console</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center px-8 py-3 text-[#5e6058] dark:text-stone-500 pl-4 hover:text-[#31332c] dark:hover:text-stone-200 transition-colors duration-300" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="dashboard">dashboard</span>
+<span class="text-sm">Dashboard</span>
+</a>
+<a class="flex items-center px-8 py-3 text-[#6d5c4e] dark:text-[#6d5c4e] font-medium border-l-2 border-[#6d5c4e] pl-4" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="architecture" style="font-variation-settings: 'FILL' 1;">architecture</span>
+<span class="text-sm">Projects</span>
+</a>
+<a class="flex items-center px-8 py-3 text-[#5e6058] dark:text-stone-500 pl-4 hover:text-[#31332c] dark:hover:text-stone-200 transition-colors duration-300" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="mail">mail</span>
+<span class="text-sm">Inquiries</span>
+</a>
+<a class="flex items-center px-8 py-3 text-[#5e6058] dark:text-stone-500 pl-4 hover:text-[#31332c] dark:hover:text-stone-200 transition-colors duration-300" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="perm_media">perm_media</span>
+<span class="text-sm">Media</span>
+</a>
+<a class="flex items-center px-8 py-3 mt-auto text-[#5e6058] dark:text-stone-500 pl-4 hover:text-[#31332c] dark:hover:text-stone-200 transition-colors duration-300" href="#">
+<span class="material-symbols-outlined mr-4" data-icon="settings">settings</span>
+<span class="text-sm">Settings</span>
+</a>
+</nav>
+<div class="px-8 mt-auto flex items-center gap-3 pt-8">
+<div class="w-8 h-8 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="Studio Eclecea Admin Profile" data-alt="professional portrait of an architect in a minimalist studio setting with neutral colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOOuDp1IRS9NaoqxAX7vNtX24fRrYDk1ixra30aefvnZ4kfBtVklLgQAlYRGjH6FL6Z5-hu1qbdO8bpjJrv_IOdO60TfrK7zqzyFAr24NB3Sc3gaNrEY4yJsxn8UWp7gCGYMczuCzESLFj6RWH3wcN-NdNoEqv8uCBerjT_5-G8AkhOkflZAhimEgP811ag0foriftHZppN4DMpERR8gDj3nLcHmFPQn1eUTTS1o5g3U0GS1vNaUWzjfKuwp6b-cikwLtDdjC8LD2q"/>
+</div>
+<div class="text-[11px] font-medium text-on-surface uppercase tracking-tight">Admin Profile</div>
+</div>
+</aside>
+<!-- Main Workspace -->
+<div class="ml-64 flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-12 py-6 docked full-width top-0 sticky z-40 bg-[#fbf9f4]/80 dark:bg-stone-950/80 backdrop-blur-md border-b border-[#31332c]/5 dark:border-white/5 shadow-[0_20px_40px_rgba(49,51,44,0.04)] font-['Manrope'] font-light tracking-tight">
+<div class="flex items-center gap-6">
+<div class="flex flex-col">
+<input class="bg-transparent border-none p-0 text-xl font-light text-[#31332c] dark:text-stone-100 focus:ring-0 w-80" placeholder="Enter project title..." type="text" value="The Monolith Residence"/>
+<div class="flex items-center gap-2 mt-1">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant font-medium">Draft</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined p-2 text-on-surface-variant hover:opacity-80 transition-opacity" data-icon="visibility">visibility</button>
+<button class="text-sm font-medium text-primary px-6 py-2 border border-primary/20 rounded hover:bg-primary-container transition-all active:scale-95">Save Draft</button>
+<button class="text-sm font-medium bg-primary text-on-primary px-8 py-2 rounded hover:opacity-90 transition-all active:scale-95">Publish</button>
+<button class="material-symbols-outlined p-2 text-on-surface-variant hover:opacity-80 transition-opacity" data-icon="more_vert">more_vert</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-12 py-12 max-w-7xl mx-auto w-full">
+<div class="grid grid-cols-12 gap-12">
+<!-- Left Column: Primary Content -->
+<div class="col-span-8 space-y-12">
+<!-- Basic Information -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h2 class="text-lg font-light tracking-tight text-on-surface uppercase italic">Basic Information</h2>
+<div class="h-px flex-1 bg-outline-variant/10 ml-6"></div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-lg space-y-8">
+<div class="grid grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Project Title</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:border-tertiary focus:ring-0 px-0 py-2 text-on-surface transition-colors" type="text" value="The Monolith Residence"/>
+</div>
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Slug</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:border-tertiary focus:ring-0 px-0 py-2 text-on-surface transition-colors italic" type="text" value="the-monolith-residence"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Category</label>
+<select class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:border-tertiary focus:ring-0 px-0 py-2 text-on-surface appearance-none cursor-pointer">
+<option selected="">Residential</option>
+<option>Commercial</option>
+<option>Hospitality</option>
+<option>Interior Design</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Location</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:border-tertiary focus:ring-0 px-0 py-2 text-on-surface transition-colors" placeholder="e.g., Zurich, Switzerland" type="text"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Content Details -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h2 class="text-lg font-light tracking-tight text-on-surface uppercase italic">Project Content</h2>
+<div class="h-px flex-1 bg-outline-variant/10 ml-6"></div>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-lg space-y-8">
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Short Description</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:border-tertiary focus:ring-0 px-0 py-2 text-on-surface transition-colors resize-none" placeholder="A brief architectural statement..." rows="2"></textarea>
+</div>
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Full Description</label>
+<div class="mt-4 border border-outline-variant/20 rounded-sm min-h-[300px] p-6 bg-surface-container-low/30">
+<div class="flex gap-4 mb-6 border-b border-outline-variant/10 pb-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-on-surface" data-icon="format_bold">format_bold</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-on-surface" data-icon="format_italic">format_italic</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-on-surface" data-icon="format_list_bulleted">format_list_bulleted</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-on-surface" data-icon="link">link</span>
+</div>
+<p class="text-on-surface-variant/60 italic text-sm">Start drafting the architectural narrative here...</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Media Management -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h2 class="text-lg font-light tracking-tight text-on-surface uppercase italic">Media Gallery</h2>
+<div class="h-px flex-1 bg-outline-variant/10 ml-6"></div>
+</div>
+<div class="grid grid-cols-3 gap-6">
+<!-- Cover Image -->
+<div class="col-span-1 space-y-4">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Cover Image</label>
+<div class="aspect-[4/5] bg-surface-container-high rounded overflow-hidden group relative cursor-pointer border border-dashed border-outline-variant/40">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="architectural shot of a modern concrete monolith residence at dusk with moody ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiwzCBBxwBQB6aYlzpLfQ9aV4YRj-pgVFs1qt9foKUvvVM5wagqp-WTVub3D38DXX8cBBoO8FPV83MimuEtSGOiCNFX4Yu4KZz94ARH593DiYfz0V1oDB6bndVGfziUmTCwUhzSSy7WGPICNZ1Ny1kpQ-GbTJuJkgt-fnNvasp-2jOWJxJZL1UOfVVX37dUGxTpvI-oSuslwNCO2Svf_OiUTE_K4OhuwoN-IOyNUEfNmZ10zh46CDvUfq4F9TPD3PZjYBeaixezlG7"/>
+<div class="absolute inset-0 bg-on-surface/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="text-white text-xs uppercase tracking-widest font-medium">Change Cover</span>
+</div>
+</div>
+</div>
+<!-- Gallery Grid -->
+<div class="col-span-2 space-y-4">
+<div class="flex items-center justify-between">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Gallery Images</label>
+<button class="text-[10px] uppercase tracking-widest text-tertiary font-bold hover:underline">Add Media</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-video bg-surface-container-high rounded relative group border border-outline-variant/10">
+<img class="w-full h-full object-cover grayscale" data-alt="interior view of a minimalist living space with raw concrete walls and large windows showing nature" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKIIL3jehHeO_T8BXxRlApbdpZwl_o61FOjTlD4vX640jpNRXZucQ-JRVQ-Fc_8F9kA6DtpULEEQA88Uu4zBKDF77thym7GqGdAA2xtQx9b7Ir7iTD09-O2Zm4mb17anLIh4kOEd6eW_XhDY7zjC-AO6m0xKExSPNOlziwujvx_AC03nGAqtez0RN1V2X0_VZKNbRX8fWz6szxWnTdKVFvO9HLUSVvGCQwcfpHkAKmxF2kxCxhJBCNppzqV1xn3wvvt0Y2oNZ1EeAh"/>
+<div class="absolute top-2 right-2 flex gap-2">
+<button class="bg-white/90 p-1 rounded-sm"><span class="material-symbols-outlined text-xs" data-icon="drag_indicator">drag_indicator</span></button>
+<button class="bg-white/90 p-1 rounded-sm"><span class="material-symbols-outlined text-xs text-error" data-icon="delete">delete</span></button>
+</div>
+</div>
+<div class="aspect-video bg-surface-container-high rounded relative group border border-outline-variant/10">
+<img class="w-full h-full object-cover grayscale" data-alt="close up detail of architectural shadows on a textured limestone wall during late afternoon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlULB57e9AptdQRh0fTyLMMrSL-2PQN2WBa7q8ArzwbD81ijkDlG_XktQVG99-c2zFbPSxYvw9Pql2liW59qjjox6RyErsAGF3tX9Q4PB_-d4IcVBQEttOecDD-X9u0PIyFSFCAvWXWh2PqP0nqzGHMi4zrZxYIGpci28vAsJuu_EbJDAIFxJ8sE8nnoN5SQguvOfM4WQDPztDLfauUpr7uJjXQ7Dsxj7i54Fj2BVVXwzwKgaON6NHwdtuibWMmNMr5bSEwZHiZQKy"/>
+<div class="absolute top-2 right-2 flex gap-2">
+<button class="bg-white/90 p-1 rounded-sm"><span class="material-symbols-outlined text-xs" data-icon="drag_indicator">drag_indicator</span></button>
+<button class="bg-white/90 p-1 rounded-sm"><span class="material-symbols-outlined text-xs text-error" data-icon="delete">delete</span></button>
+</div>
+</div>
+<div class="aspect-video border border-dashed border-outline-variant/40 rounded flex flex-col items-center justify-center gap-2 group hover:bg-surface-container-low transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-outline-variant" data-icon="add_a_photo">add_a_photo</span>
+<span class="text-[10px] uppercase tracking-widest text-on-surface-variant">Upload New</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Settings & Classification -->
+<div class="col-span-4 space-y-12">
+<!-- Classification -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h2 class="text-sm font-light tracking-tight text-on-surface uppercase italic">Classification</h2>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg space-y-6 border border-outline-variant/5">
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Service Type</label>
+<div class="flex flex-wrap gap-2 pt-2">
+<button class="px-4 py-1.5 text-[10px] uppercase tracking-widest border border-tertiary bg-tertiary text-white rounded-full">Architecture</button>
+<button class="px-4 py-1.5 text-[10px] uppercase tracking-widest border border-outline-variant/30 text-on-surface-variant rounded-full hover:border-tertiary transition-colors">Interior</button>
+<button class="px-4 py-1.5 text-[10px] uppercase tracking-widest border border-outline-variant/30 text-on-surface-variant rounded-full hover:border-tertiary transition-colors">Landscape</button>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Business Model</label>
+<select class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:border-tertiary focus:ring-0 px-0 py-2 text-sm appearance-none">
+<option>Turnkey Project</option>
+<option>Consultancy</option>
+<option>Design Only</option>
+</select>
+</div>
+</div>
+</section>
+<!-- SEO Settings -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h2 class="text-sm font-light tracking-tight text-on-surface uppercase italic">SEO Meta</h2>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg space-y-6 border border-outline-variant/5">
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">SEO Title</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:border-tertiary focus:ring-0 px-0 py-2 text-sm" type="text" value="Modern Concrete Residence | Studio Eclecea"/>
+</div>
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Meta Description</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:border-tertiary focus:ring-0 px-0 py-2 text-sm resize-none" placeholder="Search engine description..." rows="3"></textarea>
+</div>
+</div>
+</section>
+<!-- Configuration -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h2 class="text-sm font-light tracking-tight text-on-surface uppercase italic">Global Settings</h2>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg space-y-6 border border-outline-variant/5">
+<div class="flex items-center justify-between py-2">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Featured Project</label>
+<button class="relative inline-flex h-5 w-10 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out bg-tertiary">
+<span class="translate-x-5 pointer-events-none inline-block h-4 w-4 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"></span>
+</button>
+</div>
+<div class="space-y-2">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Sort Order</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:border-tertiary focus:ring-0 px-0 py-2 text-sm" type="number" value="12"/>
+</div>
+<div class="space-y-2 pt-4">
+<label class="text-[10px] uppercase tracking-widest text-on-surface-variant font-semibold">Project Tags</label>
+<div class="flex flex-wrap gap-2 mt-2">
+<span class="text-[9px] bg-surface-container-high px-2 py-1 rounded text-on-surface-variant uppercase">Concrete</span>
+<span class="text-[9px] bg-surface-container-high px-2 py-1 rounded text-on-surface-variant uppercase">Minimalist</span>
+<span class="text-[9px] border border-dashed border-outline-variant/40 px-2 py-1 rounded text-on-surface-variant uppercase cursor-pointer hover:bg-surface-container">+ Tag</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Video Links -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h2 class="text-sm font-light tracking-tight text-on-surface uppercase italic">Video</h2>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg space-y-4 border border-outline-variant/5">
+<div class="flex items-center gap-3 bg-surface-container-low p-3 rounded group">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="play_circle">play_circle</span>
+<div class="flex-1 overflow-hidden">
+<p class="text-[10px] truncate text-on-surface-variant">vimeo.com/architecture/monolith-walkthrough</p>
+</div>
+<button class="opacity-0 group-hover:opacity-100 transition-opacity"><span class="material-symbols-outlined text-xs text-error" data-icon="close">close</span></button>
+</div>
+<button class="w-full border border-dashed border-outline-variant/30 py-3 rounded text-[10px] uppercase tracking-widest text-on-surface-variant hover:border-tertiary transition-colors">Add Video URL</button>
+</div>
+</section>
+</div>
+</div>
+</main>
+</div>
+</body></html>

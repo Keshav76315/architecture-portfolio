@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@200;300;400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#5c5b5b",
+                    "tertiary-fixed-dim": "#f0d9c7",
+                    "surface-container-low": "#f5f4ed",
+                    "tertiary-fixed": "#ffe7d5",
+                    "primary-fixed-dim": "#d6d4d3",
+                    "on-error": "#fff7f6",
+                    "surface-bright": "#fbf9f4",
+                    "secondary-fixed": "#e3e2e2",
+                    "error-container": "#fe8b70",
+                    "error": "#9e422c",
+                    "primary": "#5f5e5e",
+                    "error-dim": "#5c1202",
+                    "inverse-surface": "#0e0e0c",
+                    "on-primary-container": "#525151",
+                    "on-background": "#31332c",
+                    "surface-dim": "#d9dbcf",
+                    "secondary": "#5f5f5f",
+                    "inverse-on-surface": "#9e9d99",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#5f5e5e",
+                    "on-tertiary": "#fff7f4",
+                    "inverse-primary": "#ffffff",
+                    "background": "#fbf9f4",
+                    "surface-container": "#efeee6",
+                    "on-secondary-container": "#515252",
+                    "tertiary-container": "#ffe7d5",
+                    "secondary-fixed-dim": "#d5d4d4",
+                    "surface": "#fbf9f4",
+                    "surface-container-highest": "#e2e3d9",
+                    "primary-fixed": "#e4e2e1",
+                    "on-tertiary-fixed-variant": "#6f5e50",
+                    "secondary-container": "#e3e2e2",
+                    "primary-container": "#e4e2e1",
+                    "on-surface-variant": "#5e6058",
+                    "on-primary-fixed": "#3f3f3f",
+                    "tertiary-dim": "#605043",
+                    "outline": "#797c73",
+                    "on-tertiary-container": "#645446",
+                    "on-primary": "#faf7f6",
+                    "surface-container-high": "#e8e9e0",
+                    "tertiary": "#6d5c4e",
+                    "on-surface": "#31332c",
+                    "on-secondary-fixed-variant": "#5b5b5c",
+                    "primary-dim": "#535252",
+                    "outline-variant": "#b1b3a9",
+                    "on-secondary-fixed": "#3f3f40",
+                    "on-tertiary-fixed": "#514235",
+                    "secondary-dim": "#525353",
+                    "surface-variant": "#e2e3d9",
+                    "on-secondary": "#faf8f8",
+                    "on-error-container": "#742410"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #fbf9f4; color: #31332c; font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24; vertical-align: middle; }
+        .headline-lg { font-family: 'Manrope', sans-serif; font-weight: 200; line-height: 1.1; letter-spacing: 0.02em; }
+        .headline-md { font-family: 'Manrope', sans-serif; font-weight: 300; letter-spacing: 0.05em; }
+        .label-md { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; }
+        .architectural-shadow { box-shadow: 0 20px 40px rgba(49, 51, 44, 0.04); }
+    </style>
+</head>
+<body>
+<!-- TopNavBar Component Execution -->
+<nav class="w-full top-0 sticky bg-[#fbf9f4] dark:bg-stone-950 z-50">
+<div class="flex justify-between items-center max-w-screen-2xl mx-auto px-12 py-8">
+<a class="font-['Manrope'] font-light text-2xl tracking-widest text-[#31332c] dark:text-stone-100" href="/">Studio Eclecea</a>
+<div class="hidden md:flex items-center space-x-12">
+<a class="font-['Manrope'] font-light tracking-[0.05em] uppercase text-sm text-[#6d5c4e] dark:text-stone-100 border-b border-[#6d5c4e] pb-1 transition-all duration-300" href="#">Home</a>
+<a class="font-['Manrope'] font-light tracking-[0.05em] uppercase text-sm text-[#5e6058] dark:text-stone-400 hover:text-[#6d5c4e] transition-colors duration-500" href="#">About</a>
+<a class="font-['Manrope'] font-light tracking-[0.05em] uppercase text-sm text-[#5e6058] dark:text-stone-400 hover:text-[#6d5c4e] transition-colors duration-500" href="#">Projects</a>
+<a class="font-['Manrope'] font-light tracking-[0.05em] uppercase text-sm text-[#5e6058] dark:text-stone-400 hover:text-[#6d5c4e] transition-colors duration-500" href="#">Contact</a>
+</div>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="px-6 md:px-12 py-12 md:py-20">
+<div class="max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+<div class="lg:col-span-7">
+<h1 class="headline-lg text-5xl md:text-7xl mb-8 text-on-surface">
+                        Practical architecture and interior design for spaces that work beautifully.
+                    </h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-xl font-light leading-relaxed mb-10">
+                        Based in Ludhiana, Punjab, serving homeowners, retail, hospitality, and commercial clients across North India.
+                    </p>
+<div class="flex flex-wrap gap-6">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg label-md hover:bg-on-surface transition-colors duration-300">
+                            View Projects
+                        </button>
+<button class="border border-primary text-primary px-8 py-4 rounded-lg label-md hover:bg-surface-container-low transition-colors duration-300">
+                            Discuss Your Project
+                        </button>
+</div>
+</div>
+<div class="lg:col-span-5">
+<div class="aspect-[4/5] bg-surface-container overflow-hidden rounded">
+<img alt="Modern minimalist architectural interior" class="w-full h-full object-cover grayscale-[20%] contrast-[1.05]" data-alt="Minimalist modern living space with clean concrete lines, natural oak accents, and soft morning light flooding through large floor-to-ceiling windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr91Ndwd8_0D8STPr_fY59tU4J4Cz4sAAKuw2x0tHsJb252csvPgogkiua-w_GBEPKMnlBRscXed1q0e93tYVA6quRuPdQ8SXXd-5VwbJRzTBBpxA78afiCaWlCmbPTQdCWgvFfO8YpasqjPCnGHhutPRpV8ekaJGcDln_YPT2YBp_-5cra9Ncy2ibQ57SqIhkjin5kv5ppdoOjFTfz6urop7z9AewtFNVeUnLkEP_pC9Ckg94wavXw6fSkK0Qm1uyn5tI-AEOpmCh"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Numerical Proof Strip -->
+<section class="bg-surface-container-low py-16">
+<div class="max-w-screen-2xl mx-auto px-12">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4 items-start">
+<div class="space-y-2">
+<span class="headline-md text-3xl">50+</span>
+<p class="label-md text-on-surface-variant">Projects Delivered</p>
+</div>
+<div class="space-y-2">
+<span class="headline-md text-3xl">12</span>
+<p class="label-md text-on-surface-variant">Sectors Served</p>
+</div>
+<div class="space-y-2">
+<span class="headline-md text-3xl">2</span>
+<p class="label-md text-on-surface-variant">Service Models</p>
+</div>
+<div class="space-y-2 border-l border-outline-variant/20 pl-6 hidden md:block">
+<p class="text-sm font-light text-on-surface leading-snug">Based in Ludhiana, serving North India's emerging landscapes.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Intro Section: Architectural Lead -->
+<section class="px-6 md:px-12 py-32 bg-surface">
+<div class="max-w-screen-2xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-12">
+<div class="md:col-span-8">
+<h2 class="headline-lg text-4xl md:text-5xl text-on-surface leading-tight">
+                        We believe that minimalism isn't the absence of things, but the presence of clarity.
+                    </h2>
+</div>
+<div class="md:col-start-9 md:col-span-4 self-end">
+<p class="body-lg text-on-surface-variant font-light leading-relaxed">
+                        Studio Eclecea's approach integrates structural integrity with aesthetic restraint. Every project is a dialogue between the practical needs of the user and the poetic potential of the site.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="px-6 md:px-12 py-32 bg-surface-container-low">
+<div class="max-w-screen-2xl mx-auto">
+<div class="mb-20">
+<span class="label-md text-tertiary">Our Services</span>
+<h3 class="headline-md text-3xl mt-4">Consultancy to Turnkey</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-outline-variant/10">
+<div class="bg-surface-container-low pr-12 pb-12 md:pb-0">
+<span class="material-symbols-outlined text-4xl text-primary mb-6">architecture</span>
+<h4 class="headline-md text-2xl mb-4 uppercase tracking-wider">Architecture Design</h4>
+<p class="text-on-surface-variant font-light mb-8 max-w-sm">
+                            From conceptual blueprints to site supervision, we manage the structural evolution of residential and commercial spaces.
+                        </p>
+<ul class="space-y-4 text-sm uppercase tracking-widest text-on-surface-variant font-medium">
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-tertiary rounded-full"></span> Site Analysis</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-tertiary rounded-full"></span> 3D Visualization</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-tertiary rounded-full"></span> Liaisoning</li>
+</ul>
+</div>
+<div class="bg-surface-container-low md:pl-12 pt-12 md:pt-0">
+<span class="material-symbols-outlined text-4xl text-primary mb-6">chair</span>
+<h4 class="headline-md text-2xl mb-4 uppercase tracking-wider">Interior Design</h4>
+<p class="text-on-surface-variant font-light mb-8 max-w-sm">
+                            Tailored environments that prioritize ergonomics, lighting, and material tactility for retail and hospitality.
+                        </p>
+<ul class="space-y-4 text-sm uppercase tracking-widest text-on-surface-variant font-medium">
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-tertiary rounded-full"></span> Material Curation</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-tertiary rounded-full"></span> Custom Furniture</li>
+<li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-tertiary rounded-full"></span> Turnkey Execution</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="px-6 md:px-12 py-32 bg-surface">
+<div class="max-w-screen-2xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+<div class="space-y-6">
+<span class="label-md text-on-surface-variant opacity-50">01</span>
+<h5 class="headline-md text-xl">Practical Design Thinking</h5>
+<p class="body-lg text-on-surface-variant font-light">We solve real-world spatial problems before applying aesthetic layers, ensuring your space works as well as it looks.</p>
+</div>
+<div class="space-y-6">
+<span class="label-md text-on-surface-variant opacity-50">02</span>
+<h5 class="headline-md text-xl">Strong Attention to Detail</h5>
+<p class="body-lg text-on-surface-variant font-light">From the shadow gap of a baseboard to the tactile quality of a door handle, no detail is too small for our scrutiny.</p>
+</div>
+<div class="space-y-6">
+<span class="label-md text-on-surface-variant opacity-50">03</span>
+<h5 class="headline-md text-xl">Experience Across Sectors</h5>
+<p class="body-lg text-on-surface-variant font-light">Our portfolio spans high-end residential to boutique retail and commercial hubs throughout Punjab and beyond.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Projects -->
+<section class="px-6 md:px-12 py-32 bg-surface">
+<div class="max-w-screen-2xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<span class="label-md text-tertiary">Portfolio</span>
+<h3 class="headline-md text-4xl mt-4">Selected Works</h3>
+</div>
+<a class="label-md border-b border-primary pb-1 hover:text-tertiary transition-colors duration-300" href="#">Explore All</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Project 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-highest overflow-hidden mb-6">
+<img alt="Modern Villa Ludhiana" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Exquisite modern villa facade at dusk with warm linear lighting accentuating clean concrete slabs and a calm reflection pool" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABtBqAiwlkzxgh1D9ryecal5MY76emdEAxVtt4iiHl5I2DzwaRB0RVECN3-3djez5e5jOLcZYPHwGX2FigqJKIWbVIDIcPTE2-s0ozQTMQiHOltvtN1vmvBFJpZ1X8lyCQXHLG39H1i_bCRC8B6a6Ndl9ETkWj2F-Fa4F-8Arj9keKBGgtgYgchg6GQIfeUeywpxyBziwgT92KaEnHLYgsKuzmKXTCLMbhpeO2mw5LO953KCnAy--ifQWt1bPpewz8cdCMNF9qQHEE"/>
+</div>
+<h6 class="headline-md text-lg">The Concrete Pavilion</h6>
+<p class="label-md text-on-surface-variant mt-2">Residential • Ludhiana</p>
+</div>
+<!-- Project 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-highest overflow-hidden mb-6">
+<img alt="Retail Boutique Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Boutique retail interior with minimalist brass clothing racks, monochromatic stone flooring, and intentional shadows casting architectural patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFQZzQRRu-iCDucK4PHIs5sDQAa3Sp6YN6_18ZVjBoXTPHA-urdn-6jUZsTNNm4AsUNWJUP_SRNkbBIQ_-s8-CfuJBackOy2PpRf7nruMObL22tOsvLeSghz-Gm8cP2YMU4suzhvbmr_BRTkZZPvMA4TUS_LQQskT7nYufliVbOf54owFVoL3dDWIRM8of_KljS9MA30WLYXcNompJqn05EiVGF-iw7i1ol-9A_y94NKsbnQ-dYEdUuWUFuBrABhTWB50KuDGwPI7m"/>
+</div>
+<h6 class="headline-md text-lg">Linen &amp; Stone Atelier</h6>
+<p class="label-md text-on-surface-variant mt-2">Retail • Chandigarh</p>
+</div>
+<!-- Project 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] bg-surface-container-highest overflow-hidden mb-6">
+<img alt="Commercial Office Space" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" data-alt="Sleek open-plan corporate office featuring fluted glass partitions, mid-century modern furniture, and a sophisticated muted color palette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-oiA5htJpX5JCprhiXC7ocTWqqgOqVmE6N8Z-AofW2HUT2tbi3bBsxg1DVziqxTMAslSUd9fhxIBjxP3upMTQWQ3DGpQkqYAoeURncVpW9eS8mVSY5o5jC5C4G5Qt04n2BznhIx3h90vbDPwf55gudOqBX2-bHINmrhAC0z8ZKMuikuhFZ1TW1g6OyKQQGBPGeS76oZig7WZroBOeKJlheG5nqXYGIUJzLAL31Z2dkCKgscUQXM7-ZfPaRvmEtDL7ikfnY0NTrWPp"/>
+</div>
+<h6 class="headline-md text-lg">Tech Hub Headquarters</h6>
+<p class="label-md text-on-surface-variant mt-2">Commercial • Gurgaon</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Closing CTA -->
+<section class="px-6 md:px-12 py-40 bg-surface-container-low text-center">
+<div class="max-w-3xl mx-auto">
+<h2 class="headline-lg text-5xl md:text-6xl mb-12">Ready to transform your space?</h2>
+<button class="bg-primary text-on-primary px-12 py-5 rounded-lg label-md architectural-shadow hover:bg-on-surface transition-all duration-300">
+                    Get in Touch
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer Component Execution -->
+<footer class="w-full py-20 px-12 bg-[#f5f4ed] dark:bg-stone-900">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 max-w-screen-2xl mx-auto">
+<div class="space-y-4">
+<p class="font-['Inter'] font-normal text-xs tracking-wider uppercase text-[#5f5e5e] dark:text-stone-300">
+                    © 2024 Studio Eclecea. All Rights Reserved.
+                </p>
+</div>
+<div class="flex flex-col md:flex-row gap-8 md:gap-16">
+<span class="font-['Inter'] font-normal text-xs tracking-wider uppercase text-[#5e6058] dark:text-stone-400">
+                    London • New York
+                </span>
+<a class="font-['Inter'] font-normal text-xs tracking-wider uppercase text-[#5e6058] dark:text-stone-400 hover:text-[#6d5c4e] underline-offset-4 underline transition-all duration-300" href="mailto:info@studioeclecea.com">
+                    info@studioeclecea.com
+                </a>
+</div>
+<div class="text-[#5e6058] font-['Inter'] font-normal text-xs tracking-wider uppercase">
+                +91 98XXX XXXXX • Ludhiana, Punjab
+            </div>
+</div>
+</footer>
+</body></html>

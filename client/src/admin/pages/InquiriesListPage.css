@@ -1,0 +1,195 @@
+.inquiries-list__header {
+  margin-bottom: var(--space-6);
+}
+
+.inquiries-list__empty {
+  padding: var(--space-12) 0;
+  text-align: center;
+}
+
+.inquiries-list__container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.inquiry-card {
+  background-color: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  transition: border-color var(--transition-base);
+}
+
+.inquiry-card.status-new {
+  border-left: 4px solid var(--tertiary);
+}
+
+.inquiry-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-3) var(--space-4);
+  cursor: pointer;
+  background-color: transparent;
+  transition: background-color var(--transition-base);
+}
+
+.inquiry-card__header:hover {
+  background-color: var(--surface-container-low);
+}
+
+.inquiry-card__primary {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.text-secondary {
+  color: var(--on-surface-variant);
+}
+
+.inquiry-card__secondary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.status-badge {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.status-badge--new {
+  background-color: var(--tertiary);
+  color: var(--on-primary);
+}
+
+.status-badge--contacted {
+  background-color: rgba(109, 92, 78, 0.15); /* Tertiary with opacity */
+  color: var(--tertiary);
+}
+
+.status-badge--closed {
+  background-color: var(--surface-container-high);
+  color: var(--on-surface-variant);
+}
+
+.expand-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--on-surface-variant);
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ─── Details ────────────────────────────────────────── */
+
+.inquiry-card__details {
+  padding: var(--space-4);
+  border-top: 1px solid var(--outline-variant);
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.inquiry-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: var(--space-6);
+  margin-bottom: var(--space-6);
+}
+
+.inquiry-meta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: 0.9rem;
+  color: var(--on-surface);
+}
+
+.inquiry-meta strong {
+  font-weight: var(--weight-medium);
+  color: var(--on-surface-variant);
+  margin-right: 8px;
+}
+
+.inquiry-meta p {
+  margin: 0;
+}
+
+.inquiry-message {
+  font-size: 0.95rem;
+}
+
+.inquiry-message strong {
+  display: block;
+  font-weight: var(--weight-medium);
+  color: var(--on-surface-variant);
+  margin-bottom: var(--space-2);
+}
+
+.message-content {
+  background-color: var(--surface-container-lowest);
+  border: 1px solid var(--outline-variant);
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  white-space: pre-wrap;
+  line-height: 1.6;
+}
+
+/* ─── Actions ────────────────────────────────────────── */
+
+.inquiry-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: 1px dashed var(--outline-variant);
+}
+
+.status-buttons {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.btn-status {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  letter-spacing: var(--tracking-wide);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--outline-variant);
+  background-color: var(--surface-container-lowest);
+  color: var(--on-surface);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.btn-status:hover {
+  border-color: var(--outline);
+}
+
+.btn-status.active {
+  background-color: var(--on-surface);
+  color: var(--surface);
+  border-color: var(--on-surface);
+}
+
+/* ─── Responsive ─────────────────────────────────────── */
+
+@media (max-width: 768px) {
+  .inquiry-grid {
+    grid-template-columns: 1fr;
+  }
+}

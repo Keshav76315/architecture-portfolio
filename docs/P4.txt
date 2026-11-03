@@ -1,0 +1,403 @@
+Visual Brief
+------------------
+Overall direction: Sleek, modern, and minimal.
+
+Content style: Informative without feeling dense.
+
+Layout goal: No-clutter aesthetic with strong whitespace and clear grouping.
+
+Visual priority: Project imagery first, supporting text second.
+
+Motion: Smooth, subtle animations that enhance clarity but never slow down or distract from the experience.
+
+Colour Scheme
+----------------------
+Background: Warm white or soft off-white.
+
+Primary text: Charcoal / near-black.
+
+Secondary text: Muted gray.
+
+Accent color: One restrained architectural tone, such as olive, stone, deep taupe, or muted bronze.
+
+Divider/border color: Very light gray.
+
+Typography
+-----------------------
+Display / H1 / hero headings: light or thin-looking sans serif
+
+Section headings: regular or medium sans serif
+
+Body text: regular weight sans serif
+
+Use light/thin only for large display headings.
+
+Use regular for body text.
+
+Use medium for navigation, buttons, labels, and form fields.
+
+Buttons / nav / labels: medium weight sans serif
+
+Spacing
+-----------------------
+Base spacing unit: 8px
+
+Common steps: 8 / 16 / 24 / 32 / 48 / 64 / 96
+
+Use larger gaps between major sections and smaller gaps inside related blocks.
+
+Grid/Layout
+---------------------
+Desktop: 12-column grid.
+
+Tablet/mobile: simplified stacked layout.
+
+Content width: keep text blocks narrower than image blocks for readability.
+
+Alignment: strong left alignment for text-heavy content, consistent margins throughout.
+
+Buttons
+--------------------
+Primary button: dark filled button with light text.
+
+Secondary button: transparent or white background with dark border.
+
+Hover behavior: slight color shift or subtle lift, not dramatic animation.
+
+Motion
+--------------------
+
+Use motion for:
+
+hover feedback,
+
+button transitions,
+
+image reveal on scroll,
+
+section fade/slide-in,
+
+project card hover states.
+
+Avoid:
+
+heavy parallax,
+
+long page-load animations,
+
+motion on every element,
+
+anything that delays reading or clicking.
+
+* Motion should support hierarchy, feedback, or transition, never exist only for decoration.
+
+WireFrames
+-------------------
+Home page wireframe
+
+Layout
+
+Navbar
+
+Logo
+
+Home
+
+About
+
+Projects
+
+Contact
+
+Hero section
+Large hero image or hero video placeholder
+
+Hero headline: “Practical architecture and interior design for spaces that work beautifully.”
+
+Hero subheadline
+
+Two CTA buttons:
+
+View Projects
+
+Discuss Your Project
+
+Wireframe note:
+Keep the hero visually dominant, with the headline and CTA placed clearly over or beside the media. Limit the hero to one strong message and two CTAs at most so the page stays focused.
+
+Numerical attractors / proof strip
+X+ Projects
+
+X Sectors Served
+
+2 Service Models
+
+Based in Ludhiana, serving North India
+
+Wireframe note:
+Place this directly below the hero as a clean horizontal strip or 2x2 stat grid, because trust signals close to the top help visitors assess credibility quickly.
+
+Intro section
+Short introductory paragraph about Studio Eclecea
+
+Optional supporting image or empty breathing space in low fidelity
+
+Wireframe note:
+Keep this section short and left-aligned, with generous white space so it acts as a calm transition from hero to service explanation.
+
+Services section
+Section heading
+
+Two main service blocks:
+
+Architecture Design
+
+Interior Design
+
+Small supporting note on:
+
+Turnkey
+
+Consultancy
+
+Wireframe note:
+Use either a 2-column block or two service cards. Keep it simple and avoid long descriptions on the Home page.
+
+Why choose us
+Section heading
+
+3 short differentiator points:
+
+Practical design thinking
+
+Strong attention to detail
+
+Experience across sectors
+
+Wireframe note:
+This can be presented as three aligned text cards or three iconless columns. Keep it restrained and text-led.
+
+Closing CTA section
+Short CTA line:
+
+“Have a project in mind? Let’s discuss it.”
+
+One strong button:
+
+Contact Us / Discuss Your Project
+
+Wireframe note:
+A lower-page CTA helps capture visitors who have scrolled through proof and are more ready to act.
+
+Footer
+Location
+
+Contact number
+
+-------------------
+
+About Page:
+Layout
+
+Navbar
+
+Logo
+
+Home
+
+About
+
+Projects
+
+Contact
+
+Page hero
+
+Page title: “Designing with purpose, detail, and practicality.”
+
+Short intro paragraph
+
+Optional side image or background image
+
+Studio overview section
+
+2-column layout
+
+Left: short about text
+
+Right: supporting image or blank space in low-fi
+
+Philosophy section
+
+Section heading
+
+One paragraph block
+
+How we work section
+
+3-step or 3-block horizontal/stacked layout:
+
+Understand requirements
+
+Develop with planning and detail
+
+Deliver grounded, refined outcomes
+
+Business models section
+
+Two cards or two columns:
+
+Consultancy
+
+Turnkey
+
+Closing statement + CTA
+
+Short line
+
+Button: “Discuss Your Project”
+
+Footer
+
+Location
+
+Contact number
+
+-----------------------
+
+Projects Page:
+
+Layout
+Navbar
+
+Page heading + intro
+
+Heading
+
+1 short paragraph
+
+Category filters
+
+Residential
+
+Retail
+
+Hospitality
+
+Commercial
+
+Institutional
+
+Projects grid
+
+2 or 3 columns on desktop
+
+Each card includes:
+
+image thumbnail
+
+project title
+
+category/location line
+
+Optional CTA strip
+
+“Planning a similar project? Get in touch.”
+
+Footer
+
+* Each card should link clearly to a project detail page, not just enlarge an image, because users need a stronger journey from preview to proof.
+--------------------
+
+Project Detail Page:
+
+Layout
+Navbar
+
+Project title block
+
+Project name
+
+Short metadata line: category, location, scope
+
+Hero media
+
+one large image or video placeholder
+
+Project description
+
+short paragraph or two
+
+Project facts strip
+
+location
+
+type
+
+service model
+
+optional year/status
+
+Gallery
+
+stacked image blocks or masonry/grid placeholder
+
+optional video block inserted within gallery
+
+CTA
+
+“Have a similar project in mind?”
+
+button to Contact
+
+Footer
+
+--------------------
+
+Contact Page:
+
+Layout
+Navbar
+
+Page heading
+
+“Start your project conversation.”
+
+Intro paragraph
+
+Two-column content block
+
+Left column: business contact details, founder details, location
+
+Right column: contact form
+
+Response expectation note
+
+short reassurance below or beside form
+
+Optional social links row
+
+Footer
+
+Form layout
+Fields:
+
+Name
+
+Email
+
+Phone
+
+Project type
+
+Location
+
+Service needed
+
+Message
+
+Optional budget/timeline
+
+* Required: Name, Email or Phone, Project type, Message
+
+Optional: Location, Service needed, Budget, Timeline

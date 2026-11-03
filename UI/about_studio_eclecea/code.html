@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@200;300;400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#5f5e5e",
+                    "on-error-container": "#742410",
+                    "secondary-dim": "#525353",
+                    "on-tertiary-container": "#645446",
+                    "on-primary-container": "#525151",
+                    "on-primary-fixed-variant": "#5c5b5b",
+                    "on-surface-variant": "#5e6058",
+                    "inverse-surface": "#0e0e0c",
+                    "surface-container-low": "#f5f4ed",
+                    "primary-fixed-dim": "#d6d4d3",
+                    "on-tertiary": "#fff7f4",
+                    "error-dim": "#5c1202",
+                    "on-secondary-fixed-variant": "#5b5b5c",
+                    "secondary": "#5f5f5f",
+                    "on-secondary-container": "#515252",
+                    "surface-variant": "#e2e3d9",
+                    "on-tertiary-fixed-variant": "#6f5e50",
+                    "primary-container": "#e4e2e1",
+                    "tertiary-fixed": "#ffe7d5",
+                    "surface-container-highest": "#e2e3d9",
+                    "on-secondary": "#faf8f8",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-container": "#e3e2e2",
+                    "surface-container": "#efeee6",
+                    "primary-dim": "#535252",
+                    "on-secondary-fixed": "#3f3f40",
+                    "outline": "#797c73",
+                    "tertiary": "#6d5c4e",
+                    "on-primary-fixed": "#3f3f3f",
+                    "surface-container-high": "#e8e9e0",
+                    "on-error": "#fff7f6",
+                    "secondary-fixed": "#e3e2e2",
+                    "surface-dim": "#d9dbcf",
+                    "surface-tint": "#5f5e5e",
+                    "tertiary-container": "#ffe7d5",
+                    "tertiary-fixed-dim": "#f0d9c7",
+                    "inverse-on-surface": "#9e9d99",
+                    "primary-fixed": "#e4e2e1",
+                    "error-container": "#fe8b70",
+                    "on-tertiary-fixed": "#514235",
+                    "on-background": "#31332c",
+                    "on-primary": "#faf7f6",
+                    "surface-bright": "#fbf9f4",
+                    "outline-variant": "#b1b3a9",
+                    "secondary-fixed-dim": "#d5d4d4",
+                    "on-surface": "#31332c",
+                    "error": "#9e422c",
+                    "background": "#fbf9f4",
+                    "tertiary-dim": "#605043",
+                    "surface": "#fbf9f4",
+                    "inverse-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fbf9f4;
+            color: #31332c;
+        }
+        .manrope-light { font-family: 'Manrope', sans-serif; font-weight: 300; }
+        .manrope-extralight { font-family: 'Manrope', sans-serif; font-weight: 200; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-tertiary/20">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#fbf9f4] dark:bg-stone-950 shadow-[0_20px_40px_rgba(49,51,44,0.04)] transition-all duration-300">
+<div class="flex justify-between items-center px-6 md:px-12 py-8 w-full max-w-screen-2xl mx-auto">
+<div class="text-xl font-light tracking-[0.2em] text-[#31332c] dark:text-stone-100 uppercase font-['Manrope']">
+                Studio Eclecea
+            </div>
+<div class="hidden md:flex gap-12 items-center">
+<a class="font-['Manrope'] font-light tracking-wider text-[#5e6058] dark:text-stone-400 hover:text-[#31332c] transition-all duration-300" href="#">Home</a>
+<a class="font-['Manrope'] font-light tracking-wider text-[#6d5c4e] border-b border-[#6d5c4e] pb-1 transition-all duration-300" href="#">About</a>
+<a class="font-['Manrope'] font-light tracking-wider text-[#5e6058] dark:text-stone-400 hover:text-[#31332c] transition-all duration-300" href="#">Projects</a>
+<a class="font-['Manrope'] font-light tracking-wider text-[#5e6058] dark:text-stone-400 hover:text-[#31332c] transition-all duration-300" href="#">Contact</a>
+</div>
+<button class="md:hidden text-[#5f5e5e]">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-32">
+<!-- Page Hero -->
+<section class="px-6 md:px-12 py-24 max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-7">
+<h1 class="manrope-light text-5xl md:text-7xl lg:text-8xl tracking-tight leading-[1.1] text-on-surface mb-12">
+                    Designing with purpose, detail, and practicality.
+                </h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-body leading-relaxed max-w-2xl">
+                    Studio Eclecea is an architecture and interior practice committed to grounded and refined design. We believe that true luxury lies in the precision of the invisible.
+                </p>
+</div>
+<div class="lg:col-span-5 aspect-[4/5] overflow-hidden rounded-lg">
+<img alt="Minimalist architectural interior" class="w-full h-full object-cover" data-alt="Minimalist interior with smooth concrete walls, a single sculptural wood chair, and dramatic natural light casting sharp shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRJ7awkx8Q8S07P4Sy14Zj6hc0lb1nvn_JrKuoy5XZEqw8gH1kzeTM3pH9ytASBD_eC2ScKh-Mbf28c3uQLAkBRUH0cXTTzdfWzgmIryCv3xtfKRXNMnMViu1FBRmhADHKS3ZBvznTyyjYVyTLyJcmWoQvF6YBCcuX_IKqk8i13ifb-FtlYgqobVSCt_L0neoIKooFnmQ1T2c83-74d4X9MB5ZfwVem6LNIfmnEnxC1EEHJZQHDrATGxBvpLvJSWSnO6pkPi9l3dho"/>
+</div>
+</section>
+<!-- Studio Overview (Architectural Lead) -->
+<section class="bg-surface-container-low py-32">
+<div class="px-6 md:px-12 max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-24 items-start">
+<div class="space-y-12">
+<div class="uppercase tracking-[0.3em] text-xs font-medium text-tertiary">Our Origin</div>
+<h2 class="manrope-light text-4xl md:text-5xl text-on-surface leading-snug">
+                        Rooted in Ludhiana, serving the evolving landscape of North India.
+                    </h2>
+<div class="space-y-8 text-on-surface-variant leading-loose text-lg">
+<p>
+                            Founded with a vision to bring metropolitan sophistication to local landscapes, Studio Eclecea bridges the gap between traditional craftsmanship and contemporary spatial logic.
+                        </p>
+<p>
+                            Our mission is to serve North India with excellence, providing architectural solutions that are as resilient as they are beautiful. We don't just build structures; we curate environments that respond to the climate, culture, and character of their inhabitants.
+                        </p>
+</div>
+</div>
+<div class="relative pt-12">
+<img alt="Architectural structural block" class="w-full h-auto grayscale hover:grayscale-0 transition-all duration-700" data-alt="Extreme close up of a modern building facade featuring clean geometric lines, glass reflections, and steel beams against a clear sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYH0XoP0tT8JuqPH3JsqFV2JS5oortk4QoIiTlR5DVGPeQnMviArjTR5DYg_VwUkiJY2lv3C58PCWmCPi09ABSXZoAXgZf2BPzVzALHhl4bXUCJjMsfn_PRuLbMkaAREUFFlGuaulvnrvo3UrEC0JFlHxZdwO4J7OwHgh46nMhjKDRbJZ-JbxufuY0akmOr9Dz6vOxWWMfQEVGNWAnoJGDbxdyetNadYng2-tLRHwrGc5fsJX0fT4sPZ6DJgfWuP74GQ_5HdJjMwkp"/>
+<div class="absolute -bottom-8 -left-8 bg-surface-container-lowest p-8 hidden md:block border-l-4 border-tertiary">
+<p class="manrope-light text-sm tracking-widest uppercase">Est. 2024</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Philosophy Section -->
+<section class="px-6 md:px-12 py-40 max-w-screen-2xl mx-auto text-center">
+<div class="max-w-4xl mx-auto">
+<span class="material-symbols-outlined text-4xl text-tertiary mb-8" data-icon="architecture">architecture</span>
+<p class="manrope-light text-3xl md:text-5xl leading-tight text-on-surface">
+                    We pursue <span class="italic text-tertiary">clarity over clutter</span> and believe that true functionality is the most profound form of beauty.
+                </p>
+</div>
+</section>
+<!-- 'How we work' Section -->
+<section class="px-6 md:px-12 py-32 max-w-screen-2xl mx-auto">
+<h3 class="manrope-light text-3xl mb-24 tracking-wider uppercase text-center">Process</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-24">
+<div class="group">
+<div class="text-6xl manrope-extralight text-outline-variant/30 mb-8 group-hover:text-tertiary transition-colors duration-500">01</div>
+<h4 class="manrope-light text-2xl mb-6 text-on-surface">Listen &amp; Analyze</h4>
+<p class="text-on-surface-variant leading-relaxed">
+                        We begin with deep listening. Our process starts with exhaustive site analysis and understanding your lifestyle requirements to form a grounded foundation.
+                    </p>
+</div>
+<div class="group">
+<div class="text-6xl manrope-extralight text-outline-variant/30 mb-8 group-hover:text-tertiary transition-colors duration-500">02</div>
+<h4 class="manrope-light text-2xl mb-6 text-on-surface">Plan &amp; Curate</h4>
+<p class="text-on-surface-variant leading-relaxed">
+                        Precision is our primary tool. We develop detailed blueprints and material palettes that ensure every square inch serves a deliberate purpose.
+                    </p>
+</div>
+<div class="group">
+<div class="text-6xl manrope-extralight text-outline-variant/30 mb-8 group-hover:text-tertiary transition-colors duration-500">03</div>
+<h4 class="manrope-light text-2xl mb-6 text-on-surface">Execute &amp; Refine</h4>
+<p class="text-on-surface-variant leading-relaxed">
+                        Whether through turnkey management or consultancy oversight, we deliver refined outcomes that age with grace and maintain their structural integrity.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Business Models Section -->
+<section class="bg-surface-container py-32 px-6 md:px-12">
+<div class="max-w-screen-2xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-px bg-outline-variant/20">
+<!-- Column 1: Consultancy -->
+<div class="bg-surface-container p-12 md:p-24 flex flex-col justify-between">
+<div>
+<h4 class="manrope-light text-4xl mb-8">Consultancy</h4>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-12">
+                                For those who seek expert direction. We provide comprehensive design blueprints, material specifications, and professional advice to guide your independent execution team.
+                            </p>
+</div>
+<ul class="space-y-4 text-on-surface/70 text-sm tracking-wide uppercase">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-xs" data-icon="check">check</span> Schematic Design</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-xs" data-icon="check">check</span> Material Sourcing Guides</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-xs" data-icon="check">check</span> Periodic Site Inspections</li>
+</ul>
+</div>
+<!-- Column 2: Turnkey -->
+<div class="bg-surface-container p-12 md:p-24 flex flex-col justify-between">
+<div>
+<h4 class="manrope-light text-4xl mb-8">Turnkey</h4>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-12">
+                                Our end-to-end management solution. From the first sketch to the final styling, we handle procurement, labor management, and quality control for a seamless transition.
+                            </p>
+</div>
+<ul class="space-y-4 text-on-surface/70 text-sm tracking-wide uppercase">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-xs" data-icon="check">check</span> Full Project Management</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-xs" data-icon="check">check</span> Vendor &amp; Labor Oversight</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-xs" data-icon="check">check</span> Final Handover &amp; Styling</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Closing Statement & CTA -->
+<section class="px-6 md:px-12 py-40 max-w-screen-2xl mx-auto text-center border-b border-outline-variant/10">
+<div class="max-w-3xl mx-auto space-y-12">
+<h2 class="manrope-light text-4xl md:text-6xl text-on-surface">Let's build something enduring.</h2>
+<p class="text-on-surface-variant text-xl leading-relaxed">
+                    Every space has a story waiting to be told through form and light. Let's discuss how we can bring your vision to life with precision and purpose.
+                </p>
+<div class="pt-8">
+<button class="px-12 py-5 bg-primary text-on-primary rounded-lg text-sm tracking-[0.2em] uppercase font-medium hover:bg-tertiary transition-all duration-300 shadow-xl shadow-primary/10">
+                        Discuss Your Project
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-0 bg-[#f5f4ed] dark:bg-stone-900">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 px-12 py-24 w-full max-w-screen-2xl mx-auto">
+<div class="space-y-8">
+<div class="font-['Manrope'] font-light text-lg uppercase tracking-widest text-[#31332c] dark:text-stone-100">
+                    Studio Eclecea
+                </div>
+<div class="font-['Inter'] text-sm tracking-tight text-[#5e6058] dark:text-stone-400 space-y-2">
+<p>© 2024 Studio Eclecea. All Rights Reserved.</p>
+<p class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                        Ludhiana, Punjab, India
+                    </p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8 md:justify-items-end">
+<div class="space-y-4">
+<p class="text-xs font-bold uppercase tracking-widest text-on-surface/40">Studio</p>
+<ul class="font-['Inter'] text-sm tracking-tight space-y-3">
+<li><a class="text-[#5e6058] dark:text-stone-400 hover:text-[#31332c] transition-colors duration-300" href="#">London</a></li>
+<li><a class="text-[#5e6058] dark:text-stone-400 hover:text-[#31332c] transition-colors duration-300" href="#">Milan</a></li>
+<li><a class="text-[#5e6058] dark:text-stone-400 hover:text-[#31332c] transition-colors duration-300" href="#">New York</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<p class="text-xs font-bold uppercase tracking-widest text-on-surface/40">Connect</p>
+<ul class="font-['Inter'] text-sm tracking-tight space-y-3">
+<li><a class="text-[#5e6058] dark:text-stone-400 hover:text-[#31332c] transition-colors duration-300" href="#">Instagram</a></li>
+<li><a class="text-[#5e6058] dark:text-stone-400 hover:text-[#31332c] transition-colors duration-300" href="#">LinkedIn</a></li>
+<li><a class="text-[#6d5c4e] font-medium hover:text-[#31332c] transition-colors duration-300" href="#">Contact Us</a></li>
+</ul>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

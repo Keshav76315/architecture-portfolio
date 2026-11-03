@@ -1,0 +1,469 @@
+/*
+ * Studio Eclecea — Design System
+ * Based on DESIGN.md: "The Architectural Monograph"
+ *
+ * Color palette: limestone, charcoal, bronze
+ * Typography: Manrope (display) + Inter (body)
+ * Spacing: 8px base
+ * Layout: 12-column grid on desktop
+ */
+
+/* ─── Fonts (self-hosted via Fontsource) ─────────────── */
+@import '@fontsource/manrope/200.css';
+@import '@fontsource/manrope/300.css';
+@import '@fontsource/manrope/400.css';
+@import '@fontsource/manrope/500.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+
+/* ─── Design Tokens ──────────────────────────────────── */
+:root {
+  /* Colors — Material palette rooted in architectural materials */
+  --surface:                 #fbf9f4;  /* warm white — the canvas */
+  --surface-container-low:   #f5f4ed;  /* subtle inset sections */
+  --surface-container-lowest:#ffffff;  /* elevated cards */
+  --on-surface:              #31332c;  /* charcoal — primary text */
+  --on-surface-variant:      #5e6058;  /* muted gray — secondary text */
+  --primary:                 #5f5e5e;  /* deep charcoal — actions */
+  --on-primary:              #faf7f6;  /* light text on primary */
+  --tertiary:                #6d5c4e;  /* deep taupe/bronze — accent */
+  --outline-variant:         #b1b3a9;  /* ghost borders at 20% */
+  --error:                   #9e422c;  /* restrained error */
+
+  /* Typography */
+  --font-display: 'Manrope', sans-serif;
+  --font-body:    'Inter', sans-serif;
+
+  /* Font weights */
+  --weight-extralight: 200;
+  --weight-light:      300;
+  --weight-regular:    400;
+  --weight-medium:     500;
+
+  /* Type scale */
+  --text-display-lg: 3.5rem;    /* hero titles */
+  --text-display-md: 2.75rem;   /* page titles */
+  --text-headline-lg: 2rem;     /* big section headers */
+  --text-headline-md: 1.75rem;  /* section headers */
+  --text-headline-sm: 1.25rem;  /* sub-section headers */
+  --text-body-lg:    1rem;      /* standard body */
+  --text-body-md:    0.9375rem; /* smaller body */
+  --text-label-lg:   0.875rem;  /* nav, buttons */
+  --text-label-md:   0.75rem;   /* tags, metadata */
+
+  /* Letter spacing */
+  --tracking-display: 0.02em;  /* +2% for display text */
+  --tracking-wide:    0.05em;  /* +5% for labels */
+  --tracking-normal:  0;
+
+  /* Line heights */
+  --leading-tight:   1.2;
+  --leading-normal:  1.6;
+  --leading-relaxed: 1.8;
+
+  /* Spacing — 8px base */
+  --space-1:  0.5rem;   /*  8px */
+  --space-2:  1rem;     /* 16px */
+  --space-3:  1.5rem;   /* 24px */
+  --space-4:  2rem;     /* 32px */
+  --space-5:  2.5rem;   /* 40px */
+  --space-6:  3rem;     /* 48px */
+  --space-8:  4rem;     /* 64px */
+  --space-10: 5rem;     /* 80px */
+  --space-12: 6rem;     /* 96px */
+  --space-16: 8rem;     /* 128px */
+
+  /* Layout */
+  --max-width: 1280px;
+  --content-padding: var(--space-3);
+
+  /* Borders */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+
+  /* Shadows — "Architectural Shadow" */
+  --shadow-ambient: 0 20px 40px rgba(49, 51, 44, 0.04);
+
+  /* Transitions — Premium Physical Inertia */
+  --transition-base: 400ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 800ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fluid: 500ms cubic-bezier(0.7, 0, 0.3, 1);
+}
+
+/* ─── CSS Reset ──────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-body-lg);
+  line-height: var(--leading-normal);
+  color: var(--on-surface);
+  background-color: var(--surface);
+}
+
+::selection {
+  background-color: var(--on-surface);
+  color: var(--surface);
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+/* ─── Typography Classes ─────────────────────────────── */
+
+.display-lg {
+  font-family: var(--font-display);
+  font-weight: var(--weight-light);
+  font-size: var(--text-display-lg);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-display);
+  color: var(--on-surface);
+}
+
+.display-md {
+  font-family: var(--font-display);
+  font-weight: var(--weight-light);
+  font-size: var(--text-display-md);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-display);
+  color: var(--on-surface);
+}
+
+.headline-lg {
+  font-family: var(--font-display);
+  font-weight: var(--weight-light);
+  font-size: var(--text-headline-lg);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-display);
+  color: var(--on-surface);
+}
+
+.headline-md {
+  font-family: var(--font-display);
+  font-weight: var(--weight-light);
+  font-size: var(--text-headline-md);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-display);
+  color: var(--on-surface);
+}
+
+.headline-sm {
+  font-family: var(--font-display);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-headline-sm);
+  line-height: var(--leading-tight);
+  color: var(--on-surface);
+}
+
+.body-lg {
+  font-family: var(--font-body);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-body-lg);
+  line-height: var(--leading-normal);
+  color: var(--on-surface);
+}
+
+.body-secondary {
+  font-family: var(--font-body);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-body-lg);
+  line-height: var(--leading-normal);
+  color: var(--on-surface-variant);
+}
+
+.label-lg {
+  font-family: var(--font-body);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-label-lg);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+}
+
+.label-md {
+  font-family: var(--font-body);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-label-md);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+}
+
+/* ─── Button Primitives ──────────────────────────────── */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  padding: 0.875rem 2rem;
+  font-family: var(--font-body);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-label-lg);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fluid);
+  white-space: nowrap;
+  will-change: transform, background-color, color;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* Primary: dark filled */
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--on-primary);
+}
+.btn-primary:hover {
+  background-color: var(--on-surface);
+}
+
+/* Secondary: ghost / outline */
+.btn-secondary {
+  background-color: transparent;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+.btn-secondary:hover {
+  background-color: var(--primary);
+  color: var(--on-primary);
+}
+
+/* Tertiary: text link with underline */
+.btn-text {
+  padding: 0;
+  font-family: var(--font-body);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-label-md);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--tertiary);
+  border-bottom: 1px solid var(--tertiary);
+  border-radius: 0;
+  transition: border-width var(--transition-base);
+}
+.btn-text:hover {
+  border-bottom-width: 2px;
+}
+
+/* ─── Layout Primitives ──────────────────────────────── */
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding-left: var(--content-padding);
+  padding-right: var(--content-padding);
+}
+
+/* Section spacing — using whitespace gutters instead of borders (No-Line Rule) */
+.section {
+  padding-top: var(--space-12);
+  padding-bottom: var(--space-12);
+}
+
+.section-sm {
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-8);
+}
+
+/* Surface variants for section backgrounds */
+.surface-low {
+  background-color: var(--surface-container-low);
+}
+
+.surface-base {
+  background-color: var(--surface);
+}
+
+/* 12-column grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--space-3);
+}
+
+/* Common grid spans */
+.col-full   { grid-column: 1 / -1; }
+.col-6      { grid-column: span 6; }
+.col-4      { grid-column: span 4; }
+.col-3      { grid-column: span 3; }
+.col-8      { grid-column: span 8; }
+.col-7      { grid-column: span 7; }
+.col-5      { grid-column: span 5; }
+
+/* ─── Cards ──────────────────────────────────────────── */
+
+.card {
+  background-color: var(--surface-container-lowest);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  transition: transform var(--transition-base);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+/* ─── Input Fields ───────────────────────────────────── */
+
+.input-field {
+  width: 100%;
+  padding: var(--space-2) 0 var(--space-1);
+  font-family: var(--font-body);
+  font-size: var(--text-body-lg);
+  color: var(--on-surface);
+  border-bottom: 1px solid var(--outline-variant);
+  transition: border-color var(--transition-base);
+}
+
+.input-field::placeholder {
+  color: var(--on-surface-variant);
+  opacity: 0.6;
+}
+
+.input-field:focus {
+  border-bottom-color: var(--tertiary);
+}
+
+.input-label {
+  font-family: var(--font-body);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-label-md);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--on-surface-variant);
+  margin-bottom: var(--space-1);
+}
+
+/* ─── Utility Classes ────────────────────────────────── */
+
+.text-center { text-align: center; }
+.text-left   { text-align: left; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ─── Responsive ─────────────────────────────────────── */
+
+@media (max-width: 1024px) {
+  :root {
+    --text-display-lg: 2.75rem;
+    --text-display-md: 2.25rem;
+    --text-headline-lg: 1.75rem;
+    --text-headline-md: 1.5rem;
+  }
+
+  .col-6, .col-4, .col-3, .col-5, .col-7, .col-8 {
+    grid-column: 1 / -1;
+  }
+
+  .section {
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-8);
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --text-display-lg: 2.25rem;
+    --text-display-md: 1.75rem;
+    --text-headline-lg: 1.5rem;
+    --text-headline-md: 1.25rem;
+    --content-padding: var(--space-2);
+  }
+
+  .section {
+    padding-top: var(--space-6);
+    padding-bottom: var(--space-6);
+  }
+}
+
+/* ─── Hero Slideshow ──────────────────────────────────── */
+
+.home-slideshow-viewport {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background-color: transparent; /* No box */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-slideshow-slide {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  opacity: 0;
+  transition: opacity 1.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none; /* Disable interaction */
+}
+
+.home-slideshow-slide.active {
+  opacity: 1;
+}
+
+.home-slideshow-slide img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}

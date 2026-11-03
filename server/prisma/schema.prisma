@@ -1,0 +1,110 @@
+// Prisma schema for Studio Eclecea
+// Docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ─── Enums ──────────────────────────────────────────────
+
+enum ProjectStatus {
+  DRAFT
+  PUBLISHED
+}
+
+enum MediaType {
+  IMAGE
+  VIDEO
+}
+
+enum InquiryStatus {
+  NEW
+  CONTACTED
+  CLOSED
+}
+
+enum UserRole {
+  ADMIN
+  EDITOR
+}
+
+enum BusinessModel {
+  TURNKEY
+  CONSULTANCY
+}
+
+// ─── Models ─────────────────────────────────────────────
+
+model Project {
+  id               String        @id @default(uuid())
+  title            String
+  slug             String        @unique
+  category         String
+  location         String?
+  serviceType      String
+  businessModel    BusinessModel
+  shortDescription String?
+  fullDescription  String?
+  coverImage       String?
+  featured         Boolean       @default(false)
+  status           ProjectStatus @default(DRAFT)
+  seoTitle         String?
+  seoDescription   String?
+  publishedAt      DateTime?
+  sortOrder        Int           @default(0)
+  createdAt        DateTime      @default(now())
+  updatedAt        DateTime      @updatedAt
+
+  media ProjectMedia[]
+
+  @@map("projects")
+}
+
+model ProjectMedia {
+  id        String    @id @default(uuid())
+  projectId String
+  project   Project   @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  type      MediaType
+  url       String
+  altText   String?
+  sortOrder Int       @default(0)
+  caption   String?
+  createdAt DateTime  @default(now())
+
+  @@map("project_media")
+}
+
+model Inquiry {
+  id            String        @id @default(uuid())
+  name          String
+  email         String?
+  phone         String?
+  projectType   String?
+  location      String?
+  serviceNeeded String?
+  message       String
+  budget        String?
+  timeline      String?
+  status        InquiryStatus @default(NEW)
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  @@map("inquiries")
+}
+
+model AdminUser {
+  id           String   @id @default(uuid())
+  name         String
+  email        String   @unique
+  passwordHash String
+  role         UserRole @default(ADMIN)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@map("admin_users")
+}

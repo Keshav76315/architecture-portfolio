@@ -1,0 +1,222 @@
+/* ─── Drawing Lightbox ───────────────────────────────── */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+}
+
+.lightbox__backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(49, 51, 44, 0.95);
+}
+
+/* ─── Header ─────────────────────────────────────────── */
+
+.lightbox__header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-3);
+  background-color: rgba(49, 51, 44, 0.8);
+  backdrop-filter: blur(8px);
+}
+
+.lightbox__info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.lightbox__title {
+  font-family: var(--font-body);
+  font-size: var(--text-body-md);
+  font-weight: var(--weight-medium);
+  color: rgba(255, 255, 255, 0.9);
+  text-transform: capitalize;
+}
+
+.lightbox__counter {
+  font-family: var(--font-body);
+  font-size: var(--text-label-md);
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.lightbox__controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.lightbox__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: var(--text-label-lg);
+  font-weight: var(--weight-medium);
+  color: rgba(255, 255, 255, 0.7);
+  transition: all var(--transition-base);
+  cursor: pointer;
+}
+
+.lightbox__btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.lightbox__btn--close {
+  font-size: 1.5rem;
+  margin-left: var(--space-2);
+}
+
+.lightbox__zoom-level {
+  font-family: var(--font-body);
+  font-size: var(--text-label-md);
+  color: rgba(255, 255, 255, 0.5);
+  min-width: 3.5em;
+  text-align: center;
+}
+
+/* ─── Viewport ───────────────────────────────────────── */
+
+.lightbox__viewport {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+}
+
+.lightbox__image {
+  max-width: 90vw;
+  max-height: 80vh;
+  object-fit: contain;
+  will-change: transform;
+  transform-origin: center center;
+}
+
+/* ─── Navigation Arrows ─────────────────────────────── */
+
+.lightbox__nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.7);
+  transition: all var(--transition-base);
+  cursor: pointer;
+}
+
+.lightbox__nav:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.lightbox__nav--prev {
+  left: var(--space-3);
+}
+
+.lightbox__nav--next {
+  right: var(--space-3);
+}
+
+.lightbox__nav--disabled {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+/* ─── Thumbnail Strip ────────────────────────────────── */
+
+.lightbox__strip {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  gap: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  background-color: rgba(49, 51, 44, 0.8);
+  backdrop-filter: blur(8px);
+  overflow-x: auto;
+  justify-content: center;
+}
+
+.lightbox__strip::-webkit-scrollbar {
+  height: 3px;
+}
+
+.lightbox__strip::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+}
+
+.lightbox__strip-thumb {
+  flex-shrink: 0;
+  width: 64px;
+  height: 48px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  opacity: 0.4;
+  transition: opacity var(--transition-base);
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.lightbox__strip-thumb:hover {
+  opacity: 0.7;
+}
+
+.lightbox__strip-thumb--active {
+  opacity: 1;
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.lightbox__strip-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ─── Mobile ─────────────────────────────────────────── */
+
+@media (max-width: 768px) {
+  .lightbox__image {
+    max-width: 96vw;
+    max-height: 70vh;
+  }
+
+  .lightbox__nav {
+    width: 36px;
+    height: 36px;
+  }
+
+  .lightbox__nav--prev {
+    left: var(--space-1);
+  }
+
+  .lightbox__nav--next {
+    right: var(--space-1);
+  }
+
+  .lightbox__strip-thumb {
+    width: 48px;
+    height: 36px;
+  }
+}

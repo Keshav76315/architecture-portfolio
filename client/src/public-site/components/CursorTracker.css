@@ -1,0 +1,47 @@
+/* ─── Custom Cursor ──────────────────────────────────────── */
+
+/* The native cursor is retained as requested, and the tracker follows it. */
+
+.custom-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  background-color: var(--tertiary);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 9999;
+  transition: opacity 0.2s ease;
+  will-change: transform;
+}
+
+.custom-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--tertiary);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 9998;
+  /* Use transform translations in RAF instead of transitioning top/left for perfect 60fps */
+  transition-property: width, height, background-color, border-color, opacity;
+  transition-duration: 0.25s, 0.25s, 0.25s, 0.25s, 0.2s;
+  transition-timing-function: ease-out;
+}
+
+.custom-cursor-dot.hidden,
+.custom-cursor-ring.hidden {
+  opacity: 0;
+}
+
+.custom-cursor-ring.hovering {
+  width: 48px;
+  height: 48px;
+  background-color: rgba(109, 92, 78, 0.1); /* var(--tertiary) at 10% */
+  border-color: rgba(109, 92, 78, 0.5);
+}

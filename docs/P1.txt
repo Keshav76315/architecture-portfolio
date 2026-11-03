@@ -1,0 +1,54 @@
+Firm name: Studio Eclecea.
+
+Core services: Architecture Design, Interior Design.
+
+Service geography: Based in Ludhiana, Punjab; serves clients across North India.
+
+Differentiators: Practical approach to design; in-depth detailing.
+
+Primary website goals: Showcase portfolio; attract more clients.
+
+Marketing channels linked to website: Instagram, Facebook, LinkedIn, and other social platforms for traffic and promotion.
+
+Audience segments: Homeowners, retail stores, hospitality, commercial, and institutional clients.
+
+Business models: Turnkey, Consultancy.
+
+Launch pages: Home, Projects, About, Contact/Form.
+
+| Page     | What it must contain                                                                                                                         |
+| -------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Home     | Clear hero statement, service summary, selected projects, differentiators, audience fit, social proof if available, strong CTA.bitskingdom+1 |
+| Projects | Filterable or grouped projects by residential, retail, hospitality, commercial, institutional.cleverly                                       |
+| About    | Studio story, practical approach, detailing philosophy, location and service region, business models.liftedlogic+1                           |
+| Contact  | Short form, phone/email/WhatsApp if used, location, expected response, social links.snaptrude+1                                              |
+
+HomePage Structure:
+
+	Headline: Architecture and Interior Design for Practical, Detail-Driven Spaces.
+
+	Subheadline: Based in Ludhiana, serving homeowners, retail, hospitality, commercial, and institutional clients across North India.
+
+	CTA buttons: View Projects, Discuss Your Project.
+
+	Sections below hero: Services, Featured Projects, Why Studio Eclecea, Business Models, Contact CTA.
+
+Contact Form Fields:
+
+Name
+
+Phone
+
+Email
+
+Project type
+
+Location
+
+Service needed: Architecture / Interior / Turnkey / Consultancy
+
+Brief project description
+
+Optional budget range
+
+Optional timeline

@@ -1,0 +1,11 @@
+Navbar, left aligned: Logo, Home, About, Projects, Contact.
+
+Home: Main description, hero image, numerical attractors.
+
+About: Business models, differentiators, how the studio works.
+
+Projects: Project list, then individual selected project pages with images/videos.
+
+Contact: Business contact details, founder details, contact form.
+
+Footer, center aligned: Location and contact number.

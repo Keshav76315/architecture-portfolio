@@ -1,0 +1,17 @@
+{
+  "name": "studio-eclecea",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Studio Eclecea — Architecture and Interior Design",
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "dev": "concurrently -n client,server -c cyan,yellow \"npm run dev:client\" \"npm run dev:server\"",
+    "prisma:validate": "npx prisma validate --schema=server/prisma/schema.prisma",
+    "prisma:generate": "npx prisma generate --schema=server/prisma/schema.prisma",
+    "prisma:migrate": "npx prisma migrate dev --schema=server/prisma/schema.prisma"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

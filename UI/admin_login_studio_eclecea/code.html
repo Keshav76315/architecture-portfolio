@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Login | STUDIO ECLECEA</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;700&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-bright": "#fbf9f4",
+                      "primary-dim": "#535252",
+                      "on-primary-fixed-variant": "#5c5b5b",
+                      "surface-tint": "#5f5e5e",
+                      "on-error-container": "#742410",
+                      "tertiary-dim": "#605043",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#e3e2e2",
+                      "on-primary-fixed": "#3f3f3f",
+                      "tertiary-fixed-dim": "#f0d9c7",
+                      "outline-variant": "#b1b3a9",
+                      "on-secondary": "#faf8f8",
+                      "inverse-on-surface": "#9e9d99",
+                      "on-tertiary-container": "#645446",
+                      "primary-fixed-dim": "#d6d4d3",
+                      "primary": "#5f5e5e",
+                      "secondary-fixed": "#e3e2e2",
+                      "on-tertiary-fixed-variant": "#6f5e50",
+                      "surface-variant": "#e2e3d9",
+                      "surface-container": "#efeee6",
+                      "on-surface-variant": "#5e6058",
+                      "on-tertiary-fixed": "#514235",
+                      "tertiary-fixed": "#ffe7d5",
+                      "secondary": "#5f5f5f",
+                      "error-container": "#fe8b70",
+                      "on-secondary-fixed": "#3f3f40",
+                      "error-dim": "#5c1202",
+                      "on-secondary-container": "#515252",
+                      "tertiary-container": "#ffe7d5",
+                      "primary-fixed": "#e4e2e1",
+                      "on-primary": "#faf7f6",
+                      "surface-container-low": "#f5f4ed",
+                      "on-background": "#31332c",
+                      "surface-dim": "#d9dbcf",
+                      "on-error": "#fff7f6",
+                      "inverse-primary": "#ffffff",
+                      "error": "#9e422c",
+                      "surface": "#fbf9f4",
+                      "secondary-fixed-dim": "#d5d4d4",
+                      "on-surface": "#31332c",
+                      "on-tertiary": "#fff7f4",
+                      "inverse-surface": "#0e0e0c",
+                      "background": "#fbf9f4",
+                      "secondary-dim": "#525353",
+                      "tertiary": "#6d5c4e",
+                      "surface-container-highest": "#e2e3d9",
+                      "on-secondary-fixed-variant": "#5b5b5c",
+                      "on-primary-container": "#525151",
+                      "surface-container-high": "#e8e9e0",
+                      "primary-container": "#e4e2e1",
+                      "outline": "#797c73"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope", "sans-serif"],
+                      "body": ["Inter", "sans-serif"],
+                      "label": ["Inter", "sans-serif"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+            font-size: 1.25rem;
+        }
+        .architectural-gradient {
+            background: linear-gradient(135deg, #fbf9f4 0%, #efeee6 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased min-h-screen flex flex-col justify-between selection:bg-tertiary-container selection:text-on-tertiary-container">
+<!-- Top Navigation Suppression (Transactional Page) -->
+<header class="w-full py-12 px-8 flex justify-center items-center">
+<!-- Minimal placeholder for branding balance -->
+</header>
+<main class="flex-grow flex items-center justify-center px-6 relative">
+<!-- Subtle Architectural Background Texture -->
+<div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+<img alt="abstract architectural detail" class="w-full h-full object-cover opacity-10 mix-blend-multiply grayscale" data-alt="ultra high-key abstract close-up of a modern white concrete building corner with sharp shadows and minimalist geometric lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkut_5x7vaC4tkb2K6fQbWe-LoczvfJHKeoaHtbDyAsQyyHgh6DjVqgIiLliW70qpZcgkmhq5Uqh6WiwUun-q56AqN07PeETKdxx2Bac6Efv5M5AYfgHeI74-3tlS6joVW7D9dfa3-7Vw9Jm7LLEalJgzo_eoFRG2DRKoElysJ3pjMueJr3VHFVZICOJ17oKSA8E4uHMVf1vNOdStxzRw9asyfJYnQ_Hz7_xRPqI62Qtym_ldHxJ7DyBmXrpJ0AuawTz-irrz9VYUn"/>
+</div>
+<section class="relative z-10 w-full max-w-md">
+<!-- Brand Anchor -->
+<div class="text-center mb-16">
+<h1 class="font-headline text-lg font-light tracking-[0.2em] text-on-surface">STUDIO ECLECEA</h1>
+<p class="font-label text-[10px] tracking-[0.3em] uppercase mt-2 text-on-surface-variant opacity-60">Admin Portal</p>
+</div>
+<!-- Login Card -->
+<div class="bg-surface-container-lowest p-10 md:p-12 rounded-lg shadow-[0_20px_40px_rgba(49,51,44,0.04)]">
+<form class="space-y-8">
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="font-label text-[10px] tracking-widest uppercase text-on-surface-variant" for="email">Email Address</label>
+<div class="relative flex items-center border-b border-outline-variant/30 focus-within:border-tertiary transition-colors duration-300">
+<input class="w-full bg-transparent border-none px-0 py-3 text-on-surface placeholder:text-outline/40 focus:ring-0 font-body text-sm" id="email" name="email" placeholder="architecture@studioeclecea.com" required="" type="email"/>
+<span class="material-symbols-outlined absolute right-0 text-outline/40">alternate_email</span>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<label class="font-label text-[10px] tracking-widest uppercase text-on-surface-variant" for="password">Password</label>
+<a class="font-label text-[9px] tracking-wider uppercase text-tertiary hover:opacity-70 transition-opacity" href="#">Forgot?</a>
+</div>
+<div class="relative flex items-center border-b border-outline-variant/30 focus-within:border-tertiary transition-colors duration-300">
+<input class="w-full bg-transparent border-none px-0 py-3 text-on-surface placeholder:text-outline/40 focus:ring-0 font-body text-sm" id="password" name="password" placeholder="••••••••" required="" type="password"/>
+<span class="material-symbols-outlined absolute right-0 text-outline/40">lock</span>
+</div>
+</div>
+<!-- CTA -->
+<div class="pt-4">
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg font-headline font-light tracking-[0.2em] text-xs uppercase hover:bg-primary-dim transition-all duration-300 active:scale-[0.98]" type="submit">
+                            Login
+                        </button>
+</div>
+</form>
+</div>
+<div class="mt-8 text-center">
+<p class="font-body text-[11px] text-on-surface-variant opacity-50 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined !text-[12px]">security</span>
+                    Encrypted Access Only
+                </p>
+</div>
+</section>
+</main>
+<!-- Footer Component (Mapping JSON) -->
+<footer class="flex justify-between items-center w-full px-12 py-8 bg-transparent">
+<span class="font-body text-[10px] tracking-widest uppercase text-on-surface-variant opacity-70">
+            © 2024 STUDIO ECLECEA. ARCHITECTURAL PRECISION.
+        </span>
+<div class="flex gap-8">
+<a class="font-body text-[10px] tracking-widest uppercase text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="#">Privacy</a>
+<a class="font-body text-[10px] tracking-widest uppercase text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="#">Terms</a>
+</div>
+</footer>
+</body></html>
