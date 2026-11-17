@@ -141,7 +141,7 @@ export default function CapabilitiesPage() {
             {CAPABILITIES.map((cap, idx) => (
               <AnimateOnScroll key={cap.id} delay={idx * 80}>
                 <div className="grid" id={cap.id}>
-                  <div className="col-5">
+                  <div className="col-7">
                     <p
                       className="label-md"
                       style={{
@@ -156,7 +156,7 @@ export default function CapabilitiesPage() {
                     </h2>
                     <p className="body-secondary">{cap.description}</p>
                   </div>
-                  <div className="col-5" style={{ gridColumnStart: 8, display: 'flex', alignItems: 'flex-end' }}>
+                  <div className="col-5" style={{ display: 'flex', alignItems: 'flex-end' }}>
                     <ul
                       style={{
                         display: 'flex',

@@ -1,0 +1,138 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - link "Keshav Ghai — Architecture & Interior Design" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "KG Logo" [ref=e6]
+        - generic [ref=e7]:
+          - generic [ref=e8]: KESHAV GHAI
+          - generic [ref=e9]: Architecture & Interior Design
+      - navigation "Main navigation" [ref=e10]:
+        - listitem [ref=e11]:
+          - link "Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e13]:
+          - link "Work" [ref=e14] [cursor=pointer]:
+            - /url: /work
+        - listitem [ref=e15]:
+          - link "About" [ref=e16] [cursor=pointer]:
+            - /url: /about
+        - listitem [ref=e17]:
+          - link "Contact" [ref=e18] [cursor=pointer]:
+            - /url: /contact
+  - main [ref=e19]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - heading "Architecture & interior design crafted with precision, purpose, and in-depth detailing." [level=1] [ref=e25]
+        - generic [ref=e26]:
+          - paragraph [ref=e27]: I'm Keshav Ghai — an architectural and interior designer based in Ludhiana, Punjab. I develop buildable working drawings, spatial plans, bespoke joinery details, and photorealistic 3D visualizations across residential and commercial spaces.
+          - generic [ref=e28]:
+            - link "View Collections" [ref=e29] [cursor=pointer]:
+              - /url: /work
+            - link "Discuss Your Project" [ref=e30] [cursor=pointer]:
+              - /url: /contact
+      - img "Keshav Ghai Architectural Visualisation" [ref=e34]
+    - generic [ref=e37]:
+      - generic [ref=e39]:
+        - paragraph [ref=e40]: 50+
+        - paragraph [ref=e41]: Drawing Packages & Sheets
+      - generic [ref=e43]:
+        - paragraph [ref=e44]: "7"
+        - paragraph [ref=e45]: Core Design Scopes
+      - generic [ref=e47]:
+        - paragraph [ref=e48]: CAD & 3D
+        - paragraph [ref=e49]: Contractor-Ready Standards
+      - paragraph [ref=e52]: Based in Ludhiana, Punjab. Available for architectural projects & remote collaboration.
+    - generic [ref=e55]:
+      - heading "Design approached with clarity, precision, and purpose." [level=2] [ref=e58]
+      - paragraph [ref=e61]: The focus is on practical solutions, detailed execution, and spaces that feel both functional and refined. Every sheet is produced with clarity, accuracy, and contractor-ready precision.
+    - generic [ref=e63]:
+      - paragraph [ref=e64]: Capabilities
+      - heading "What I Deliver" [level=2] [ref=e65]
+      - generic [ref=e66]:
+        - generic [ref=e68]:
+          - heading "Architecture & Spatial Planning" [level=3] [ref=e69]
+          - paragraph [ref=e70]: Comprehensive floor plans, site zoning, structural coordination, and 2.5D axonometric layouts tailored to living patterns.
+          - list [ref=e71]:
+            - listitem [ref=e72]: • Multi-Level Floor Plans
+            - listitem [ref=e73]: • Structural Column Coordination
+            - listitem [ref=e74]: • Axonometric Spatial Layouts
+        - generic [ref=e76]:
+          - heading "Interior Design & Millwork Detailing" [level=3] [ref=e77]
+          - paragraph [ref=e78]: Bespoke joinery shop drawings, modular kitchens, wardrobe internal carcasses, and custom furniture with full hardware specifications.
+          - list [ref=e79]:
+            - listitem [ref=e80]: • Joinery Shop Drawings (1:20)
+            - listitem [ref=e81]: • Modular Kitchen Elevation Packages
+            - listitem [ref=e82]: • Wardrobe & Vanity Detailing
+        - generic [ref=e84]:
+          - heading "3D Visualization & Working Packages" [level=3] [ref=e85]
+          - paragraph [ref=e86]: Photorealistic exterior facade renderings, reflected ceiling plans with cove lighting, and complete MEP services coordination.
+          - list [ref=e87]:
+            - listitem [ref=e88]: • 3D Front Facade Renders
+            - listitem [ref=e89]: • Reflected False Ceiling Grids
+            - listitem [ref=e90]: • Electrical & Plumbing Coordination
+    - generic [ref=e92]:
+      - generic [ref=e93]:
+        - generic [ref=e94]:
+          - paragraph [ref=e95]: Curated Collections
+          - heading "Selected Work by Scope" [level=2] [ref=e96]
+        - link "View All Collections" [ref=e97] [cursor=pointer]:
+          - /url: /work
+      - generic [ref=e98]:
+        - link [ref=e101] [cursor=pointer]:
+          - /url: /work/floor-plans
+          - img "Floor Plans & Spatial Planning" [ref=e103]
+          - generic [ref=e104]:
+            - paragraph [ref=e105]: Spatial Planning
+            - paragraph [ref=e106]: 7 Drawings
+          - heading "Floor Plans & Spatial Planning" [level=3] [ref=e107]
+        - link [ref=e110] [cursor=pointer]:
+          - /url: /work/bedrooms
+          - img "Bedrooms & Master Suites" [ref=e112]
+          - generic [ref=e113]:
+            - paragraph [ref=e114]: Interior Architecture
+            - paragraph [ref=e115]: 8 Drawings
+          - heading "Bedrooms & Master Suites" [level=3] [ref=e116]
+        - link [ref=e119] [cursor=pointer]:
+          - /url: /work/kitchens
+          - img "Modular Kitchens & Dining" [ref=e121]
+          - generic [ref=e122]:
+            - paragraph [ref=e123]: Joinery & Detailing
+            - paragraph [ref=e124]: 6 Drawings
+          - heading "Modular Kitchens & Dining" [level=3] [ref=e125]
+    - generic [ref=e128]:
+      - generic [ref=e130]:
+        - paragraph [ref=e131]: "01"
+        - heading "Practical Design Thinking" [level=3] [ref=e132]
+        - paragraph [ref=e133]: Every plan and space is resolved for real-world functionality, circulation comfort, and material durability before aesthetics are applied.
+      - generic [ref=e135]:
+        - paragraph [ref=e136]: "02"
+        - heading "Contractor-Ready Precision" [level=3] [ref=e137]
+        - paragraph [ref=e138]: From structural columns to 1:20 joinery sections, drawings are dimensioned, specified, and layer-organized to eliminate site ambiguity.
+      - generic [ref=e140]:
+        - paragraph [ref=e141]: "03"
+        - heading "Multi-Scope Versatility" [level=3] [ref=e142]
+        - paragraph [ref=e143]: Capable of delivering across the full spectrum — from architectural floor plans and 3D elevations to false ceiling grids and custom joinery shop drawings.
+    - generic [ref=e146]:
+      - heading "Have a project in mind?" [level=2] [ref=e147]
+      - paragraph [ref=e148]: Let's discuss how we can bring your space to life with clear, detailed, and buildable architectural design.
+      - link "Start a Conversation" [ref=e149] [cursor=pointer]:
+        - /url: /contact
+  - contentinfo [ref=e150]:
+    - generic [ref=e151]:
+      - generic [ref=e152]:
+        - generic [ref=e153]:
+          - img "Keshav Ghai" [ref=e154]
+          - paragraph [ref=e155]: KESHAV GHAI
+        - paragraph [ref=e156]: Architecture & Interior Design
+      - navigation "Footer navigation" [ref=e157]:
+        - link "Work" [ref=e158] [cursor=pointer]:
+          - /url: /work
+        - link "About" [ref=e159] [cursor=pointer]:
+          - /url: /about
+        - link "Contact" [ref=e160] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=e161]:
+        - paragraph [ref=e162]: Ludhiana, Punjab, India
+        - paragraph [ref=e163]: © 2026 Keshav Ghai. All rights reserved.
+        - paragraph [ref=e164]: Architectural Production, Detailing & Spatial Design across North India.

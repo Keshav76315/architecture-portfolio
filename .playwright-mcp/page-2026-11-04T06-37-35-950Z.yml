@@ -1,0 +1,92 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - link "Keshav Ghai — Architecture & Interior Design" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "KG Logo" [ref=e6]
+        - generic [ref=e7]:
+          - generic [ref=e8]: KESHAV GHAI
+          - generic [ref=e9]: Architecture & Interior Design
+      - navigation "Main navigation" [ref=e10]:
+        - listitem [ref=e11]:
+          - link "Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e13]:
+          - link "Work" [ref=e14] [cursor=pointer]:
+            - /url: /work
+        - listitem [ref=e15]:
+          - link "About" [ref=e16] [cursor=pointer]:
+            - /url: /about
+        - listitem [ref=e17]:
+          - link "Contact" [ref=e18] [cursor=pointer]:
+            - /url: /contact
+  - main [ref=e19]:
+    - generic [ref=e23]:
+      - heading "Designing with purpose, detail, and practicality." [level=1] [ref=e25]
+      - paragraph [ref=e27]: I'm Keshav Ghai — an architectural and interior designer based in Ludhiana, Punjab. I develop buildable working drawings, spatial plans, bespoke joinery details, and photorealistic 3D visualizations for residential, retail, and commercial projects.
+    - generic [ref=e29]:
+      - paragraph [ref=e30]: Overview
+      - generic [ref=e31]:
+        - generic [ref=e33]:
+          - heading "Built for the site, not just the presentation screen." [level=2] [ref=e34]
+          - paragraph [ref=e35]: I work across residential, retail, hospitality, and commercial sectors with a practical approach grounded in real-world usability. Every project is developed with rigorous attention to planning, contractor coordination, and material integrity.
+          - paragraph [ref=e36]: My design process bridges conceptual design intent and physical construction reality. By producing exhaustive 1:20 joinery shop drawings, reflected ceiling layouts, and services coordination, I ensure that what is drawn is executed on site without ambiguity.
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - paragraph [ref=e41]: Designer
+            - paragraph [ref=e42]: Keshav Ghai
+            - paragraph [ref=e43]: Architectural & Interior Design
+          - generic [ref=e44]:
+            - paragraph [ref=e45]: Core Expertise
+            - paragraph [ref=e46]: Spatial Planning, Working Drawings, Millwork Detailing & 3D
+          - generic [ref=e47]:
+            - paragraph [ref=e48]: Software & Tools
+            - paragraph [ref=e49]: AutoCAD, SketchUp, V-Ray, Adobe Photoshop
+          - generic [ref=e50]:
+            - paragraph [ref=e51]: Location
+            - paragraph [ref=e52]: Ludhiana, Punjab, India (Available Worldwide)
+    - generic [ref=e54]:
+      - paragraph [ref=e55]: How I Work
+      - generic [ref=e56]:
+        - generic [ref=e58]:
+          - paragraph [ref=e59]: "01"
+          - heading "Brief & Spatial Purpose" [level=3] [ref=e60]
+          - paragraph [ref=e61]: I begin by thoroughly understanding how people will inhabit the space, functional requirements, circulation patterns, and client priorities.
+        - generic [ref=e63]:
+          - paragraph [ref=e64]: "02"
+          - heading "Detailed CAD & Coordination" [level=3] [ref=e65]
+          - paragraph [ref=e66]: Drawings are produced with meticulous layering, precise dimensioning, and services integration — from architectural plans to 1:20 millwork.
+        - generic [ref=e68]:
+          - paragraph [ref=e69]: "03"
+          - heading "Execution-Ready Delivery" [level=3] [ref=e70]
+          - paragraph [ref=e71]: Final packages are delivered in standardized formats for contractors, engineers, and clients, ensuring seamless execution on site.
+    - heading [level=2] [ref=e75]:
+      - text: I believe good design should
+      - emphasis [ref=e76]: support the people who use the space every day
+      - text: ", while meticulous documentation ensures the builder executes without confusion or error."
+    - generic [ref=e79]:
+      - heading "Let's shape your project together." [level=2] [ref=e80]
+      - paragraph [ref=e81]: Whether you are planning a new residence, retail transformation, or need complete architectural drawing packages, I'm ready to help.
+      - generic [ref=e82]:
+        - link "Start a Conversation" [ref=e83] [cursor=pointer]:
+          - /url: /contact
+        - link "Explore My Work" [ref=e84] [cursor=pointer]:
+          - /url: /work
+  - contentinfo [ref=e85]:
+    - generic [ref=e86]:
+      - generic [ref=e87]:
+        - generic [ref=e88]:
+          - img "Keshav Ghai" [ref=e89]
+          - paragraph [ref=e90]: KESHAV GHAI
+        - paragraph [ref=e91]: Architecture & Interior Design
+      - navigation "Footer navigation" [ref=e92]:
+        - link "Work" [ref=e93] [cursor=pointer]:
+          - /url: /work
+        - link "About" [ref=e94] [cursor=pointer]:
+          - /url: /about
+        - link "Contact" [ref=e95] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=e96]:
+        - paragraph [ref=e97]: Ludhiana, Punjab, India
+        - paragraph [ref=e98]: © 2026 Keshav Ghai. All rights reserved.
+        - paragraph [ref=e99]: Architectural Production, Detailing & Spatial Design across North India.

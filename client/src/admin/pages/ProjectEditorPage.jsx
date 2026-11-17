@@ -292,7 +292,7 @@ export default function ProjectEditorPage() {
                   name="seoTitle"
                   value={form.seoTitle || ''}
                   onChange={handleChange}
-                  placeholder="Modern Concrete Residence | Studio Eclecea"
+                  placeholder="Modern Concrete Residence | Keshav Ghai"
                 />
               </div>
               <div className="editor-field">

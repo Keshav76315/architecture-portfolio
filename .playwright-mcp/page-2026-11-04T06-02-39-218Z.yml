@@ -1,0 +1,128 @@
+- generic [ref=f4e2]:
+  - navigation [ref=f4e3]:
+    - generic [ref=f4e4]:
+      - link "Keshav Ghai — Architecture & Interior Design" [ref=f4e5] [cursor=pointer]:
+        - /url: /
+        - img "KG Logo" [ref=f4e6]
+        - generic [ref=f4e7]:
+          - generic [ref=f4e8]: KESHAV GHAI
+          - generic [ref=f4e9]: Architecture & Interior Design
+      - navigation "Main navigation" [ref=f4e10]:
+        - listitem [ref=f4e11]:
+          - link "Home" [ref=f4e12] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f4e13]:
+          - link "Work" [ref=f4e14] [cursor=pointer]:
+            - /url: /work
+        - listitem [ref=f4e15]:
+          - link "About" [ref=f4e16] [cursor=pointer]:
+            - /url: /about
+        - listitem [ref=f4e17]:
+          - link "Contact" [ref=f4e18] [cursor=pointer]:
+            - /url: /contact
+  - main [ref=f4e19]:
+    - generic [ref=f4e22]:
+      - link "← Back to Selected Work" [ref=f4e23] [cursor=pointer]:
+        - /url: /work
+      - paragraph [ref=f4e24]: Spatial Planning • Ludhiana & North India
+      - heading "Floor Plans & Spatial Planning" [level=1] [ref=f4e25]
+      - paragraph [ref=f4e26]: Multi-level architectural floor plans, zoning diagrams, and 2.5D axonometric spatial planning layouts across luxury residences and estates.
+    - img "Floor Plans & Spatial Planning" [ref=f4e31]
+    - generic [ref=f4e34]:
+      - generic [ref=f4e36]:
+        - heading "Project Overview & Scope" [level=2] [ref=f4e37]
+        - paragraph [ref=f4e38]: A comprehensive curation of architectural planning across estate and villa scales. The scope encompasses multi-level floor plan programming, circulation zoning, structural column placement, setback compliance, and publication-quality 2.5D axonometric spatial visualizations. Each plan is developed with strict dimensioning conventions, wall thickness callouts, and functional furniture layouts tailored to everyday living.
+      - generic [ref=f4e41]:
+        - generic [ref=f4e42]:
+          - paragraph [ref=f4e43]: Scope
+          - paragraph [ref=f4e44]: Architectural Planning & CAD Drafting
+        - generic [ref=f4e45]:
+          - paragraph [ref=f4e46]: Location
+          - paragraph [ref=f4e47]: Ludhiana & North India
+        - generic [ref=f4e48]:
+          - paragraph [ref=f4e49]: Year
+          - paragraph [ref=f4e50]: "2024"
+        - generic [ref=f4e51]:
+          - paragraph [ref=f4e52]: Software & Tools
+          - paragraph [ref=f4e53]: AutoCAD, Photoshop, SketchUp
+        - generic [ref=f4e54]:
+          - paragraph [ref=f4e55]: Key Deliverables
+          - list [ref=f4e56]:
+            - listitem [ref=f4e57]: • 2.5D Axonometric Rendered Layouts
+            - listitem [ref=f4e58]: • 2D Rendered Floor Plans
+            - listitem [ref=f4e59]: • Architectural Working Plans
+            - listitem [ref=f4e60]: • Terrace & Circulation Plans
+            - listitem [ref=f4e61]: • Zoning & Room Programming
+    - generic [ref=f4e63]:
+      - generic [ref=f4e64]:
+        - paragraph [ref=f4e65]: Drawing Sheets
+        - heading "7 Curated Sheets in Collection" [level=2] [ref=f4e66]
+      - generic [ref=f4e67]:
+        - button "View First Floor 2.5D Spatial Layout" [ref=f4e70] [cursor=pointer]:
+          - generic [ref=f4e71]:
+            - img "First Floor 2.5D Spatial Layout"
+          - generic [ref=f4e76]:
+            - paragraph [ref=f4e77]: First Floor 2.5D Spatial Layout
+            - generic [ref=f4e78]: Sheet 01
+        - button "View Second Floor 2.5D Spatial Layout" [ref=f4e81] [cursor=pointer]:
+          - generic [ref=f4e82]:
+            - img "Second Floor 2.5D Spatial Layout"
+          - generic [ref=f4e87]:
+            - paragraph [ref=f4e88]: Second Floor 2.5D Spatial Layout
+            - generic [ref=f4e89]: Sheet 02
+        - button "View Rendered Ground Floor Plan" [ref=f4e92] [cursor=pointer]:
+          - generic [ref=f4e93]:
+            - img "Rendered Ground Floor Plan"
+          - generic [ref=f4e98]:
+            - paragraph [ref=f4e99]: Rendered Ground Floor Plan
+            - generic [ref=f4e100]: Sheet 03
+        - button "View Rendered First Floor Plan" [ref=f4e103] [cursor=pointer]:
+          - generic [ref=f4e104]:
+            - img "Rendered First Floor Plan"
+          - generic [ref=f4e109]:
+            - paragraph [ref=f4e110]: Rendered First Floor Plan
+            - generic [ref=f4e111]: Sheet 04
+        - button "View Ground Floor Architectural Plan" [ref=f4e114] [cursor=pointer]:
+          - generic [ref=f4e115]:
+            - img "Ground Floor Architectural Plan"
+          - generic [ref=f4e120]:
+            - paragraph [ref=f4e121]: Ground Floor Architectural Plan
+            - generic [ref=f4e122]: Sheet 05
+        - button "View First Floor Architectural Plan" [ref=f4e125] [cursor=pointer]:
+          - generic [ref=f4e126]:
+            - img "First Floor Architectural Plan"
+          - generic [ref=f4e131]:
+            - paragraph [ref=f4e132]: First Floor Architectural Plan
+            - generic [ref=f4e133]: Sheet 06
+        - button "View Terrace Floor Proposal Plan" [ref=f4e136] [cursor=pointer]:
+          - generic [ref=f4e137]:
+            - img "Terrace Floor Proposal Plan"
+          - generic [ref=f4e142]:
+            - paragraph [ref=f4e143]: Terrace Floor Proposal Plan
+            - generic [ref=f4e144]: Sheet 07
+    - paragraph [ref=f4e147]: Architectural design and documentation by Keshav Ghai.
+    - generic [ref=f4e149]:
+      - heading "Have a project with similar requirements?" [level=2] [ref=f4e150]
+      - generic [ref=f4e151]:
+        - link "Discuss Your Project" [ref=f4e152] [cursor=pointer]:
+          - /url: /contact
+        - link "View All Collections" [ref=f4e153] [cursor=pointer]:
+          - /url: /work
+  - contentinfo [ref=f4e154]:
+    - generic [ref=f4e155]:
+      - generic [ref=f4e156]:
+        - generic [ref=f4e157]:
+          - img "Keshav Ghai" [ref=f4e158]
+          - paragraph [ref=f4e159]: KESHAV GHAI
+        - paragraph [ref=f4e160]: Architecture & Interior Design
+      - navigation "Footer navigation" [ref=f4e161]:
+        - link "Work" [ref=f4e162] [cursor=pointer]:
+          - /url: /work
+        - link "About" [ref=f4e163] [cursor=pointer]:
+          - /url: /about
+        - link "Contact" [ref=f4e164] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=f4e165]:
+        - paragraph [ref=f4e166]: Ludhiana, Punjab, India
+        - paragraph [ref=f4e167]: © 2026 Keshav Ghai. All rights reserved.
+        - paragraph [ref=f4e168]: Architectural Production, Detailing & Spatial Design across North India.

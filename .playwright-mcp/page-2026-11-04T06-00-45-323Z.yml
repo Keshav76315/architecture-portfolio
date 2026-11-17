@@ -1,0 +1,107 @@
+- generic [ref=f3e2]:
+  - navigation [ref=f3e3]:
+    - generic [ref=f3e4]:
+      - link "Keshav Ghai — Architecture & Interior Design" [ref=f3e5] [cursor=pointer]:
+        - /url: /
+        - img "KG Logo" [ref=f3e6]
+        - generic [ref=f3e7]:
+          - generic [ref=f3e8]: KESHAV GHAI
+          - generic [ref=f3e9]: Architecture & Interior Design
+      - navigation "Main navigation" [ref=f3e10]:
+        - listitem [ref=f3e11]:
+          - link "Home" [ref=f3e12] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f3e13]:
+          - link "Work" [ref=f3e14] [cursor=pointer]:
+            - /url: /work
+        - listitem [ref=f3e15]:
+          - link "About" [ref=f3e16] [cursor=pointer]:
+            - /url: /about
+        - listitem [ref=f3e17]:
+          - link "Contact" [ref=f3e18] [cursor=pointer]:
+            - /url: /contact
+  - main [ref=f3e19]:
+    - generic [ref=f3e22]:
+      - heading "Selected Work" [level=1] [ref=f3e25]
+      - paragraph [ref=f3e28]: A curated portfolio of architectural planning, interior environments, and technical working packages shaped by practical requirements and detail-driven execution.
+    - generic [ref=f3e31]:
+      - button "All" [ref=f3e32] [cursor=pointer]
+      - button "Spatial Planning" [ref=f3e33] [cursor=pointer]
+      - button "Interior Architecture" [ref=f3e34] [cursor=pointer]
+      - button "Joinery & Detailing" [ref=f3e35] [cursor=pointer]
+      - button "Working Drawings" [ref=f3e36] [cursor=pointer]
+      - button "3D & Facade Architecture" [ref=f3e37] [cursor=pointer]
+      - button "Commercial Architecture" [ref=f3e38] [cursor=pointer]
+    - generic [ref=f3e41]:
+      - link [ref=f3e44] [cursor=pointer]:
+        - /url: /work/floor-plans
+        - img "Floor Plans & Spatial Planning" [ref=f3e46]
+        - generic [ref=f3e47]:
+          - paragraph [ref=f3e48]: Spatial Planning
+          - paragraph [ref=f3e49]: 7 Drawings
+        - heading "Floor Plans & Spatial Planning" [level=3] [ref=f3e50]
+      - link [ref=f3e53] [cursor=pointer]:
+        - /url: /work/bedrooms
+        - img "Bedrooms & Master Suites" [ref=f3e55]
+        - generic [ref=f3e56]:
+          - paragraph [ref=f3e57]: Interior Architecture
+          - paragraph [ref=f3e58]: 8 Drawings
+        - heading "Bedrooms & Master Suites" [level=3] [ref=f3e59]
+      - link [ref=f3e62] [cursor=pointer]:
+        - /url: /work/kitchens
+        - img "Modular Kitchens & Dining" [ref=f3e64]
+        - generic [ref=f3e65]:
+          - paragraph [ref=f3e66]: Joinery & Detailing
+          - paragraph [ref=f3e67]: 6 Drawings
+        - heading "Modular Kitchens & Dining" [level=3] [ref=f3e68]
+      - link [ref=f3e71] [cursor=pointer]:
+        - /url: /work/living-spaces
+        - img "Living Spaces & Feature Detailing" [ref=f3e73]
+        - generic [ref=f3e74]:
+          - paragraph [ref=f3e75]: Interior Architecture
+          - paragraph [ref=f3e76]: 7 Drawings
+        - heading "Living Spaces & Feature Detailing" [level=3] [ref=f3e77]
+      - link [ref=f3e80] [cursor=pointer]:
+        - /url: /work/false-ceilings
+        - img "False Ceilings & MEP Services" [ref=f3e82]
+        - generic [ref=f3e83]:
+          - paragraph [ref=f3e84]: Working Drawings
+          - paragraph [ref=f3e85]: 6 Drawings
+        - heading "False Ceilings & MEP Services" [level=3] [ref=f3e86]
+      - link [ref=f3e89] [cursor=pointer]:
+        - /url: /work/facades-3d
+        - img "Facades & 3D Visualization" [ref=f3e91]
+        - generic [ref=f3e92]:
+          - paragraph [ref=f3e93]: 3D & Facade Architecture
+          - paragraph [ref=f3e94]: 3 Drawings
+        - heading "Facades & 3D Visualization" [level=3] [ref=f3e95]
+      - link [ref=f3e98] [cursor=pointer]:
+        - /url: /work/commercial-spaces
+        - img "Commercial & Hospitality Spaces" [ref=f3e100]
+        - generic [ref=f3e101]:
+          - paragraph [ref=f3e102]: Commercial Architecture
+          - paragraph [ref=f3e103]: 3 Drawings
+        - heading "Commercial & Hospitality Spaces" [level=3] [ref=f3e104]
+    - generic [ref=f3e106]:
+      - heading "Have a project in mind?" [level=2] [ref=f3e107]
+      - paragraph [ref=f3e108]: Let’s discuss how we can bring your space to life with clear, functional, and well-designed architectural drawings.
+      - link "Start a Conversation" [ref=f3e109] [cursor=pointer]:
+        - /url: /contact
+  - contentinfo [ref=f3e110]:
+    - generic [ref=f3e111]:
+      - generic [ref=f3e112]:
+        - generic [ref=f3e113]:
+          - img "Keshav Ghai" [ref=f3e114]
+          - paragraph [ref=f3e115]: KESHAV GHAI
+        - paragraph [ref=f3e116]: Architecture & Interior Design
+      - navigation "Footer navigation" [ref=f3e117]:
+        - link "Work" [ref=f3e118] [cursor=pointer]:
+          - /url: /work
+        - link "About" [ref=f3e119] [cursor=pointer]:
+          - /url: /about
+        - link "Contact" [ref=f3e120] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=f3e121]:
+        - paragraph [ref=f3e122]: Ludhiana, Punjab, India
+        - paragraph [ref=f3e123]: © 2026 Keshav Ghai. All rights reserved.
+        - paragraph [ref=f3e124]: Architectural Production, Detailing & Spatial Design across North India.

@@ -8,15 +8,17 @@ export default function Footer() {
     <footer className="footer" id="main-footer">
       <div className="footer__inner container">
         <div className="footer__left">
-          <p className="footer__brand">KESHAV</p>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-2)', marginBottom: 'var(--space-1)' }}>
+            <img src="/logo.svg" alt="Keshav Ghai" style={{ height: '28px', width: '28px', borderRadius: '4px' }} />
+            <p className="footer__brand">KESHAV GHAI</p>
+          </div>
           <p className="footer__tagline">
-            Architectural Production & Drafting
+            Architecture & Interior Design
           </p>
         </div>
 
         <nav className="footer__nav" aria-label="Footer navigation">
           <Link to="/work" className="footer__nav-link">Work</Link>
-          <Link to="/capabilities" className="footer__nav-link">Capabilities</Link>
           <Link to="/about" className="footer__nav-link">About</Link>
           <Link to="/contact" className="footer__nav-link">Contact</Link>
         </nav>
@@ -26,10 +28,10 @@ export default function Footer() {
             Ludhiana, Punjab, India
           </p>
           <p className="footer__text">
-            &copy; {currentYear} Keshav. All rights reserved.
+            &copy; {currentYear} Keshav Ghai. All rights reserved.
           </p>
           <p className="footer__attribution">
-            Selected work produced during my internship at Studio Eclecea.
+            Architectural Production, Detailing & Spatial Design across North India.
           </p>
         </div>
       </div>

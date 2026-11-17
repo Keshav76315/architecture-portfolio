@@ -10,21 +10,52 @@ export default function HomePage() {
       {/* Hero */}
       <section className="section" id="hero" style={{ paddingBottom: 'var(--space-8)' }}>
         <div className="container">
-          <div className="grid">
-            <div className="col-8">
+          <div className="grid" style={{ alignItems: 'center' }}>
+            <div className="col-7">
               <AnimateOnScroll delay={100}>
                 <h1 className="display-lg" style={{ marginBottom: 'var(--space-3)' }}>
-                  Architectural Drafting, CAD Documentation & Spatial Visualization.
+                  Architecture & interior design crafted with precision, purpose, and in-depth detailing.
                 </h1>
               </AnimateOnScroll>
               <AnimateOnScroll delay={250}>
                 <p className="body-secondary" style={{ marginBottom: 'var(--space-4)', maxWidth: '600px' }}>
-                  Transforming architectural concepts and design briefs into buildable
-                  working drawings, joinery details, and presentation documentation.
+                  I'm Keshav Ghai — an architectural and interior designer based in Ludhiana, Punjab.
+                  I develop buildable working drawings, spatial plans, bespoke joinery details,
+                  and photorealistic 3D visualizations across residential and commercial spaces.
                 </p>
                 <div style={{ display: 'flex', gap: 'var(--space-2)', flexWrap: 'wrap' }}>
-                  <Link to="/work" className="btn btn-primary">View Portfolio</Link>
-                  <Link to="/contact" className="btn btn-secondary">Discuss a Project</Link>
+                  <Link to="/work" className="btn btn-primary">View Collections</Link>
+                  <Link to="/contact" className="btn btn-secondary">Discuss Your Project</Link>
+                </div>
+              </AnimateOnScroll>
+            </div>
+            <div className="col-5">
+              <AnimateOnScroll delay={350}>
+                <div
+                  style={{
+                    aspectRatio: '4/5',
+                    backgroundColor: 'var(--surface-container-low)',
+                    borderRadius: 'var(--radius-sm)',
+                    overflow: 'hidden',
+                  }}
+                >
+                  <img
+                    src="/projects/facades-3d/cover.webp"
+                    alt="Keshav Ghai Architectural Visualisation"
+                    style={{
+                      width: '100%',
+                      height: '100%',
+                      objectFit: 'cover',
+                      display: 'block',
+                      transition: 'transform var(--transition-base)',
+                    }}
+                    onMouseEnter={(e) => {
+                      e.currentTarget.style.transform = 'scale(1.03)';
+                    }}
+                    onMouseLeave={(e) => {
+                      e.currentTarget.style.transform = 'scale(1)';
+                    }}
+                  />
                 </div>
               </AnimateOnScroll>
             </div>
@@ -38,26 +69,26 @@ export default function HomePage() {
           <div className="grid">
             <div className="col-3">
               <AnimateOnScroll delay={0}>
-                <p className="headline-md" style={{ fontSize: '2rem', marginBottom: 'var(--space-1)' }}>40+</p>
-                <p className="label-md">Drawing Packages</p>
+                <p className="headline-md" style={{ fontSize: '2rem', marginBottom: 'var(--space-1)' }}>50+</p>
+                <p className="label-md">Drawing Packages & Sheets</p>
               </AnimateOnScroll>
             </div>
             <div className="col-3">
               <AnimateOnScroll delay={100}>
-                <p className="headline-md" style={{ fontSize: '2rem', marginBottom: 'var(--space-1)' }}>CAD & 3D</p>
-                <p className="label-md">Standards Compliant</p>
+                <p className="headline-md" style={{ fontSize: '2rem', marginBottom: 'var(--space-1)' }}>7</p>
+                <p className="label-md">Core Design Scopes</p>
               </AnimateOnScroll>
             </div>
             <div className="col-3">
               <AnimateOnScroll delay={200}>
-                <p className="headline-md" style={{ fontSize: '2rem', marginBottom: 'var(--space-1)' }}>Fast</p>
-                <p className="label-md">Remote Turnaround</p>
+                <p className="headline-md" style={{ fontSize: '2rem', marginBottom: 'var(--space-1)' }}>CAD & 3D</p>
+                <p className="label-md">Contractor-Ready Standards</p>
               </AnimateOnScroll>
             </div>
             <div className="col-3">
               <AnimateOnScroll delay={300}>
                 <p className="body-secondary" style={{ fontSize: '0.875rem' }}>
-                  Based in Ludhiana, Punjab. Available for remote collaboration worldwide.
+                  Based in Ludhiana, Punjab. Available for architectural projects & remote collaboration.
                 </p>
               </AnimateOnScroll>
             </div>
@@ -72,16 +103,14 @@ export default function HomePage() {
             <div className="col-8">
               <AnimateOnScroll delay={100}>
                 <h2 className="headline-lg" style={{ marginBottom: 'var(--space-3)' }}>
-                  Precision drafting and documentation that bridges the gap between design intent and construction reality.
+                  Design approached with clarity, precision, and purpose.
                 </h2>
               </AnimateOnScroll>
             </div>
             <div className="col-4" style={{ display: 'flex', alignItems: 'flex-end' }}>
               <AnimateOnScroll delay={300}>
                 <p className="body-secondary">
-                  From floor plans and working drawings to millwork details and 3D
-                  visualizations, every sheet is produced with clarity, accuracy,
-                  and contractor-ready precision.
+                  The focus is on practical solutions, detailed execution, and spaces that feel both functional and refined. Every sheet is produced with clarity, accuracy, and contractor-ready precision.
                 </p>
               </AnimateOnScroll>
             </div>
@@ -92,50 +121,47 @@ export default function HomePage() {
       {/* Services */}
       <section className="section surface-low" id="services">
         <div className="container">
-          <p className="label-md" style={{ marginBottom: 'var(--space-1)' }}>Services</p>
+          <p className="label-md" style={{ marginBottom: 'var(--space-1)' }}>Capabilities</p>
           <h2 className="headline-md" style={{ marginBottom: 'var(--space-6)' }}>
             What I Deliver
           </h2>
           <div className="grid">
             <div className="col-4">
               <AnimateOnScroll delay={0}>
-                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>CAD Drafting & Working Drawings</h3>
+                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>Architecture & Spatial Planning</h3>
                 <p className="body-secondary" style={{ marginBottom: 'var(--space-3)' }}>
-                  Floor plans, sections, elevations, and site plans drawn to standard
-                  scales with proper dimensioning, hatching, and layer management.
+                  Comprehensive floor plans, site zoning, structural coordination, and 2.5D axonometric layouts tailored to living patterns.
                 </p>
                 <ul style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-1)' }}>
-                  <li className="label-md">&bull; Floor Plan Layouts</li>
-                  <li className="label-md">&bull; Foundation & Column Drawings</li>
-                  <li className="label-md">&bull; Elevation & Section Details</li>
+                  <li className="label-md">&bull; Multi-Level Floor Plans</li>
+                  <li className="label-md">&bull; Structural Column Coordination</li>
+                  <li className="label-md">&bull; Axonometric Spatial Layouts</li>
                 </ul>
               </AnimateOnScroll>
             </div>
             <div className="col-4">
               <AnimateOnScroll delay={150}>
-                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>Interior & Millwork Detailing</h3>
+                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>Interior Design & Millwork Detailing</h3>
                 <p className="body-secondary" style={{ marginBottom: 'var(--space-3)' }}>
-                  Joinery shop drawings, kitchen elevations, wardrobe internals,
-                  and furniture details with material specifications.
+                  Bespoke joinery shop drawings, modular kitchens, wardrobe internal carcasses, and custom furniture with full hardware specifications.
                 </p>
                 <ul style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-1)' }}>
-                  <li className="label-md">&bull; Joinery Shop Drawings</li>
-                  <li className="label-md">&bull; Kitchen Elevation Packages</li>
-                  <li className="label-md">&bull; False Ceiling Plans</li>
+                  <li className="label-md">&bull; Joinery Shop Drawings (1:20)</li>
+                  <li className="label-md">&bull; Modular Kitchen Elevation Packages</li>
+                  <li className="label-md">&bull; Wardrobe & Vanity Detailing</li>
                 </ul>
               </AnimateOnScroll>
             </div>
             <div className="col-4">
               <AnimateOnScroll delay={300}>
-                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>3D Visualization & Presentation</h3>
+                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>3D Visualization & Working Packages</h3>
                 <p className="body-secondary" style={{ marginBottom: 'var(--space-3)' }}>
-                  SketchUp models, rendered presentations, and 2.5D axonometric
-                  spatial layouts for client approvals.
+                  Photorealistic exterior facade renderings, reflected ceiling plans with cove lighting, and complete MEP services coordination.
                 </p>
                 <ul style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-1)' }}>
-                  <li className="label-md">&bull; 3D SketchUp Models</li>
-                  <li className="label-md">&bull; Rendered Elevations</li>
-                  <li className="label-md">&bull; Presentation Boards</li>
+                  <li className="label-md">&bull; 3D Front Facade Renders</li>
+                  <li className="label-md">&bull; Reflected False Ceiling Grids</li>
+                  <li className="label-md">&bull; Electrical & Plumbing Coordination</li>
                 </ul>
               </AnimateOnScroll>
             </div>
@@ -148,10 +174,10 @@ export default function HomePage() {
         <div className="container">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: 'var(--space-6)' }}>
             <div>
-              <p className="label-md" style={{ marginBottom: 'var(--space-1)' }}>Selected Work</p>
-              <h2 className="headline-md">Featured Projects</h2>
+              <p className="label-md" style={{ marginBottom: 'var(--space-1)' }}>Curated Collections</p>
+              <h2 className="headline-md">Selected Work by Scope</h2>
             </div>
-            <Link to="/work" className="btn-text">View All Work</Link>
+            <Link to="/work" className="btn-text">View All Collections</Link>
           </div>
           <div className="grid" style={{ rowGap: 'var(--space-6)' }}>
             {featured.map((project, idx) => (
@@ -174,23 +200,58 @@ export default function HomePage() {
                           width: '100%',
                           height: '100%',
                           objectFit: 'cover',
-                          transition: 'transform var(--transition-base), filter var(--transition-base)',
-                          filter: 'grayscale(30%)',
+                          transition: 'transform var(--transition-base)',
                         }}
                         onMouseEnter={(e) => {
                           e.currentTarget.style.transform = 'scale(1.03)';
-                          e.currentTarget.style.filter = 'grayscale(0%)';
                         }}
                         onMouseLeave={(e) => {
                           e.currentTarget.style.transform = 'scale(1)';
-                          e.currentTarget.style.filter = 'grayscale(30%)';
                         }}
                       />
                     </div>
-                    <p className="label-md" style={{ marginBottom: 'var(--space-1)' }}>
-                      {project.category}
-                    </p>
-                    <h3 className="headline-sm">{project.title}</h3>
+                    <div
+                      style={{
+                        display: 'flex',
+                        justifyContent: 'space-between',
+                        alignItems: 'baseline',
+                        gap: 'var(--space-2)',
+                        marginBottom: 'var(--space-1)',
+                      }}
+                    >
+                      <p
+                        className="label-md"
+                        style={{
+                          flex: '1 1 auto',
+                          minWidth: 0,
+                          letterSpacing: 'var(--tracking-wide)',
+                          textTransform: 'uppercase',
+                          color: 'var(--on-surface-variant)',
+                        }}
+                      >
+                        {project.category}
+                      </p>
+                      <p
+                        className="label-md"
+                        style={{
+                          opacity: 0.6,
+                          whiteSpace: 'nowrap',
+                          flexShrink: 0,
+                          color: 'var(--on-surface-variant)',
+                        }}
+                      >
+                        {project.sheets.length} Drawing{project.sheets.length !== 1 ? 's' : ''}
+                      </p>
+                    </div>
+                    <h3
+                      className="headline-sm"
+                      style={{
+                        fontWeight: 'var(--weight-light)',
+                        letterSpacing: 'var(--tracking-tight)',
+                      }}
+                    >
+                      {project.title}
+                    </h3>
                   </Link>
                 </AnimateOnScroll>
               </div>
@@ -206,33 +267,27 @@ export default function HomePage() {
             <div className="col-4">
               <AnimateOnScroll delay={0}>
                 <p className="label-md" style={{ marginBottom: 'var(--space-1)', color: 'var(--tertiary)' }}>01</p>
-                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>Drafting Precision</h3>
+                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>Practical Design Thinking</h3>
                 <p className="body-secondary">
-                  Every line, dimension, and annotation is placed with intention.
-                  Proper layer management, scale consistency, and title-block
-                  standards are maintained across all sheets.
+                  Every plan and space is resolved for real-world functionality, circulation comfort, and material durability before aesthetics are applied.
                 </p>
               </AnimateOnScroll>
             </div>
             <div className="col-4">
               <AnimateOnScroll delay={150}>
                 <p className="label-md" style={{ marginBottom: 'var(--space-1)', color: 'var(--tertiary)' }}>02</p>
-                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>Reliable Turnaround</h3>
+                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>Contractor-Ready Precision</h3>
                 <p className="body-secondary">
-                  Clear communication, structured file delivery, and on-time
-                  completion. I understand the pace of studio production and
-                  work accordingly.
+                  From structural columns to 1:20 joinery sections, drawings are dimensioned, specified, and layer-organized to eliminate site ambiguity.
                 </p>
               </AnimateOnScroll>
             </div>
             <div className="col-4">
               <AnimateOnScroll delay={300}>
                 <p className="label-md" style={{ marginBottom: 'var(--space-1)', color: 'var(--tertiary)' }}>03</p>
-                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>Multi-Sector Experience</h3>
+                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>Multi-Scope Versatility</h3>
                 <p className="body-secondary">
-                  From luxury residences to commercial banquet halls and retail
-                  showrooms, I've drafted across residential, commercial, and
-                  hospitality sectors.
+                  Capable of delivering across the full spectrum — from architectural floor plans and 3D elevations to false ceiling grids and custom joinery shop drawings.
                 </p>
               </AnimateOnScroll>
             </div>
@@ -245,13 +300,12 @@ export default function HomePage() {
         <div className="container text-center">
           <AnimateOnScroll>
             <h2 className="display-md" style={{ marginBottom: 'var(--space-3)' }}>
-              Need drafting support for your studio?
+              Have a project in mind?
             </h2>
-            <p className="body-secondary" style={{ marginBottom: 'var(--space-4)', maxWidth: '480px', margin: '0 auto var(--space-4)' }}>
-              Whether you need overflow production support, a complete working drawing
-              package, or shop drawings for a specific scope, let's discuss how I can help.
+            <p className="body-secondary" style={{ marginBottom: 'var(--space-4)', maxWidth: '520px', margin: '0 auto var(--space-4)' }}>
+              Let's discuss how we can bring your space to life with clear, detailed, and buildable architectural design.
             </p>
-            <Link to="/contact" className="btn btn-primary">Get in Touch</Link>
+            <Link to="/contact" className="btn btn-primary">Start a Conversation</Link>
           </AnimateOnScroll>
         </div>
       </section>

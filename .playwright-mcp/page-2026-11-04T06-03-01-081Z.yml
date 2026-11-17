@@ -1,0 +1,122 @@
+- generic [ref=f5e2]:
+  - navigation [ref=f5e3]:
+    - generic [ref=f5e4]:
+      - link "Keshav Ghai — Architecture & Interior Design" [ref=f5e5] [cursor=pointer]:
+        - /url: /
+        - img "KG Logo" [ref=f5e6]
+        - generic [ref=f5e7]:
+          - generic [ref=f5e8]: KESHAV GHAI
+          - generic [ref=f5e9]: Architecture & Interior Design
+      - navigation "Main navigation" [ref=f5e10]:
+        - listitem [ref=f5e11]:
+          - link "Home" [ref=f5e12] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f5e13]:
+          - link "Work" [ref=f5e14] [cursor=pointer]:
+            - /url: /work
+        - listitem [ref=f5e15]:
+          - link "About" [ref=f5e16] [cursor=pointer]:
+            - /url: /about
+        - listitem [ref=f5e17]:
+          - link "Contact" [ref=f5e18] [cursor=pointer]:
+            - /url: /contact
+  - main [ref=f5e19]:
+    - generic [ref=f5e22]:
+      - link "← Back to Selected Work" [ref=f5e23] [cursor=pointer]:
+        - /url: /work
+      - paragraph [ref=f5e24]: Joinery & Detailing • Jaipur & Punjab
+      - heading "Modular Kitchens & Dining" [level=1] [ref=f5e25]
+      - paragraph [ref=f5e26]: Complete modular kitchen joinery packages drawn at 1:20 scale with carcass construction, shutter profiles, and appliance coordination.
+    - img "Modular Kitchens & Dining" [ref=f5e31]
+    - generic [ref=f5e34]:
+      - generic [ref=f5e36]:
+        - heading "Project Overview & Scope" [level=2] [ref=f5e37]
+        - paragraph [ref=f5e38]: Detailed joinery shop drawings and elevation packages for high-functioning modular kitchens. Each wall elevation is documented at 1:20 scale with carcass dimensions, drawer slide specifications, shutter profiles, and countertop thicknesses. Work includes electrical rough-in point coordination for built-in ovens, extraction hoods, and induction cooktops, plus utility and scullery area layout planning.
+      - generic [ref=f5e41]:
+        - generic [ref=f5e42]:
+          - paragraph [ref=f5e43]: Scope
+          - paragraph [ref=f5e44]: Modular Joinery & MEP Coordination
+        - generic [ref=f5e45]:
+          - paragraph [ref=f5e46]: Location
+          - paragraph [ref=f5e47]: Jaipur & Punjab
+        - generic [ref=f5e48]:
+          - paragraph [ref=f5e49]: Year
+          - paragraph [ref=f5e50]: "2024"
+        - generic [ref=f5e51]:
+          - paragraph [ref=f5e52]: Software & Tools
+          - paragraph [ref=f5e53]: AutoCAD
+        - generic [ref=f5e54]:
+          - paragraph [ref=f5e55]: Key Deliverables
+          - list [ref=f5e56]:
+            - listitem [ref=f5e57]: • Kitchen Detailed Layouts & Island Plans
+            - listitem [ref=f5e58]: • Wall Elevations (Walls A–D)
+            - listitem [ref=f5e59]: • Appliance Carcass Detailing
+            - listitem [ref=f5e60]: • Countertop & Backsplash Detailing
+            - listitem [ref=f5e61]: • Utility & Scullery Layouts
+    - generic [ref=f5e63]:
+      - generic [ref=f5e64]:
+        - paragraph [ref=f5e65]: Drawing Sheets
+        - heading "6 Curated Sheets in Collection" [level=2] [ref=f5e66]
+      - generic [ref=f5e67]:
+        - button "View Kitchen Detailed Plan & Island Layout" [ref=f5e70] [cursor=pointer]:
+          - generic [ref=f5e71]:
+            - img "Kitchen Detailed Plan & Island Layout"
+          - generic [ref=f5e76]:
+            - paragraph [ref=f5e77]: Kitchen Detailed Plan & Island Layout
+            - generic [ref=f5e78]: Sheet 01
+        - button "View Kitchen Wall A — Hob & Chimney Elevation" [ref=f5e81] [cursor=pointer]:
+          - generic [ref=f5e82]:
+            - img "Kitchen Wall A — Hob & Chimney Elevation"
+          - generic [ref=f5e87]:
+            - paragraph [ref=f5e88]: Kitchen Wall A — Hob & Chimney Elevation
+            - generic [ref=f5e89]: Sheet 02
+        - button "View Kitchen Wall B — Sink & Prep Counter" [ref=f5e92] [cursor=pointer]:
+          - generic [ref=f5e93]:
+            - img "Kitchen Wall B — Sink & Prep Counter"
+          - generic [ref=f5e98]:
+            - paragraph [ref=f5e99]: Kitchen Wall B — Sink & Prep Counter
+            - generic [ref=f5e100]: Sheet 03
+        - button "View Kitchen Wall C — Tall Appliance Units" [ref=f5e103] [cursor=pointer]:
+          - generic [ref=f5e104]:
+            - img "Kitchen Wall C — Tall Appliance Units"
+          - generic [ref=f5e109]:
+            - paragraph [ref=f5e110]: Kitchen Wall C — Tall Appliance Units
+            - generic [ref=f5e111]: Sheet 04
+        - button "View Kitchen Wall D — Storage & Countertops" [ref=f5e114] [cursor=pointer]:
+          - generic [ref=f5e115]:
+            - img "Kitchen Wall D — Storage & Countertops"
+          - generic [ref=f5e120]:
+            - paragraph [ref=f5e121]: Kitchen Wall D — Storage & Countertops
+            - generic [ref=f5e122]: Sheet 05
+        - button "View Utility & Scullery Area Layout" [ref=f5e125] [cursor=pointer]:
+          - generic [ref=f5e126]:
+            - img "Utility & Scullery Area Layout"
+          - generic [ref=f5e131]:
+            - paragraph [ref=f5e132]: Utility & Scullery Area Layout
+            - generic [ref=f5e133]: Sheet 06
+    - paragraph [ref=f5e136]: Architectural design and documentation by Keshav Ghai.
+    - generic [ref=f5e138]:
+      - heading "Have a project with similar requirements?" [level=2] [ref=f5e139]
+      - generic [ref=f5e140]:
+        - link "Discuss Your Project" [ref=f5e141] [cursor=pointer]:
+          - /url: /contact
+        - link "View All Collections" [ref=f5e142] [cursor=pointer]:
+          - /url: /work
+  - contentinfo [ref=f5e143]:
+    - generic [ref=f5e144]:
+      - generic [ref=f5e145]:
+        - generic [ref=f5e146]:
+          - img "Keshav Ghai" [ref=f5e147]
+          - paragraph [ref=f5e148]: KESHAV GHAI
+        - paragraph [ref=f5e149]: Architecture & Interior Design
+      - navigation "Footer navigation" [ref=f5e150]:
+        - link "Work" [ref=f5e151] [cursor=pointer]:
+          - /url: /work
+        - link "About" [ref=f5e152] [cursor=pointer]:
+          - /url: /about
+        - link "Contact" [ref=f5e153] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=f5e154]:
+        - paragraph [ref=f5e155]: Ludhiana, Punjab, India
+        - paragraph [ref=f5e156]: © 2026 Keshav Ghai. All rights reserved.
+        - paragraph [ref=f5e157]: Architectural Production, Detailing & Spatial Design across North India.

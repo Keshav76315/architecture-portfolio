@@ -6,8 +6,9 @@ export default function ContactPage() {
     name: '',
     email: '',
     phone: '',
-    studioName: '',
-    projectScope: '',
+    location: '',
+    projectType: 'Residential',
+    serviceNeeded: 'Architecture Design',
     timeline: '',
     message: '',
   });
@@ -29,10 +30,10 @@ export default function ContactPage() {
           name: form.name,
           email: form.email,
           phone: form.phone,
-          location: form.studioName,
-          projectType: form.projectScope,
-          serviceNeeded: 'Drafting Support',
-          budget: form.timeline,
+          location: form.location,
+          projectType: form.projectType,
+          serviceNeeded: form.serviceNeeded,
+          timeline: form.timeline,
           message: form.message,
         }),
       });
@@ -46,8 +47,9 @@ export default function ContactPage() {
         name: '',
         email: '',
         phone: '',
-        studioName: '',
-        projectScope: '',
+        location: '',
+        projectType: 'Residential',
+        serviceNeeded: 'Architecture Design',
         timeline: '',
         message: '',
       });
@@ -65,16 +67,15 @@ export default function ContactPage() {
           <AnimateOnScroll delay={100}>
             <h1
               className="display-lg"
-              style={{ marginBottom: 'var(--space-3)', maxWidth: '600px' }}
+              style={{ marginBottom: 'var(--space-3)', maxWidth: '640px' }}
             >
-              Let's discuss your documentation needs.
+              Let's discuss your project.
             </h1>
           </AnimateOnScroll>
           <AnimateOnScroll delay={250}>
-            <p className="body-secondary" style={{ maxWidth: '560px' }}>
-              Whether you need overflow drafting support, a complete working
-              drawing package, or shop drawings for a specific scope — reach out
-              and let's talk.
+            <p className="body-secondary" style={{ maxWidth: '580px' }}>
+              Whether you are planning a private residence, retail showroom, hospitality environment,
+              or need detailed architectural working packages — reach out and let's talk.
             </p>
           </AnimateOnScroll>
         </div>
@@ -89,15 +90,13 @@ export default function ContactPage() {
               <AnimateOnScroll delay={100}>
                 <div style={{ marginBottom: 'var(--space-6)' }}>
                   <p className="label-md" style={{ marginBottom: 'var(--space-1)' }}>
-                    What I Can Help With
+                    Designer
                   </p>
-                  <p
-                    className="body-lg"
-                    style={{ fontStyle: 'italic', maxWidth: '380px' }}
-                  >
-                    "Floor plans, working drawings, joinery details, false ceiling
-                    plans, electrical coordination, 3D models — if it needs to be
-                    drafted, I can produce it."
+                  <p className="body-lg" style={{ fontWeight: '500' }}>
+                    Keshav Ghai
+                  </p>
+                  <p className="body-secondary" style={{ fontSize: 'var(--text-body-md)' }}>
+                    Architectural & Interior Design
                   </p>
                 </div>
 
@@ -107,7 +106,7 @@ export default function ContactPage() {
                   </p>
                   <p className="body-lg">Ludhiana, Punjab, India</p>
                   <p className="body-secondary" style={{ fontSize: 'var(--text-body-md)' }}>
-                    Available for remote collaboration worldwide
+                    Available for on-site projects and remote collaboration
                   </p>
                 </div>
 
@@ -117,7 +116,7 @@ export default function ContactPage() {
                   </p>
                   <p className="body-lg">
                     <a
-                      href="mailto:keshav@example.com"
+                      href="mailto:ghaikeshav55@gmail.com"
                       style={{
                         borderBottom: '1px solid var(--outline-variant)',
                         paddingBottom: '2px',
@@ -131,7 +130,7 @@ export default function ContactPage() {
                           'var(--outline-variant)')
                       }
                     >
-                      keshav@example.com
+                      ghaikeshav55@gmail.com
                     </a>
                   </p>
                   <p className="body-lg" style={{ marginTop: '4px' }}>
@@ -152,18 +151,17 @@ export default function ContactPage() {
                           'var(--outline-variant)')
                       }
                     >
-                      WhatsApp
+                      WhatsApp: +91 97795 13187
                     </a>
                   </p>
                 </div>
 
                 <div style={{ marginTop: 'var(--space-4)' }}>
                   <p className="label-md" style={{ marginBottom: 'var(--space-1)' }}>
-                    Typical Turnaround
+                    Response Expectation
                   </p>
                   <p className="body-secondary" style={{ fontSize: 'var(--text-body-md)' }}>
-                    Initial response within 24 hours. Drawing packages typically
-                    delivered within 3–7 working days depending on scope.
+                    I review every inquiry with care and typically respond within 24 hours to discuss requirements and deliverables.
                   </p>
                 </div>
               </AnimateOnScroll>
@@ -193,8 +191,8 @@ export default function ContactPage() {
                       Thank You
                     </h3>
                     <p className="body-secondary">
-                      Your inquiry has been received. I'll review your requirements
-                      and respond within 24 hours.
+                      Your inquiry has been received. I will review your requirements
+                      and reach out within 24 hours.
                     </p>
                     <button
                       className="btn btn-secondary"
@@ -216,7 +214,7 @@ export default function ContactPage() {
                           marginBottom: 'var(--space-4)',
                         }}
                       >
-                        Failed to send message. Please try again or email directly.
+                        Failed to send message. Please try again or reach out directly via WhatsApp.
                       </div>
                     )}
                     <div className="grid" style={{ gap: 'var(--space-4)' }}>
@@ -235,7 +233,7 @@ export default function ContactPage() {
                         <input
                           type="email"
                           className="input-field"
-                          placeholder="Email *"
+                          placeholder="Email Address *"
                           required
                           name="email"
                           value={form.email}
@@ -256,48 +254,44 @@ export default function ContactPage() {
                         <input
                           type="text"
                           className="input-field"
-                          placeholder="Studio / Firm Name"
-                          name="studioName"
-                          value={form.studioName}
+                          placeholder="Project Location (City, State)"
+                          name="location"
+                          value={form.location}
                           onChange={handleChange}
                         />
                       </div>
                       <div className="col-6">
                         <select
                           className="input-field"
-                          name="projectScope"
-                          value={form.projectScope}
+                          name="projectType"
+                          value={form.projectType}
                           onChange={handleChange}
                         >
-                          <option value="" disabled>
-                            Scope of work
-                          </option>
-                          <option value="Floor Plans & Layouts">
-                            Floor Plans & Layouts
-                          </option>
-                          <option value="Working Drawings">
-                            Working Drawings
-                          </option>
-                          <option value="Interior & Millwork Details">
-                            Interior & Millwork Details
-                          </option>
-                          <option value="False Ceiling & MEP">
-                            False Ceiling & MEP
-                          </option>
-                          <option value="3D Visualization">
-                            3D Visualization
-                          </option>
-                          <option value="Complete Package">
-                            Complete Drawing Package
-                          </option>
-                          <option value="Other">Other</option>
+                          <option value="Residential">Residential Architecture / Villa</option>
+                          <option value="Retail">Retail Store / Commercial Showroom</option>
+                          <option value="Hospitality">Hospitality / Dining</option>
+                          <option value="Commercial">Commercial Office / Workplace</option>
+                          <option value="Institutional">Institutional / Other</option>
                         </select>
                       </div>
                       <div className="col-6">
+                        <select
+                          className="input-field"
+                          name="serviceNeeded"
+                          value={form.serviceNeeded}
+                          onChange={handleChange}
+                        >
+                          <option value="Architecture Design">Architecture & Spatial Planning</option>
+                          <option value="Interior Design">Interior Design & Millwork</option>
+                          <option value="Working Drawings">Complete Working Drawing Package</option>
+                          <option value="3D Visualization">3D Modeling & Visualization</option>
+                        </select>
+                      </div>
+                      <div className="col-full">
                         <input
                           type="text"
                           className="input-field"
-                          placeholder="Timeline / Deadline"
+                          placeholder="Estimated Timeline / Desired Completion"
                           name="timeline"
                           value={form.timeline}
                           onChange={handleChange}
@@ -306,7 +300,7 @@ export default function ContactPage() {
                       <div className="col-full">
                         <textarea
                           className="input-field"
-                          placeholder="Describe your project scope, drawing requirements, and any reference files you'll share... *"
+                          placeholder="Tell me about your project, approximate site area, and any specific drawing requirements... *"
                           rows="5"
                           required
                           name="message"
@@ -323,7 +317,7 @@ export default function ContactPage() {
                         >
                           {status === 'loading'
                             ? 'Sending...'
-                            : 'Send Inquiry'}
+                            : 'Submit Inquiry'}
                         </button>
                         <p
                           className="body-secondary"
@@ -333,7 +327,7 @@ export default function ContactPage() {
                             fontStyle: 'italic',
                           }}
                         >
-                          I typically respond within 24 hours.
+                          Typically responding within 24 hours.
                         </p>
                       </div>
                     </div>

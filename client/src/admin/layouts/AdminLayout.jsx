@@ -14,7 +14,7 @@ export default function AdminLayout() {
       {/* Sidebar */}
       <aside className="admin-sidebar">
         <div className="admin-sidebar__header">
-          <h2 className="admin-sidebar__title">Studio Eclecea</h2>
+          <h2 className="admin-sidebar__title">Keshav Ghai</h2>
           <p className="admin-sidebar__subtitle label-md">Internal Admin</p>
         </div>
 

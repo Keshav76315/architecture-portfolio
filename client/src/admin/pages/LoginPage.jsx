@@ -4,7 +4,7 @@ export default function LoginPage() {
   return (
     <div className="login-page" id="admin-login-page">
       <div className="login-page__card">
-        <h1 className="login-page__title">STUDIO ECLECEA</h1>
+        <h1 className="login-page__title">KESHAV GHAI</h1>
         <p className="login-page__subtitle label-md">Admin Portal</p>
 
         <form className="login-page__form" onSubmit={(e) => e.preventDefault()}>
@@ -14,7 +14,7 @@ export default function LoginPage() {
               type="email"
               id="login-email"
               className="input-field"
-              placeholder="architecture@studioeclecea.com"
+              placeholder="ghaikeshav55@gmail.com"
               required
             />
           </div>

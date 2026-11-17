@@ -5,7 +5,6 @@ import './Navbar.css';
 const NAV_LINKS = [
   { to: '/', label: 'Home' },
   { to: '/work', label: 'Work' },
-  { to: '/capabilities', label: 'Capabilities' },
   { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' },
 ];
@@ -16,9 +15,12 @@ export default function Navbar() {
   return (
     <nav className="navbar" id="main-navbar">
       <div className="navbar__inner container">
-        <NavLink to="/" className="navbar__brand" aria-label="Keshav - Architectural Production & Drafting">
-          <span className="navbar__brand-name">KESHAV</span>
-          <span className="navbar__brand-mark">Architectural Production & Drafting</span>
+        <NavLink to="/" className="navbar__brand" aria-label="Keshav Ghai — Architecture & Interior Design">
+          <img src="/logo.svg" alt="KG Logo" className="navbar__brand-logo" />
+          <div className="navbar__brand-content">
+            <span className="navbar__brand-name">KESHAV GHAI</span>
+            <span className="navbar__brand-mark">Architecture & Interior Design</span>
+          </div>
         </NavLink>
 
         {/* Mobile toggle */}

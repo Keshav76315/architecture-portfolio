@@ -11,14 +11,14 @@ export default function AboutPage() {
             <div className="col-8">
               <AnimateOnScroll delay={100}>
                 <h1 className="display-lg" style={{ marginBottom: 'var(--space-3)' }}>
-                  Precision drafting, reliable documentation, clear communication.
+                  Designing with purpose, detail, and practicality.
                 </h1>
               </AnimateOnScroll>
               <AnimateOnScroll delay={250}>
-                <p className="body-secondary" style={{ maxWidth: '520px' }}>
-                  I'm Keshav — an architectural drafting technician and CAD
-                  production specialist based in Ludhiana, Punjab, with professional
-                  experience supporting architecture and interior design studios.
+                <p className="body-secondary" style={{ maxWidth: '580px' }}>
+                  I'm Keshav Ghai — an architectural and interior designer based in Ludhiana, Punjab.
+                  I develop buildable working drawings, spatial plans, bespoke joinery details,
+                  and photorealistic 3D visualizations for residential, retail, and commercial projects.
                 </p>
               </AnimateOnScroll>
             </div>
@@ -26,58 +26,65 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Professional Profile */}
+      {/* Profile & Background */}
       <section className="section surface-low" id="professional-profile">
         <div className="container">
-          <p className="label-md" style={{ marginBottom: 'var(--space-1)' }}>Background</p>
-          <div className="grid">
-            <div className="col-6">
+          <p className="label-md" style={{ marginBottom: 'var(--space-1)' }}>Overview</p>
+          <div className="grid" style={{ alignItems: 'start' }}>
+            <div className="col-7">
               <AnimateOnScroll delay={100}>
                 <h2 className="headline-lg" style={{ marginBottom: 'var(--space-3)' }}>
-                  Trained through hands-on studio production, not just academic theory.
+                  Built for the site, not just the presentation screen.
                 </h2>
-                <p className="body-secondary" style={{ marginBottom: 'var(--space-3)' }}>
-                  My professional foundation was built during my internship at Studio
-                  Eclecea in Ludhiana, where I worked across the full spectrum of
-                  architectural documentation — from residential floor plans and
-                  structural working drawings to interior joinery details and 3D
-                  visualization.
+                <p className="body-secondary" style={{ marginBottom: 'var(--space-3)', lineHeight: '1.7' }}>
+                  I work across residential, retail, hospitality, and commercial sectors with a practical approach
+                  grounded in real-world usability. Every project is developed with rigorous attention to planning,
+                  contractor coordination, and material integrity.
                 </p>
-                <p className="body-secondary">
-                  Working under senior architects and interior designers, I developed
-                  a deep understanding of drafting standards, layer management
-                  conventions, and the practical requirements of construction
-                  documentation. Every drawing I produce is built for the site, not
-                  just the screen.
+                <p className="body-secondary" style={{ lineHeight: '1.7' }}>
+                  My design process bridges conceptual design intent and physical construction reality. By producing
+                  exhaustive 1:20 joinery shop drawings, reflected ceiling layouts, and services coordination,
+                  I ensure that what is drawn is executed on site without ambiguity.
                 </p>
               </AnimateOnScroll>
             </div>
-            <div className="col-5" style={{ gridColumnStart: 8 }}>
-              <AnimateOnScroll delay={300}>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-4)' }}>
+            <div className="col-5">
+              <AnimateOnScroll delay={250}>
+                <div
+                  style={{
+                    backgroundColor: 'var(--surface-container-lowest)',
+                    padding: 'var(--space-5)',
+                    borderRadius: 'var(--radius-sm)',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 'var(--space-4)',
+                    border: '1px solid rgba(49, 51, 44, 0.06)',
+                    boxShadow: '0 20px 40px rgba(49, 51, 44, 0.03)',
+                  }}
+                >
                   <div>
-                    <p className="label-md" style={{ marginBottom: '4px' }}>Experience</p>
-                    <p className="body-lg">Studio Eclecea, Ludhiana</p>
+                    <p className="label-md" style={{ marginBottom: '4px', opacity: 0.7 }}>Designer</p>
+                    <p className="body-lg" style={{ fontWeight: 'var(--weight-medium)' }}>Keshav Ghai</p>
                     <p className="body-secondary" style={{ fontSize: 'var(--text-body-md)' }}>
-                      Architectural Intern — CAD Production & Documentation
+                      Architectural & Interior Design
                     </p>
                   </div>
                   <div>
-                    <p className="label-md" style={{ marginBottom: '4px' }}>Sectors</p>
+                    <p className="label-md" style={{ marginBottom: '4px', opacity: 0.7 }}>Core Expertise</p>
                     <p className="body-secondary" style={{ fontSize: 'var(--text-body-md)' }}>
-                      Residential, Commercial, Hospitality, Retail, Interior
+                      Spatial Planning, Working Drawings, Millwork Detailing & 3D Visualization
                     </p>
                   </div>
                   <div>
-                    <p className="label-md" style={{ marginBottom: '4px' }}>Core Software</p>
+                    <p className="label-md" style={{ marginBottom: '4px', opacity: 0.7 }}>Software & Tools</p>
                     <p className="body-secondary" style={{ fontSize: 'var(--text-body-md)' }}>
                       AutoCAD, SketchUp, V-Ray, Adobe Photoshop
                     </p>
                   </div>
                   <div>
-                    <p className="label-md" style={{ marginBottom: '4px' }}>Location</p>
+                    <p className="label-md" style={{ marginBottom: '4px', opacity: 0.7 }}>Location & Availability</p>
                     <p className="body-secondary" style={{ fontSize: 'var(--text-body-md)' }}>
-                      Ludhiana, Punjab, India
+                      Ludhiana, Punjab, India (Available for On-site & Remote Work)
                     </p>
                   </div>
                 </div>
@@ -87,23 +94,21 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* What I Bring */}
+      {/* How I Work */}
       <section className="section" id="strengths">
         <div className="container">
           <p className="label-md text-center" style={{ marginBottom: 'var(--space-6)' }}>
-            What I Bring
+            How I Work
           </p>
           <div className="grid">
             <div className="col-4">
               <AnimateOnScroll delay={0}>
                 <p className="headline-lg" style={{ color: 'var(--outline-variant)', marginBottom: 'var(--space-1)' }}>01</p>
                 <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>
-                  Drafting Standards
+                  Brief & Spatial Purpose
                 </h3>
                 <p className="body-secondary">
-                  Proper layer naming, consistent dimensioning, standard hatching,
-                  and clean title-block formatting. Drawings are organized for
-                  print, tendering, and site reference.
+                  I begin by thoroughly understanding how people will inhabit the space, functional requirements, circulation patterns, and client priorities.
                 </p>
               </AnimateOnScroll>
             </div>
@@ -111,12 +116,10 @@ export default function AboutPage() {
               <AnimateOnScroll delay={150}>
                 <p className="headline-lg" style={{ color: 'var(--outline-variant)', marginBottom: 'var(--space-1)' }}>02</p>
                 <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>
-                  Multi-Scope Capability
+                  Detailed CAD & Coordination
                 </h3>
                 <p className="body-secondary">
-                  I don't specialize in just one drawing type. From architectural
-                  floor plans and structural layouts to kitchen joinery and false
-                  ceiling grids — I cover the full production spectrum.
+                  Drawings are produced with meticulous layering, precise dimensioning, and services integration — from architectural plans to 1:20 millwork.
                 </p>
               </AnimateOnScroll>
             </div>
@@ -124,12 +127,10 @@ export default function AboutPage() {
               <AnimateOnScroll delay={300}>
                 <p className="headline-lg" style={{ color: 'var(--outline-variant)', marginBottom: 'var(--space-1)' }}>03</p>
                 <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>
-                  Remote-Ready Workflow
+                  Execution-Ready Delivery
                 </h3>
                 <p className="body-secondary">
-                  Structured file delivery, clear communication via WhatsApp and
-                  email, and PDF snapshots for mid-draft review. I understand
-                  the pace of studio production.
+                  Final packages are delivered in standardized formats for contractors, engineers, and clients, ensuring seamless execution on site.
                 </p>
               </AnimateOnScroll>
             </div>
@@ -142,8 +143,7 @@ export default function AboutPage() {
         <div className="container text-center">
           <AnimateOnScroll>
             <h2 className="headline-lg" style={{ maxWidth: '640px', margin: '0 auto' }}>
-              I believe that <em>good documentation is invisible</em> — it communicates
-              so clearly that the builder never needs to call back with questions.
+              I believe good design should <em>support the people who use the space every day</em>, while meticulous documentation ensures the builder executes without confusion or error.
             </h2>
           </AnimateOnScroll>
         </div>
@@ -154,16 +154,14 @@ export default function AboutPage() {
         <div className="container text-center">
           <AnimateOnScroll>
             <h2 className="display-md" style={{ marginBottom: 'var(--space-2)' }}>
-              Let's work together.
+              Let's shape your project together.
             </h2>
             <p className="body-secondary" style={{ marginBottom: 'var(--space-4)', maxWidth: '480px', margin: '0 auto var(--space-4)' }}>
-              If your studio needs overflow drafting support, a complete working
-              drawing package, or documentation for a specific scope — I'm ready
-              to help.
+              Whether you are planning a new residence, retail transformation, or need complete architectural drawing packages, I'm ready to help.
             </p>
             <div style={{ display: 'flex', gap: 'var(--space-2)', justifyContent: 'center', flexWrap: 'wrap' }}>
-              <Link to="/contact" className="btn btn-primary">Get in Touch</Link>
-              <Link to="/work" className="btn btn-secondary">View My Work</Link>
+              <Link to="/contact" className="btn btn-primary">Start a Conversation</Link>
+              <Link to="/work" className="btn btn-secondary">Explore My Work</Link>
             </div>
           </AnimateOnScroll>
         </div>

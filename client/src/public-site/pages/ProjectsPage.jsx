@@ -21,8 +21,8 @@ export default function ProjectsPage() {
             <div className="col-5" style={{ display: 'flex', alignItems: 'flex-end' }}>
               <AnimateOnScroll delay={250}>
                 <p className="body-secondary">
-                  A curated selection of architectural drafting, working drawings,
-                  and interior documentation produced during my professional practice.
+                  A curated portfolio of architectural planning, interior environments,
+                  and technical working packages shaped by practical requirements and detail-driven execution.
                 </p>
               </AnimateOnScroll>
             </div>
@@ -57,38 +57,23 @@ export default function ProjectsPage() {
       {/* Project Grid */}
       <section className="section" id="project-grid">
         <div className="container">
-          <div className="grid" style={{ rowGap: 'var(--space-8)' }}>
-            {projects.length === 0 ? (
-              <div className="col-full text-center" style={{ padding: 'var(--space-8) 0' }}>
-                <p className="body-secondary">No projects in this category yet.</p>
-              </div>
-            ) : (
-              projects.map((project, idx) => {
-                // Asymmetric grid layout pattern
-                let colClass = 'col-5';
-                let style = {};
-
-                if (idx % 4 === 1) {
-                  colClass = 'col-5';
-                  style = { gridColumnStart: 7, paddingTop: 'var(--space-8)' };
-                } else if (idx % 4 === 2) {
-                  colClass = 'col-5';
-                  style = {};
-                } else if (idx % 4 === 3) {
-                  colClass = 'col-6';
-                  style = { gridColumnStart: 7 };
-                }
-
-                return (
-                  <div key={project.slug} className={colClass} style={style}>
-                    <AnimateOnScroll delay={(idx % 4) * 150}>
-                      <Link
-                        to={`/work/${project.slug}`}
-                        style={{ textDecoration: 'none', color: 'inherit', display: 'block' }}
-                      >
+          {projects.length === 0 ? (
+            <div className="text-center" style={{ padding: 'var(--space-8) 0' }}>
+              <p className="body-secondary">No collections in this category yet.</p>
+            </div>
+          ) : (
+            <div className="projects-grid">
+              {projects.map((project, idx) => (
+                <div key={project.slug}>
+                  <AnimateOnScroll delay={(idx % 2) * 120}>
+                    <Link
+                      to={`/work/${project.slug}`}
+                      style={{ textDecoration: 'none', color: 'inherit', display: 'block' }}
+                      className="project-collection-card"
+                    >
                         <div
                           style={{
-                            aspectRatio: idx % 4 === 2 ? '1/1' : idx % 4 === 3 ? '16/10' : '4/5',
+                            aspectRatio: '4/5',
                             backgroundColor: 'var(--surface-container-low)',
                             marginBottom: 'var(--space-2)',
                             overflow: 'hidden',
@@ -104,34 +89,67 @@ export default function ProjectsPage() {
                               width: '100%',
                               height: '100%',
                               objectFit: 'cover',
-                              transition:
-                                'transform var(--transition-base), filter var(--transition-base)',
-                              filter: 'grayscale(30%)',
+                              transition: 'transform var(--transition-base)',
                             }}
                             onMouseEnter={(e) => {
                               e.currentTarget.style.transform = 'scale(1.03)';
-                              e.currentTarget.style.filter = 'grayscale(0%)';
                             }}
                             onMouseLeave={(e) => {
                               e.currentTarget.style.transform = 'scale(1)';
-                              e.currentTarget.style.filter = 'grayscale(30%)';
                             }}
                           />
                         </div>
-                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 'var(--space-1)' }}>
-                          <p className="label-md">{project.category}</p>
-                          <p className="label-md" style={{ opacity: 0.6 }}>
+
+                        {/* Metadata row with guaranteed gap and baseline alignment */}
+                        <div
+                          style={{
+                            display: 'flex',
+                            justifyContent: 'space-between',
+                            alignItems: 'baseline',
+                            gap: 'var(--space-2)',
+                            marginBottom: 'var(--space-1)',
+                          }}
+                        >
+                          <p
+                            className="label-md"
+                            style={{
+                              flex: '1 1 auto',
+                              minWidth: 0,
+                              letterSpacing: 'var(--tracking-wide)',
+                              textTransform: 'uppercase',
+                              color: 'var(--on-surface-variant)',
+                            }}
+                          >
+                            {project.category}
+                          </p>
+                          <p
+                            className="label-md"
+                            style={{
+                              opacity: 0.6,
+                              whiteSpace: 'nowrap',
+                              flexShrink: 0,
+                              color: 'var(--on-surface-variant)',
+                            }}
+                          >
                             {project.sheets.length} Drawing{project.sheets.length !== 1 ? 's' : ''}
                           </p>
                         </div>
-                        <h3 className="headline-sm">{project.title}</h3>
+
+                        <h3
+                          className="headline-sm"
+                          style={{
+                            letterSpacing: 'var(--tracking-tight)',
+                            fontWeight: 'var(--weight-light)',
+                          }}
+                        >
+                          {project.title}
+                        </h3>
                       </Link>
                     </AnimateOnScroll>
                   </div>
-                );
-              })
-            )}
-          </div>
+                ))}
+            </div>
+          )}
         </div>
       </section>
 
@@ -139,10 +157,13 @@ export default function ProjectsPage() {
       <section className="section surface-low" id="projects-cta">
         <div className="container text-center">
           <h2 className="display-md" style={{ marginBottom: 'var(--space-3)' }}>
-            Need similar documentation for your project?
+            Have a project in mind?
           </h2>
+          <p className="body-secondary" style={{ maxWidth: '480px', margin: '0 auto var(--space-4)' }}>
+            Let’s discuss how we can bring your space to life with clear, functional, and well-designed architectural drawings.
+          </p>
           <Link to="/contact" className="btn btn-primary">
-            Discuss Your Requirements
+            Start a Conversation
           </Link>
         </div>
       </section>

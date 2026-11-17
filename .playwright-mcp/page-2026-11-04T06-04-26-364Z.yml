@@ -1,0 +1,86 @@
+- generic [ref=f8e2]:
+  - navigation [ref=f8e3]:
+    - generic [ref=f8e4]:
+      - link "Keshav Ghai — Architecture & Interior Design" [ref=f8e5] [cursor=pointer]:
+        - /url: /
+        - img "KG Logo" [ref=f8e6]
+        - generic [ref=f8e7]:
+          - generic [ref=f8e8]: KESHAV GHAI
+          - generic [ref=f8e9]: Architecture & Interior Design
+      - navigation "Main navigation" [ref=f8e10]:
+        - listitem [ref=f8e11]:
+          - link "Home" [ref=f8e12] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=f8e13]:
+          - link "Work" [ref=f8e14] [cursor=pointer]:
+            - /url: /work
+        - listitem [ref=f8e15]:
+          - link "About" [ref=f8e16] [cursor=pointer]:
+            - /url: /about
+        - listitem [ref=f8e17]:
+          - link "Contact" [ref=f8e18] [cursor=pointer]:
+            - /url: /contact
+  - main [ref=f8e19]:
+    - generic [ref=f8e21]:
+      - heading "Let's discuss your project." [level=1] [ref=f8e23]
+      - paragraph [ref=f8e25]: Whether you are planning a private residence, retail showroom, hospitality environment, or need detailed architectural working packages — reach out and let's talk.
+    - generic [ref=f8e28]:
+      - generic [ref=f8e30]:
+        - generic [ref=f8e31]:
+          - paragraph [ref=f8e32]: Designer
+          - paragraph [ref=f8e33]: Keshav Ghai
+          - paragraph [ref=f8e34]: Architectural & Interior Design
+        - generic [ref=f8e35]:
+          - paragraph [ref=f8e36]: Location
+          - paragraph [ref=f8e37]: Ludhiana, Punjab, India
+          - paragraph [ref=f8e38]: Available for on-site projects and remote collaboration
+        - generic [ref=f8e39]:
+          - paragraph [ref=f8e40]: Direct Contact
+          - paragraph [ref=f8e41]:
+            - link "ghaikeshav55@gmail.com" [ref=f8e42] [cursor=pointer]:
+              - /url: mailto:ghaikeshav55@gmail.com
+          - paragraph [ref=f8e43]:
+            - 'link "WhatsApp: +91 97795 13187" [ref=f8e44] [cursor=pointer]':
+              - /url: https://wa.me/919779513187
+        - generic [ref=f8e45]:
+          - paragraph [ref=f8e46]: Response Expectation
+          - paragraph [ref=f8e47]: I review every inquiry with care and typically respond within 24 hours to discuss requirements and deliverables.
+      - generic [ref=f8e51]:
+        - textbox "Your Name *" [ref=f8e53]
+        - textbox "Email Address *" [ref=f8e55]
+        - textbox "Phone / WhatsApp" [ref=f8e57]
+        - textbox "Project Location (City, State)" [ref=f8e59]
+        - combobox [ref=f8e61]:
+          - option "Residential Architecture / Villa" [selected]
+          - option "Retail Store / Commercial Showroom"
+          - option "Hospitality / Dining"
+          - option "Commercial Office / Workplace"
+          - option "Institutional / Other"
+        - combobox [ref=f8e63]:
+          - option "Architecture & Spatial Planning" [selected]
+          - option "Interior Design & Millwork"
+          - option "Complete Working Drawing Package"
+          - option "3D Modeling & Visualization"
+        - textbox "Estimated Timeline / Desired Completion" [ref=f8e65]
+        - textbox "Tell me about your project, approximate site area, and any specific drawing requirements... *" [ref=f8e67]
+        - generic [ref=f8e68]:
+          - button "Submit Inquiry" [ref=f8e69] [cursor=pointer]
+          - paragraph [ref=f8e70]: Typically responding within 24 hours.
+  - contentinfo [ref=f8e71]:
+    - generic [ref=f8e72]:
+      - generic [ref=f8e73]:
+        - generic [ref=f8e74]:
+          - img "Keshav Ghai" [ref=f8e75]
+          - paragraph [ref=f8e76]: KESHAV GHAI
+        - paragraph [ref=f8e77]: Architecture & Interior Design
+      - navigation "Footer navigation" [ref=f8e78]:
+        - link "Work" [ref=f8e79] [cursor=pointer]:
+          - /url: /work
+        - link "About" [ref=f8e80] [cursor=pointer]:
+          - /url: /about
+        - link "Contact" [ref=f8e81] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=f8e82]:
+        - paragraph [ref=f8e83]: Ludhiana, Punjab, India
+        - paragraph [ref=f8e84]: © 2026 Keshav Ghai. All rights reserved.
+        - paragraph [ref=f8e85]: Architectural Production, Detailing & Spatial Design across North India.

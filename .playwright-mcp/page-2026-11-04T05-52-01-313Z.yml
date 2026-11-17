@@ -1,0 +1,106 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - link "Keshav Ghai — Architecture & Interior Design" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - img "KG Logo" [ref=e6]
+        - generic [ref=e7]:
+          - generic [ref=e8]: KESHAV GHAI
+          - generic [ref=e9]: Architecture & Interior Design
+      - navigation "Main navigation" [ref=e10]:
+        - listitem [ref=e11]:
+          - link "Home" [ref=e12] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e13]:
+          - link "Work" [ref=e14] [cursor=pointer]:
+            - /url: /work
+        - listitem [ref=e15]:
+          - link "About" [ref=e16] [cursor=pointer]:
+            - /url: /about
+        - listitem [ref=e17]:
+          - link "Contact" [ref=e18] [cursor=pointer]:
+            - /url: /contact
+  - main [ref=e19]:
+    - generic [ref=e22]:
+      - paragraph [ref=e23]: Interior Architecture • Punjab
+      - heading "Bedrooms & Master Suites" [level=1] [ref=e24]
+      - paragraph [ref=e25]: High-end bedroom interior packages combining photorealistic 3D visualizations, built site execution, and millwork shop drawings.
+    - img "Bedrooms & Master Suites" [ref=e30]
+    - generic [ref=e33]:
+      - paragraph [ref=e36]: Detailed interior architecture packages for master suites, kids bedrooms, and private quarters. The documentation spans 3D perspective visualization, custom bed backwall elevations with fluted panels, dresser consoles, and contractor-ready wardrobe internal layouts with carcass and hardware specifications. Completed site photographs validate the faithful execution from drawing to built reality.
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - paragraph [ref=e40]: Scope
+          - paragraph [ref=e41]: Interior Architecture & Joinery Detailing
+        - generic [ref=e42]:
+          - paragraph [ref=e43]: Location
+          - paragraph [ref=e44]: Punjab
+        - generic [ref=e45]:
+          - paragraph [ref=e46]: Year
+          - paragraph [ref=e47]: "2024"
+        - generic [ref=e48]:
+          - paragraph [ref=e49]: Software & Tools
+          - paragraph [ref=e50]: AutoCAD, SketchUp, V-Ray, Photoshop
+        - generic [ref=e51]:
+          - paragraph [ref=e52]: Key Deliverables
+          - list [ref=e53]:
+            - listitem [ref=e54]: 3D Perspective Visualizations
+            - listitem [ref=e55]: Site Execution Documentation
+            - listitem [ref=e56]: Wardrobe Internal Carcass Details
+            - listitem [ref=e57]: Dressing Table & Mirror Millwork
+            - listitem [ref=e58]: False Ceiling & Cove Lighting
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - paragraph [ref=e62]: Drawing Sheets
+        - heading "8 Curated Sheets in Collection" [level=2] [ref=e63]
+      - generic [ref=e64]:
+        - button "View Master Bedroom 3D Perspective (Option A)" [ref=e67] [cursor=pointer]:
+          - img "Master Bedroom 3D Perspective (Option A)" [ref=e69]
+          - paragraph [ref=e74]: Master Bedroom 3D Perspective (Option A)
+        - button "View Master Bedroom 3D Perspective (Option B)" [ref=e77] [cursor=pointer]:
+          - img "Master Bedroom 3D Perspective (Option B)" [ref=e79]
+          - paragraph [ref=e84]: Master Bedroom 3D Perspective (Option B)
+        - button "View Completed Master Bedroom (Site Photo)" [ref=e87] [cursor=pointer]:
+          - img "Completed Master Bedroom (Site Photo)" [ref=e89]
+          - paragraph [ref=e94]: Completed Master Bedroom (Site Photo)
+        - button "View Built Study Console & TV Unit (Site Photo)" [ref=e97] [cursor=pointer]:
+          - img "Built Study Console & TV Unit (Site Photo)" [ref=e99]
+          - paragraph [ref=e104]: Built Study Console & TV Unit (Site Photo)
+        - button "View Custom Dressing Table Joinery Details" [ref=e107] [cursor=pointer]:
+          - img "Custom Dressing Table Joinery Details" [ref=e109]
+          - paragraph [ref=e114]: Custom Dressing Table Joinery Details
+        - button "View Master Wardrobe Internal Carcass Details" [ref=e117] [cursor=pointer]:
+          - img "Master Wardrobe Internal Carcass Details" [ref=e119]
+          - paragraph [ref=e124]: Master Wardrobe Internal Carcass Details
+        - button "View Kids Bedroom Wardrobe Sectional Details" [ref=e127] [cursor=pointer]:
+          - img "Kids Bedroom Wardrobe Sectional Details" [ref=e129]
+          - paragraph [ref=e134]: Kids Bedroom Wardrobe Sectional Details
+        - button "View Master Bedroom Ceiling & Cove Lighting" [ref=e137] [cursor=pointer]:
+          - img "Master Bedroom Ceiling & Cove Lighting" [ref=e139]
+          - paragraph [ref=e144]: Master Bedroom Ceiling & Cove Lighting
+    - paragraph [ref=e147]: Architectural design and documentation by Keshav Ghai.
+    - generic [ref=e149]:
+      - heading "Have a project with similar requirements?" [level=2] [ref=e150]
+      - generic [ref=e151]:
+        - link "Discuss Your Project" [ref=e152] [cursor=pointer]:
+          - /url: /contact
+        - link "View All Collections" [ref=e153] [cursor=pointer]:
+          - /url: /work
+  - contentinfo [ref=e154]:
+    - generic [ref=e155]:
+      - generic [ref=e156]:
+        - generic [ref=e157]:
+          - img "Keshav Ghai" [ref=e158]
+          - paragraph [ref=e159]: KESHAV GHAI
+        - paragraph [ref=e160]: Architecture & Interior Design
+      - navigation "Footer navigation" [ref=e161]:
+        - link "Work" [ref=e162] [cursor=pointer]:
+          - /url: /work
+        - link "About" [ref=e163] [cursor=pointer]:
+          - /url: /about
+        - link "Contact" [ref=e164] [cursor=pointer]:
+          - /url: /contact
+      - generic [ref=e165]:
+        - paragraph [ref=e166]: Ludhiana, Punjab, India
+        - paragraph [ref=e167]: © 2026 Keshav Ghai. All rights reserved.
+        - paragraph [ref=e168]: Architectural Production, Detailing & Spatial Design across North India.

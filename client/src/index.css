@@ -1,5 +1,5 @@
 /*
- * Studio Eclecea — Design System
+ * Keshav Ghai — Design System
  * Based on DESIGN.md: "The Architectural Monograph"
  *
  * Color palette: limestone, charcoal, bronze
@@ -337,6 +337,21 @@ input, textarea, select {
 .col-8      { grid-column: span 8; }
 .col-7      { grid-column: span 7; }
 .col-5      { grid-column: span 5; }
+
+/* ─── Projects Gallery Monograph Grid ────────────────── */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: var(--space-6);
+  row-gap: var(--space-10);
+}
+
+@media (max-width: 900px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+    row-gap: var(--space-8);
+  }
+}
 
 /* ─── Cards ──────────────────────────────────────────── */
 

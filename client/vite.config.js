@@ -11,5 +11,18 @@ export default defineConfig({
         changeOrigin: true,
       },
     },
+    allowedHosts: [
+      'cold-masks-tickle.loca.lt',
+      'breezy-games-watch.loca.lt',
+      '.loca.lt',
+    ]
+  },
+  preview: {
+    host: '0.0.0.0',
+    port: 5173,
+    allowedHosts: [
+      'cold-masks-tickle.loca.lt',
+      'mean-sides-try.loca.lt',
+    ],
   },
 });

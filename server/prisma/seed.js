@@ -15,8 +15,8 @@ const prisma = new PrismaClient();
 const SALT_ROUNDS = 12;
 
 const DEFAULT_ADMIN = {
-  name: 'Admin',
-  email: 'admin@studioeclecea.com',
+  name: 'Keshav Ghai',
+  email: 'ghaikeshav55@gmail.com',
   password: 'admin123',  // Change this in production!
   role: 'ADMIN',
 };
