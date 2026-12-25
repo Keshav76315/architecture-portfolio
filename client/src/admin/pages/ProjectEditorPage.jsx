@@ -185,7 +185,7 @@ export default function ProjectEditorPage() {
                   name="location"
                   value={form.location || ''}
                   onChange={handleChange}
-                  placeholder="e.g., Ludhiana, Punjab"
+                  placeholder="e.g., Khanna, Punjab"
                 />
               </div>
             </div>

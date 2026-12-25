@@ -1,5 +1,8 @@
 import { Link } from 'react-router-dom';
-import AnimateOnScroll from '../components/AnimateOnScroll.jsx';
+import { ArrowUpRight } from 'lucide-react';
+import EditorialGridLines from '../components/EditorialGridLines.jsx';
+import Magnetic from '../components/Magnetic.jsx';
+import { RevealText, SectionReveal } from '../components/RevealText.jsx';
 
 const CAPABILITIES = [
   {
@@ -82,6 +85,8 @@ const CAPABILITIES = [
   },
 ];
 
+const SOFTWARE = ['AutoCAD', 'SketchUp', 'V-Ray', 'Adobe Photoshop', 'Microsoft Office'];
+
 const WORKFLOW = [
   {
     step: '01',
@@ -113,130 +118,110 @@ export default function CapabilitiesPage() {
   return (
     <>
       {/* Hero */}
-      <section className="section" id="capabilities-hero">
-        <div className="container">
+      <section
+        className="section section--no-border surface-base"
+        id="capabilities-hero"
+        style={{ paddingTop: 'clamp(3rem, 6vw, 5.5rem)', paddingBottom: 'var(--space-6)' }}
+      >
+        <EditorialGridLines />
+        <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <div className="grid">
-            <div className="col-8">
-              <AnimateOnScroll delay={100}>
-                <h1 className="display-lg" style={{ marginBottom: 'var(--space-3)' }}>
-                  Drafting & Documentation Capabilities
-                </h1>
-              </AnimateOnScroll>
-              <AnimateOnScroll delay={250}>
-                <p className="body-secondary" style={{ maxWidth: '560px' }}>
+            <div className="col-9">
+              <span className="eyebrow-index">Capabilities</span>
+              <RevealText as="h1" className="display-lg" style={{ marginBottom: 'var(--space-3)' }}>
+                Drafting &amp; Documentation Capabilities
+              </RevealText>
+              <SectionReveal delay={0.14}>
+                <p className="body-secondary" style={{ maxWidth: '38rem', fontSize: '1.02rem' }}>
                   A complete range of architectural production services — from
                   floor plans and working drawings to millwork details and 3D
                   visualization — delivered remotely with precision and reliability.
                 </p>
-              </AnimateOnScroll>
+              </SectionReveal>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Capabilities Grid */}
+      {/* Capabilities List (Original 2-Column Editorial Grid) */}
       <section className="section surface-low" id="capabilities-list">
         <div className="container">
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-8)' }}>
-            {CAPABILITIES.map((cap, idx) => (
-              <AnimateOnScroll key={cap.id} delay={idx * 80}>
-                <div className="grid" id={cap.id}>
-                  <div className="col-7">
-                    <p
-                      className="label-md"
-                      style={{
-                        marginBottom: 'var(--space-1)',
-                        color: 'var(--tertiary)',
-                      }}
-                    >
-                      {cap.number}
-                    </p>
-                    <h2 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>
-                      {cap.title}
-                    </h2>
-                    <p className="body-secondary">{cap.description}</p>
-                  </div>
-                  <div className="col-5" style={{ display: 'flex', alignItems: 'flex-end' }}>
-                    <ul
-                      style={{
-                        display: 'flex',
-                        flexDirection: 'column',
-                        gap: 'var(--space-1)',
-                      }}
-                    >
-                      {cap.deliverables.map((d) => (
-                        <li key={d} className="label-md">
-                          &rarr; {d}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
+          {CAPABILITIES.map((cap, idx) => (
+            <SectionReveal key={cap.id} delay={idx * 0.04}>
+              <div className="grid cap-row" id={cap.id} style={{ alignItems: 'start', rowGap: 'var(--space-3)' }}>
+                <div className="col-7">
+                  <span className="eyebrow-index" style={{ marginBottom: '0.4rem' }}>
+                    {cap.number}
+                  </span>
+                  <h2 className="headline-sm" style={{ fontSize: '1.45rem', marginBottom: '0.75rem' }}>
+                    {cap.title}
+                  </h2>
+                  <p className="body-secondary">{cap.description}</p>
                 </div>
-              </AnimateOnScroll>
-            ))}
-          </div>
+                <div className="col-5" style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', paddingTop: '1.65rem' }}>
+                  <ul className="pillar-list" style={{ borderTop: 'none', paddingTop: 0, marginTop: 0 }}>
+                    {cap.deliverables.map((d) => (
+                      <li key={d}>{d}</li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </SectionReveal>
+          ))}
         </div>
       </section>
 
-      {/* Software */}
-      <section className="section" id="software">
-        <div className="container text-center">
-          <AnimateOnScroll>
-            <p className="label-md" style={{ marginBottom: 'var(--space-1)' }}>
-              Software Proficiency
-            </p>
-            <div
+      {/* Software Proficiency Marquee */}
+      <section id="software" className="marquee-track-wrap">
+        <div className="marquee-track">
+          {[...SOFTWARE, ...SOFTWARE, ...SOFTWARE].map((sw, idx) => (
+            <span
+              key={`${sw}-${idx}`}
               style={{
-                display: 'flex',
-                justifyContent: 'center',
-                gap: 'var(--space-6)',
-                flexWrap: 'wrap',
-                marginTop: 'var(--space-4)',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '3.5rem',
+                fontFamily: 'var(--font-display)',
+                fontSize: 'clamp(1.2rem, 2vw, 1.65rem)',
+                fontWeight: 600,
+                letterSpacing: '-0.015em',
+                color: 'var(--on-surface)',
+                whiteSpace: 'nowrap',
               }}
             >
-              {['AutoCAD', 'SketchUp', 'V-Ray', 'Adobe Photoshop', 'Microsoft Office'].map(
-                (sw) => (
-                  <span
-                    key={sw}
-                    className="headline-sm"
-                    style={{
-                      color: 'var(--on-surface-variant)',
-                      fontWeight: 'var(--weight-light)',
-                    }}
-                  >
-                    {sw}
-                  </span>
-                )
-              )}
-            </div>
-          </AnimateOnScroll>
+              <span>{sw}</span>
+              <span style={{ color: 'var(--tertiary)', fontSize: '0.85rem' }}>•</span>
+            </span>
+          ))}
         </div>
       </section>
 
       {/* Workflow */}
-      <section className="section surface-low" id="workflow">
-        <div className="container">
-          <p className="label-md text-center" style={{ marginBottom: 'var(--space-6)' }}>
-            Remote Collaboration Workflow
-          </p>
-          <div className="grid">
+      <section className="section surface-base" id="workflow">
+        <EditorialGridLines />
+        <div className="container" style={{ position: 'relative', zIndex: 2 }}>
+          <div className="section-header-row">
+            <SectionReveal>
+              <span className="eyebrow-index">Process</span>
+              <h2 className="headline-lg">Remote Collaboration Workflow</h2>
+            </SectionReveal>
+          </div>
+          <div className="grid" style={{ rowGap: 'var(--space-5)' }}>
             {WORKFLOW.map((step, idx) => (
               <div key={step.step} className="col-3">
-                <AnimateOnScroll delay={idx * 100}>
-                  <p
-                    className="headline-lg"
-                    style={{
-                      color: 'var(--outline-variant)',
-                      marginBottom: 'var(--space-1)',
-                    }}
-                  >
-                    {step.step}
-                  </p>
-                  <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>
-                    {step.title}
-                  </h3>
-                  <p className="body-secondary">{step.description}</p>
-                </AnimateOnScroll>
+                <SectionReveal delay={idx * 0.08}>
+                  <div className="pillar-block">
+                    <span className="eyebrow-index" style={{ marginBottom: 0 }}>
+                      {step.step}
+                    </span>
+                    <h3 className="headline-sm" style={{ fontSize: '1.25rem' }}>
+                      {step.title}
+                    </h3>
+                    <p className="body-secondary" style={{ fontSize: '0.9rem' }}>
+                      {step.description}
+                    </p>
+                  </div>
+                </SectionReveal>
               </div>
             ))}
           </div>
@@ -244,79 +229,60 @@ export default function CapabilitiesPage() {
       </section>
 
       {/* File Formats & Turnaround */}
-      <section className="section" id="formats">
+      <section className="section surface-low" id="formats">
         <div className="container">
-          <div className="grid">
+          <div className="grid" style={{ rowGap: 'var(--space-4)' }}>
             <div className="col-6">
-              <AnimateOnScroll delay={100}>
-                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>
-                  File Formats
-                </h3>
-                <p className="body-secondary" style={{ marginBottom: 'var(--space-3)' }}>
-                  All deliverables are provided in industry-standard formats:
-                </p>
-                <ul
-                  style={{
-                    display: 'flex',
-                    flexDirection: 'column',
-                    gap: 'var(--space-1)',
-                  }}
-                >
-                  <li className="label-md">&bull; DWG (AutoCAD native)</li>
-                  <li className="label-md">&bull; PDF (print-ready sheets)</li>
-                  <li className="label-md">&bull; SKP (SketchUp models)</li>
-                  <li className="label-md">&bull; JPEG / PNG (renders)</li>
-                </ul>
-              </AnimateOnScroll>
+              <SectionReveal>
+                <div className="spec-panel" style={{ backgroundColor: 'var(--surface-container-lowest)' }}>
+                  <span className="eyebrow-index" style={{ marginBottom: 0 }}>File Formats</span>
+                  <h3 className="headline-sm">Industry-Standard Deliverables</h3>
+                  <p className="body-secondary">All deliverables are provided in industry-standard formats:</p>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+                    {['DWG (AutoCAD native)', 'PDF (print-ready sheets)', 'SKP (SketchUp models)', 'JPEG / PNG (renders)'].map((f) => (
+                      <span key={f} className="spec-chip">{f}</span>
+                    ))}
+                  </div>
+                </div>
+              </SectionReveal>
             </div>
             <div className="col-6">
-              <AnimateOnScroll delay={250}>
-                <h3 className="headline-sm" style={{ marginBottom: 'var(--space-2)' }}>
-                  Turnaround & Communication
-                </h3>
-                <p className="body-secondary" style={{ marginBottom: 'var(--space-3)' }}>
-                  Clear communication and structured delivery timelines:
-                </p>
-                <ul
-                  style={{
-                    display: 'flex',
-                    flexDirection: 'column',
-                    gap: 'var(--space-1)',
-                  }}
-                >
-                  <li className="label-md">&bull; Progress updates via WhatsApp / Email</li>
-                  <li className="label-md">&bull; PDF snapshots for mid-draft review</li>
-                  <li className="label-md">&bull; 1-2 revision cycles included</li>
-                  <li className="label-md">&bull; Organized file naming conventions</li>
-                </ul>
-              </AnimateOnScroll>
+              <SectionReveal delay={0.1}>
+                <div className="spec-panel" style={{ backgroundColor: 'var(--surface-container-lowest)' }}>
+                  <span className="eyebrow-index" style={{ marginBottom: 0 }}>Turnaround &amp; Communication</span>
+                  <h3 className="headline-sm">Structured Delivery</h3>
+                  <p className="body-secondary">Clear communication and structured delivery timelines:</p>
+                  <ul className="pillar-list" style={{ borderTop: 'none', paddingTop: 0, marginTop: 0 }}>
+                    <li>Progress updates via WhatsApp / Email</li>
+                    <li>PDF snapshots for mid-draft review</li>
+                    <li>1-2 revision cycles included</li>
+                    <li>Organized file naming conventions</li>
+                  </ul>
+                </div>
+              </SectionReveal>
             </div>
           </div>
         </div>
       </section>
 
       {/* CTA */}
-      <section className="section surface-low" id="capabilities-cta">
+      <section className="section surface-base" id="capabilities-cta">
         <div className="container text-center">
-          <AnimateOnScroll>
+          <SectionReveal>
             <h2 className="display-md" style={{ marginBottom: 'var(--space-3)' }}>
               Need drafting support?
             </h2>
-            <p
-              className="body-secondary"
-              style={{
-                marginBottom: 'var(--space-4)',
-                maxWidth: '480px',
-                margin: '0 auto var(--space-4)',
-              }}
-            >
-              Whether it's a single sheet or a complete working drawing package,
-              let's discuss how I can support your studio's production needs.
+            <p className="body-secondary" style={{ maxWidth: '30rem', margin: '0 auto var(--space-4)' }}>
+              Whether it&apos;s a single sheet or a complete working drawing package,
+              let&apos;s discuss how I can support your studio&apos;s production needs.
             </p>
-            <Link to="/contact" className="btn btn-primary">
-              Get in Touch
-            </Link>
-          </AnimateOnScroll>
+            <Magnetic strength={0.28}>
+              <Link to="/contact" className="btn btn-primary">
+                <span>Get in Touch</span>
+                <ArrowUpRight size={14} />
+              </Link>
+            </Magnetic>
+          </SectionReveal>
         </div>
       </section>
     </>
