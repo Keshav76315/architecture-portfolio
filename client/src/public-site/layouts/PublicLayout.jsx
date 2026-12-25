@@ -16,6 +16,7 @@ export default function PublicLayout() {
 
   return (
     <>
+      <div className="washi-overlay" aria-hidden="true" />
       <motion.div className="scroll-progress" style={{ scaleX }} aria-hidden="true" />
       <CursorProjectPreview />
       <Navbar />

@@ -107,7 +107,10 @@ export async function deleteMedia(req, res, next) {
 
     // Delete file from disk
     const filename = path.basename(media.url);
-    const filePath = path.join(process.cwd(), '..', 'uploads', filename);
+    const uploadsBase = process.env.VERCEL
+      ? path.join('/tmp', 'uploads')
+      : path.join(process.cwd(), '..', 'uploads');
+    const filePath = path.join(uploadsBase, filename);
     
     if (fs.existsSync(filePath)) {
       fs.unlinkSync(filePath);

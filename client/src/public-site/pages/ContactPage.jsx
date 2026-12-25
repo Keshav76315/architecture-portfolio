@@ -2,6 +2,9 @@ import { useState } from 'react';
 import { Copy, Check, Send, CheckCircle2, ArrowUpRight } from 'lucide-react';
 import EditorialGridLines from '../components/EditorialGridLines.jsx';
 import Magnetic from '../components/Magnetic.jsx';
+import BrushDivider from '../components/BrushDivider.jsx';
+import TategakiMark from '../components/TategakiMark.jsx';
+import HankoSeal from '../components/HankoSeal.jsx';
 import { SectionReveal } from '../components/RevealText.jsx';
 
 export default function ContactPage() {
@@ -71,6 +74,7 @@ export default function ContactPage() {
         style={{ paddingTop: 'clamp(3rem, 6vw, 5.5rem)', paddingBottom: 'var(--space-6)' }}
       >
         <EditorialGridLines />
+        <TategakiMark kanji="対話" romaji="Taiwa" position="right" opacity={0.18} />
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <SectionReveal>
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.55rem', marginBottom: 'var(--space-2)' }}>
@@ -82,6 +86,7 @@ export default function ContactPage() {
             <h1 className="display-lg" style={{ marginBottom: 'var(--space-3)', maxWidth: '44rem' }}>
               Let&apos;s discuss your project.
             </h1>
+            <BrushDivider maxWidth="13rem" opacity={0.42} style={{ marginBottom: 'var(--space-3)' }} />
             <p className="body-secondary" style={{ maxWidth: '38rem', fontSize: '1.02rem' }}>
               Whether you are planning a private residence, retail showroom, hospitality environment,
               or need detailed architectural working packages — reach out and let&apos;s talk.
@@ -102,7 +107,10 @@ export default function ContactPage() {
                     <span className="label-md" style={{ color: 'var(--tertiary)', display: 'block', marginBottom: '0.3rem' }}>
                       Designer
                     </span>
-                    <p className="headline-sm" style={{ fontSize: '1.35rem' }}>Keshav Ghai</p>
+                    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem' }}>
+                      <p className="headline-sm" style={{ fontSize: '1.35rem' }}>Keshav Ghai</p>
+                      <HankoSeal char="建" label="Keshav Ghai Architecture Seal" size={22} />
+                    </div>
                     <p className="body-secondary" style={{ fontSize: '0.88rem' }}>
                       Architectural &amp; Interior Design
                     </p>

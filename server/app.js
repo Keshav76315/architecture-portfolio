@@ -9,9 +9,14 @@ import path from 'path';
 
 const app = express();
 
+// Trust Vercel's HTTPS proxy so secure session cookies work in production
+app.set('trust proxy', 1);
+
 // Serve uploads statically
-// Use absolute path to resolve the uploads folder correctly regardless of where the script runs from
-const uploadsPath = path.join(process.cwd(), '..', 'uploads');
+// Use /tmp/uploads on Vercel serverless (filesystem is read-only elsewhere)
+const uploadsPath = process.env.VERCEL
+  ? path.join('/tmp', 'uploads')
+  : path.join(process.cwd(), '..', 'uploads');
 app.use('/uploads', express.static(uploadsPath));
 
 // ─── Middleware ──────────────────────────────────────────

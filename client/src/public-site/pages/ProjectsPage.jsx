@@ -5,6 +5,7 @@ import { getProjects, CATEGORIES } from '../../data/projects.js';
 import EditorialGridLines from '../components/EditorialGridLines.jsx';
 import Magnetic from '../components/Magnetic.jsx';
 import BrushDivider from '../components/BrushDivider.jsx';
+import TategakiMark from '../components/TategakiMark.jsx';
 import { SectionReveal } from '../components/RevealText.jsx';
 
 export default function ProjectsPage() {
@@ -20,11 +21,14 @@ export default function ProjectsPage() {
         style={{ paddingTop: 'clamp(3rem, 6vw, 5.5rem)', paddingBottom: 'var(--space-6)' }}
       >
         <EditorialGridLines />
+        <TategakiMark kanji="作品" romaji="Sakuhin" position="right" opacity={0.18} />
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <div className="grid" style={{ alignItems: 'flex-end', rowGap: 'var(--space-4)' }}>
             <div className="col-7">
               <SectionReveal>
-                <span className="eyebrow-index">Archive</span>
+                <span className="eyebrow-index">
+                  Archive <TategakiMark kanji="作品" position="inline" opacity={0.75} />
+                </span>
                 <h1 className="display-lg">
                   Selected Work
                 </h1>
@@ -84,7 +88,7 @@ export default function ProjectsPage() {
                     style={{ display: 'block', color: 'inherit' }}
                   >
                     <div
-                      className="media-frame"
+                      className="media-frame shoji-frame"
                       style={{
                         aspectRatio: '4/5',
                         marginBottom: 'var(--space-2)',

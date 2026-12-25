@@ -2,6 +2,9 @@ import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import EditorialGridLines from '../components/EditorialGridLines.jsx';
 import Magnetic from '../components/Magnetic.jsx';
+import BrushDivider from '../components/BrushDivider.jsx';
+import TategakiMark from '../components/TategakiMark.jsx';
+import KumikoPattern from '../components/KumikoPattern.jsx';
 import { RevealText, SectionReveal } from '../components/RevealText.jsx';
 
 const CAPABILITIES = [
@@ -124,13 +127,17 @@ export default function CapabilitiesPage() {
         style={{ paddingTop: 'clamp(3rem, 6vw, 5.5rem)', paddingBottom: 'var(--space-6)' }}
       >
         <EditorialGridLines />
+        <TategakiMark kanji="詳細" romaji="Shosai" position="right" opacity={0.18} />
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <div className="grid">
             <div className="col-9">
-              <span className="eyebrow-index">Capabilities</span>
+              <span className="eyebrow-index">
+                Capabilities <TategakiMark kanji="設計" position="inline" opacity={0.75} />
+              </span>
               <RevealText as="h1" className="display-lg" style={{ marginBottom: 'var(--space-3)' }}>
                 Drafting &amp; Documentation Capabilities
               </RevealText>
+              <BrushDivider maxWidth="14rem" opacity={0.42} style={{ marginBottom: 'var(--space-3)' }} />
               <SectionReveal delay={0.14}>
                 <p className="body-secondary" style={{ maxWidth: '38rem', fontSize: '1.02rem' }}>
                   A complete range of architectural production services — from
@@ -172,7 +179,8 @@ export default function CapabilitiesPage() {
       </section>
 
       {/* Software Proficiency Marquee */}
-      <section id="software" className="marquee-track-wrap">
+      <KumikoPattern height={16} opacity={0.18} />
+      <section id="software" className="marquee-track-wrap" style={{ borderTop: 'none' }}>
         <div className="marquee-track">
           {[...SOFTWARE, ...SOFTWARE, ...SOFTWARE].map((sw, idx) => (
             <span

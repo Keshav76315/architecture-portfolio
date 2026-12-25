@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
+import HankoSeal from './HankoSeal.jsx';
 
 /**
  * SumiPavilionHero
@@ -70,7 +71,7 @@ export default function SumiPavilionHero() {
           className="sumi-showcase__enso"
           style={{ x: ensoX, y: ensoY }}
           animate={{ rotate: 360 }}
-          transition={{ duration: 120, ease: 'linear', repeat: Infinity }}
+          transition={{ duration: 42, ease: 'linear', repeat: Infinity }}
           draggable="false"
         />
 
@@ -99,13 +100,17 @@ export default function SumiPavilionHero() {
         <span
           className="font-mono"
           style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '0.55rem',
             fontSize: '0.64rem',
             letterSpacing: '0.14em',
             textTransform: 'uppercase',
             color: 'var(--on-surface-variant)',
           }}
         >
-          Fig. 01 — Courtyard Pavilion Ink Study
+          <HankoSeal char="建" label="Ken — Architecture" size={18} />
+          <span>Fig. 01 — Courtyard Pavilion Ink Study</span>
         </span>
         <button type="button" onClick={handleReplay} className="sumi-stage__replay">
           Replay Ink ↻

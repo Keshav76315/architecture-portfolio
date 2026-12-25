@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Copy, Check } from 'lucide-react';
+import HankoSeal from './HankoSeal.jsx';
+import KumikoPattern from './KumikoPattern.jsx';
 import './Footer.css';
 
 export default function Footer() {
@@ -18,13 +20,28 @@ export default function Footer() {
   };
 
   return (
-    <footer className="arch-footer" id="main-footer">
-      <div className="container arch-footer__inner">
+    <footer className="arch-footer" id="main-footer" style={{ position: 'relative', overflow: 'hidden' }}>
+      <KumikoPattern height={16} opacity={0.18} style={{ position: 'absolute', top: 0, left: 0, right: 0 }} />
+      <img
+        src="/ink/enso-accent.webp"
+        alt=""
+        aria-hidden="true"
+        className="enso-watermark enso-watermark--slow enso-watermark--reverse"
+        style={{
+          width: '240px',
+          height: '240px',
+          right: '-40px',
+          bottom: '-50px',
+          opacity: 0.07,
+        }}
+      />
+      <div className="container arch-footer__inner" style={{ position: 'relative', zIndex: 2 }}>
         {/* Left: Brand */}
         <div className="arch-footer__brand-col">
           <div className="arch-footer__brand-row">
             <img src="/logo.svg" alt="Keshav Ghai" className="arch-footer__logo" />
             <p className="arch-footer__brand">KESHAV GHAI</p>
+            <HankoSeal char="建" label="Architecture Studio Seal" size={20} style={{ marginLeft: '0.2rem' }} />
           </div>
           <p className="arch-footer__tagline">Architecture &amp; Interior Design</p>
           <p className="arch-footer__note">

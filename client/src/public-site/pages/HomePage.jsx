@@ -3,6 +3,8 @@ import { ArrowUpRight } from 'lucide-react';
 import { getFeaturedProjects } from '../../data/projects.js';
 import SumiPavilionHero from '../components/SumiPavilionHero.jsx';
 import BrushDivider from '../components/BrushDivider.jsx';
+import TategakiMark from '../components/TategakiMark.jsx';
+import KumikoPattern from '../components/KumikoPattern.jsx';
 import EditorialGridLines from '../components/EditorialGridLines.jsx';
 import Magnetic from '../components/Magnetic.jsx';
 import { RevealText, SectionReveal } from '../components/RevealText.jsx';
@@ -79,6 +81,7 @@ export default function HomePage() {
         }}
       >
         <EditorialGridLines />
+        <TategakiMark kanji="建築" romaji="Kenchiku" position="right" opacity={0.18} />
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <div className="grid" style={{ alignItems: 'center', rowGap: 'var(--space-6)' }}>
             {/* Left: Editorial Copy & Dual Actions */}
@@ -138,7 +141,8 @@ export default function HomePage() {
       </section>
 
       {/* ─── 02 // Proof Strip (4-Column Architectural Ledger) ─── */}
-      <section className="section-sm surface-low" id="proof-strip">
+      <KumikoPattern height={16} opacity={0.16} />
+      <section className="section-sm surface-low" id="proof-strip" style={{ borderTop: 'none' }}>
         <div className="container">
           <div className="grid" style={{ alignItems: 'center', rowGap: 'var(--space-3)' }}>
             <div className="col-3 proof-cell">
@@ -179,10 +183,13 @@ export default function HomePage() {
       {/* ─── 03 // Intro Statement ─── */}
       <section className="section surface-base" id="intro">
         <EditorialGridLines />
+        <TategakiMark kanji="間" romaji="Ma" position="right" opacity={0.16} />
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <div className="grid" style={{ alignItems: 'end', rowGap: 'var(--space-4)' }}>
             <div className="col-8">
-              <span className="eyebrow-index">Overview</span>
+              <span className="eyebrow-index">
+                Overview <TategakiMark kanji="概要" position="inline" opacity={0.75} />
+              </span>
               <RevealText as="h2" className="display-md">
                 Design approached with clarity, precision, and purpose.
               </RevealText>
@@ -201,10 +208,13 @@ export default function HomePage() {
 
       {/* ─── 04 // Services (3-Column Horizontal Architectural Grid) ─── */}
       <section className="section surface-low" id="services">
+        <TategakiMark kanji="設計" romaji="Sekkei" position="right" opacity={0.15} />
         <div className="container">
           <div className="section-header-row">
             <SectionReveal>
-              <span className="eyebrow-index">Capabilities</span>
+              <span className="eyebrow-index">
+                Capabilities <TategakiMark kanji="設計" position="inline" opacity={0.75} />
+              </span>
               <h2 className="headline-lg">What I Deliver</h2>
             </SectionReveal>
             <SectionReveal delay={0.1}>
@@ -244,10 +254,13 @@ export default function HomePage() {
       {/* ─── 05 // Featured Projects (3-Column Gallery Showcase) ─── */}
       <section className="section surface-base" id="featured-projects">
         <EditorialGridLines />
+        <TategakiMark kanji="空間" romaji="Kukan" position="right" opacity={0.15} />
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <div className="section-header-row">
             <SectionReveal>
-              <span className="eyebrow-index">Curated Collections</span>
+              <span className="eyebrow-index">
+                Curated Collections <TategakiMark kanji="作品" position="inline" opacity={0.75} />
+              </span>
               <h2 className="headline-lg">Selected Work by Scope</h2>
             </SectionReveal>
             <SectionReveal delay={0.1}>
@@ -267,7 +280,7 @@ export default function HomePage() {
                     style={{ display: 'block', color: 'inherit' }}
                   >
                     <div
-                      className="media-frame"
+                      className="media-frame shoji-frame"
                       style={{
                         aspectRatio: '4/5',
                         marginBottom: 'var(--space-2)',
@@ -311,6 +324,7 @@ export default function HomePage() {
 
       {/* ─── 06 // Why Work With Me ─── */}
       <section className="section surface-low" id="why-me">
+        <TategakiMark kanji="匠" romaji="Takumi" position="right" opacity={0.16} />
         <div className="container">
           <div className="grid" style={{ rowGap: 'var(--space-6)' }}>
             {PILLARS.map((item, idx) => (
@@ -337,20 +351,24 @@ export default function HomePage() {
       {/* ─── 07 // CTA ─── */}
       <section className="section surface-base" id="cta" style={{ overflow: 'hidden' }}>
         <EditorialGridLines />
-        <img
-          src="/ink/enso-accent.webp"
-          alt=""
+        <div
+          className="enso-anchor"
           aria-hidden="true"
-          className="enso-watermark"
           style={{
             width: '340px',
             height: '340px',
             left: '50%',
             top: '50%',
             transform: 'translate(-50%, -50%)',
-            opacity: 0.075,
           }}
-        />
+        >
+          <img
+            src="/ink/enso-accent.webp"
+            alt=""
+            className="enso-watermark enso-watermark--slow"
+            style={{ opacity: 0.085 }}
+          />
+        </div>
         <div className="container text-center" style={{ position: 'relative', zIndex: 2 }}>
           <SectionReveal>
             <BrushDivider maxWidth="13rem" align="center" opacity={0.45} style={{ marginBottom: 'var(--space-3)' }} />

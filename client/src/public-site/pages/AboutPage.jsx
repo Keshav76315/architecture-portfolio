@@ -3,6 +3,8 @@ import { ArrowUpRight } from 'lucide-react';
 import EditorialGridLines from '../components/EditorialGridLines.jsx';
 import Magnetic from '../components/Magnetic.jsx';
 import BrushDivider from '../components/BrushDivider.jsx';
+import TategakiMark from '../components/TategakiMark.jsx';
+import HankoSeal from '../components/HankoSeal.jsx';
 import { RevealText, SectionReveal } from '../components/RevealText.jsx';
 
 const HOW_I_WORK = [
@@ -33,10 +35,13 @@ export default function AboutPage() {
         style={{ paddingTop: 'clamp(3rem, 6vw, 5.5rem)', paddingBottom: 'var(--space-6)' }}
       >
         <EditorialGridLines />
+        <TategakiMark kanji="素" romaji="Su" position="right" opacity={0.18} />
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <div className="grid">
             <div className="col-8">
-              <span className="eyebrow-index">About</span>
+              <span className="eyebrow-index">
+                About <TategakiMark kanji="紹介" position="inline" opacity={0.75} />
+              </span>
               <RevealText
                 as="h1"
                 className="display-lg"
@@ -44,6 +49,7 @@ export default function AboutPage() {
               >
                 Designing with purpose, detail, and practicality.
               </RevealText>
+              <BrushDivider maxWidth="14rem" opacity={0.42} style={{ marginBottom: 'var(--space-3)' }} />
               <SectionReveal delay={0.18}>
                 <p className="body-secondary" style={{ maxWidth: '38rem', fontSize: '1.02rem' }}>
                   I&apos;m Keshav Ghai — an architectural and interior designer based in Khanna, Punjab.
@@ -86,7 +92,10 @@ export default function AboutPage() {
                     <span className="label-md" style={{ color: 'var(--tertiary)', display: 'block', marginBottom: '0.25rem' }}>
                       Designer
                     </span>
-                    <p className="headline-sm" style={{ fontSize: '1.35rem' }}>Keshav Ghai</p>
+                    <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem' }}>
+                      <p className="headline-sm" style={{ fontSize: '1.35rem' }}>Keshav Ghai</p>
+                      <HankoSeal char="建" label="Keshav Ghai Architecture Seal" size={24} />
+                    </div>
                     <p className="body-secondary" style={{ fontSize: '0.88rem' }}>
                       Architectural &amp; Interior Design
                     </p>
@@ -170,20 +179,25 @@ export default function AboutPage() {
 
       {/* Philosophy (Warm Stone Editorial Statement) */}
       <section className="section surface-low" id="philosophy" style={{ overflow: 'hidden' }}>
-        <img
-          src="/ink/enso-accent.webp"
-          alt=""
+        <TategakiMark kanji="和" romaji="Wa" position="left" opacity={0.18} />
+        <div
+          className="enso-anchor"
           aria-hidden="true"
-          className="enso-watermark"
           style={{
             width: '320px',
             height: '320px',
             right: '8%',
             top: '50%',
             transform: 'translateY(-50%)',
-            opacity: 0.085,
           }}
-        />
+        >
+          <img
+            src="/ink/enso-accent.webp"
+            alt=""
+            className="enso-watermark enso-watermark--reverse"
+            style={{ opacity: 0.1 }}
+          />
+        </div>
         <div className="container text-center" style={{ position: 'relative', zIndex: 2 }}>
           <SectionReveal>
             <span className="eyebrow-index">Philosophy</span>

@@ -5,6 +5,9 @@ import { getProjectBySlug } from '../../data/projects.js';
 import EditorialGridLines from '../components/EditorialGridLines.jsx';
 import Magnetic from '../components/Magnetic.jsx';
 import DrawingLightbox from '../components/DrawingLightbox.jsx';
+import BrushDivider from '../components/BrushDivider.jsx';
+import TategakiMark from '../components/TategakiMark.jsx';
+import HankoSeal from '../components/HankoSeal.jsx';
 import { SectionReveal } from '../components/RevealText.jsx';
 
 export default function ProjectDetailPage() {
@@ -25,6 +28,7 @@ export default function ProjectDetailPage() {
         style={{ paddingTop: 'clamp(3rem, 6vw, 5.5rem)', paddingBottom: 'var(--space-5)' }}
       >
         <EditorialGridLines />
+        <TategakiMark kanji="図面" romaji="Zumen" position="right" opacity={0.18} />
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <SectionReveal>
             <Link
@@ -76,6 +80,7 @@ export default function ProjectDetailPage() {
       {/* Overview + Specification Sheet */}
       <section className="section surface-base" id="project-description">
         <EditorialGridLines />
+        <TategakiMark kanji="図面" romaji="Zumen" position="right" opacity={0.18} />
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <div className="grid" style={{ alignItems: 'start', rowGap: 'var(--space-6)' }}>
             <div className="col-7">
@@ -181,6 +186,7 @@ export default function ProjectDetailPage() {
                     aria-label={`Inspect ${sheet.title}`}
                   >
                     <div
+                      className="shoji-frame"
                       style={{
                         height: '380px',
                         backgroundColor: 'var(--surface-container-lowest)',
@@ -257,10 +263,12 @@ export default function ProjectDetailPage() {
 
       {/* Attribution */}
       <section className="section-sm surface-base" id="project-attribution">
-        <div className="container text-center">
+        <div className="container text-center" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.85rem' }}>
+          <HankoSeal char="匠" label="Takumi — Craftsmanship seal" size={24} />
           <p className="editorial-serif" style={{ fontSize: '1.15rem', color: 'var(--on-surface-variant)' }}>
             Architectural design and documentation by Keshav Ghai.
           </p>
+          <BrushDivider maxWidth="11rem" align="center" opacity={0.4} />
         </div>
       </section>
 

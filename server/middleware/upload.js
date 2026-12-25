@@ -4,7 +4,10 @@ import { v4 as uuidv4 } from 'uuid';
 import fs from 'fs';
 
 // Ensure uploads directory exists
-const uploadDir = path.join(process.cwd(), '..', 'uploads');
+// On Vercel serverless, only /tmp is writable (note: ephemeral per instance)
+const uploadDir = process.env.VERCEL
+  ? path.join('/tmp', 'uploads')
+  : path.join(process.cwd(), '..', 'uploads');
 if (!fs.existsSync(uploadDir)) {
   fs.mkdirSync(uploadDir, { recursive: true });
 }
