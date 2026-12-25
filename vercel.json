@@ -26,9 +26,40 @@
       }
     },
     {
-      "source": "/(.*)",
+      "source": "/assets/(.*)",
       "destination": {
         "service": "client"
+      }
+    },
+    {
+      "source": "/ink/(.*)",
+      "destination": {
+        "service": "client"
+      }
+    },
+    {
+      "source": "/projects/(.*)",
+      "destination": {
+        "service": "client"
+      }
+    },
+    {
+      "source": "/home-carousel/(.*)",
+      "destination": {
+        "service": "client"
+      }
+    },
+    {
+      "source": "/([^/]+\\.[a-zA-Z0-9]+)",
+      "destination": {
+        "service": "client"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "client",
+        "path": "/index.html"
       }
     }
   ]
